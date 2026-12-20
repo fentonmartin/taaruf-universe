@@ -39,7 +39,7 @@ Halaman ini mencatat apa yang **belum** diketahui atau diputuskan. Mengakui cela
 | C4 | Ukuran pasar dan kesediaan membayar | Tidak ada data terverifikasi; belum dipublikasikan |
 | C5 | Biaya token dan mutu model | Belum diukur |
 | C6 | Peran `taaruf.org` (yayasan dan standar) menggantikan peran "komunitas" pada catatan domain awal | Menunggu penetapan |
-| C7 | Status domain | Rencana; belum dinyatakan aktif |
+| C7 | Layanan pada keempat domain | Domain sudah dimiliki; layanan belum berjalan |
 
 ## D. Keputusan yang menunggu penetapan
 

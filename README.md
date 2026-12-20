@@ -11,7 +11,7 @@ Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada
 
 **Baca:** https://fen.my.id/taaruf-universe/ (alamat `fentonmartin.github.io/taaruf-universe` mengarah ke sana)
 
-> **Status: tahap perancangan.** Belum ada layanan yang berjalan. Nama domain pada dokumen adalah rencana. Repositori ini berisi dokumen, data sumber, dan alat pemeriksa dokumen, bukan produk jadi. Dokumen ini bukan fatwa dan bukan nasihat hukum.
+> **Status: tahap perancangan.** Belum ada layanan yang berjalan. Keempat domain (`taaruf.org`, `.me`, `.co`, `.xyz`) sudah dimiliki, tetapi peran yang tertulis adalah rancangan. Repositori ini berisi dokumen, data sumber, dan alat pemeriksa dokumen, bukan produk jadi. Dokumen ini bukan fatwa dan bukan nasihat hukum.
 
 ## Apa ini
 

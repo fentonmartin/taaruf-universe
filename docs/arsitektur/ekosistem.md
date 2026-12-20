@@ -1,6 +1,6 @@
 ---
 title: "Ekosistem dan domain"
-description: "Peta lapisan Taaruf Universe, peran empat domain yang direncanakan, dan pemisahan ranah sosial dan komersial."
+description: "Peta lapisan Taaruf Universe, peran empat domain yang sudah dimiliki, dan pemisahan ranah sosial dan komersial."
 versi: "26.1.000"
 status: "draf"
 ---
@@ -16,9 +16,9 @@ status: "draf"
 | Mesin kepercayaan | Catatan klaim terverifikasi | [Kredledger](kredledger.md) |
 | Operasi | Verifikasi identitas, penjaga batas, tinjauan sampel percakapan, dukungan | Tim |
 
-## 2. Empat domain yang direncanakan
+## 2. Empat domain
 
-Domain berikut adalah rencana. Belum ada yang dinyatakan aktif pada dokumen ini.
+Keempat domain berikut sudah dimiliki. Peran di bawah adalah rancangan penggunaannya; layanan di atasnya belum berjalan.
 
 | Domain | Peran | Badan |
 |---|---|---|

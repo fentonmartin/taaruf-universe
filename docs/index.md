@@ -7,7 +7,7 @@ status: "draf, tahap perancangan"
 
 **Taaruf Universe** adalah rancangan ekosistem pra-nikah yang berpegang pada syariat dan adab Islam. Ekosistem ini dibangun di sekitar satu tujuan: membantu orang yang serius menikah menjalani proses ta'aruf dengan cara yang terjaga, jujur, dan terdampingi.
 
-> **Status.** Proyek ini berada pada tahap perancangan. Belum ada layanan yang berjalan, dan nama domain yang disebut dalam dokumen adalah rencana, bukan alamat aktif. Dokumen ini adalah spesifikasi dan rencana, bukan klaim tentang produk yang sudah ada.
+> **Status.** Proyek ini berada pada tahap perancangan. Keempat domain (`taaruf.org`, `taaruf.me`, `taaruf.co`, `taaruf.xyz`) sudah dimiliki, tetapi layanan di atasnya belum berjalan. Dokumen ini adalah spesifikasi dan rencana, bukan klaim tentang produk yang sudah ada.
 
 ## Tiga hal yang membedakan dokumen ini
 
