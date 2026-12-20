@@ -68,6 +68,8 @@ for (const file of walk(SRC)) {
     t = t.replace(/^title: ".*"$/m, 'title: "Beranda"');
     t = t.replace(/^---\n/, `---\ntemplate: splash\nhero:\n  title: Taaruf Universe\n  tagline: Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada syariat dan adab Islam.\n  actions:\n    - text: Baca prinsip\n      link: ${BASE}/tentang/prinsip/\n      icon: right-arrow\n    - text: Register dalil\n      link: ${BASE}/dalil/register/\n      variant: minimal\n`);
   }
+  // keep reference IDs on one line: use a non-breaking hyphen in the visible link text
+  t = t.replace(/\[((?:DK|[QHLS])-\d{3})\]\(/g, (m, id) => `[${id.replace('-', '\u2011')}](`);
   const out = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, t);

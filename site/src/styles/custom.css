@@ -98,19 +98,38 @@ header.header,
 }
 
 /* content surfaces */
-.sl-markdown-content :is(table) {
+.sl-markdown-content table {
   display: block;
   overflow-x: auto;
+  width: 100%;
   border: 1px solid var(--sl-color-hairline-light);
   border-radius: var(--radius);
   background: var(--glass);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
+  border-collapse: separate;
+  border-spacing: 0;
 }
+/* Starlight leaves the left padding at 0; give every cell room so text never touches the border. */
+.sl-markdown-content table :is(th, td) {
+  padding: 0.75rem 1.1rem;
+  line-height: 1.55;
+  vertical-align: top;
+  border: 0;
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content table tbody tr:last-child :is(th, td) { border-bottom: 0; }
 .sl-markdown-content table thead th {
   font-family: var(--font-brand);
   font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+  background: var(--sl-color-hairline-shade);
 }
+.sl-markdown-content table tbody tr:nth-child(even) td { background: var(--sl-color-hairline-shade); }
+.sl-markdown-content table :is(th, td):first-child { padding-left: 1.25rem; }
+.sl-markdown-content table :is(th, td):last-child { padding-right: 1.25rem; }
+.sl-markdown-content table :is(td, th) p { margin: 0; }
 .sl-markdown-content pre {
   border-radius: var(--radius);
   border: 1px solid var(--sl-color-hairline-light);
@@ -118,13 +137,12 @@ header.header,
 .sl-markdown-content blockquote {
   border-radius: 0 var(--radius) var(--radius) 0;
   background: var(--glass);
+  padding: 0.9rem 1.2rem;
 }
-.sl-markdown-content :not(pre) > code {
-  border-radius: 8px;
-}
+.sl-markdown-content :not(pre) > code { border-radius: 8px; padding: 0.1em 0.4em; }
 
 /* keep IDs such as DK-001 on one line */
-.sl-markdown-content td:first-child { white-space: nowrap; }
+.sl-markdown-content td:first-child:not(:only-child) { min-width: 4.5rem; white-space: nowrap; }
 
 /* Arabic text */
 [dir='rtl'][lang='ar'] {
