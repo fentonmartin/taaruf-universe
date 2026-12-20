@@ -98,17 +98,22 @@ header.header,
 }
 
 /* content surfaces */
-.sl-markdown-content table {
-  display: block;
+.sl-markdown-content .table-wrap {
   overflow-x: auto;
-  width: 100%;
+  margin-block: 1.25rem;
   border: 1px solid var(--sl-color-hairline-light);
   border-radius: var(--radius);
   background: var(--glass);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
-  border-collapse: separate;
-  border-spacing: 0;
+}
+.sl-markdown-content .table-wrap table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-collapse: collapse;
+  background: transparent;
 }
 /* Starlight leaves the left padding at 0; give every cell room so text never touches the border. */
 .sl-markdown-content table :is(th, td) {
@@ -167,4 +172,22 @@ header.header,
 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
+}
+
+/* search: centred in the header on desktop */
+@media (min-width: 50rem) {
+  header.header .sl-flex:has(site-search), header.header .middle-group { justify-content: center; }
+  header.header site-search { display: flex; justify-content: center; width: 100%; }
+  header.header site-search > button { margin-inline: auto; min-width: 16rem; max-width: 26rem; width: 100%; justify-content: flex-start; }
+}
+.site-title img { height: 1.9rem; width: auto; }
+
+/* collapsible side panels (desktop) */
+@media (min-width: 50rem) {
+  html[data-hide-left] { --sl-sidebar-width: 0px; --sl-content-inline-start: 0px; }
+  html[data-hide-left] .sidebar-pane { display: none; }
+}
+@media (min-width: 72rem) {
+  html[data-hide-right] .right-sidebar-container { display: none; }
+  html[data-hide-right][data-has-toc] .main-pane { --sl-content-margin-inline: auto; width: 100%; }
 }

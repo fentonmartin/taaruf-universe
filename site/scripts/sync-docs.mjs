@@ -53,6 +53,24 @@ function autolink(text) {
     .join('\n');
 }
 
+
+// Wrap markdown tables in a scroll container so borders span the full column.
+function wrapTables(text) {
+  const lines = text.split('\n');
+  const out = [];
+  let fence = false;
+  let inTable = false;
+  for (const line of lines) {
+    if (/^\s*```/.test(line)) fence = !fence;
+    const isRow = !fence && /^\s*\|/.test(line);
+    if (isRow && !inTable) { out.push('<div class="table-wrap">', ''); inTable = true; }
+    if (!isRow && inTable) { out.push('', '</div>'); inTable = false; }
+    out.push(line);
+  }
+  if (inTable) out.push('', '</div>');
+  return out.join('\n');
+}
+
 for (const file of walk(SRC)) {
   const rel = path.relative(SRC, file);
   let t = fs.readFileSync(file, 'utf8');
@@ -70,6 +88,7 @@ for (const file of walk(SRC)) {
   }
   // keep reference IDs on one line: use a non-breaking hyphen in the visible link text
   t = t.replace(/\[((?:DK|[QHLS])-\d{3})\]\(/g, (m, id) => `[${id.replace('-', '\u2011')}](`);
+  t = wrapTables(t);
   const out = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, t);
