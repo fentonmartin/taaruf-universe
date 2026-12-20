@@ -1,0 +1,75 @@
+// Copies ../docs into src/content/docs, rewriting relative .md links to site paths
+// and linking bare reference IDs (DK-001, Q-001, H-001, L-001, S-001) to the registers.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const SRC = path.resolve(here, '../../docs');
+const OUT = path.resolve(here, '../src/content/docs');
+const BASE = '/taaruf-universe';
+
+fs.rmSync(OUT, { recursive: true, force: true });
+
+function walk(dir) {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
+    const p = path.join(dir, e.name);
+    return e.isDirectory() ? walk(p) : e.name.endsWith('.md') ? [p] : [];
+  });
+}
+
+const sitePath = (relFromDocs) => {
+  let p = relFromDocs.replaceAll('\\', '/').replace(/\.md$/, '');
+  if (p === 'index') return `${BASE}/`;
+  if (p.endsWith('/index')) p = p.slice(0, -6);
+  return `${BASE}/${p}/`;
+};
+
+const idTarget = (id) => {
+  const a = id.toLowerCase();
+  if (id.startsWith('DK-')) return `${BASE}/keputusan/daftar/#${a}`;
+  if (id[0] === 'Q') return `${BASE}/dalil/quran/#${a}`;
+  if (id[0] === 'H') return `${BASE}/dalil/hadis/#${a}`;
+  return `${BASE}/dalil/hukum/#${a}`;
+};
+
+function autolink(text) {
+  // Do not touch fenced code, inline code, existing links, HTML, or headings.
+  const parts = text.split(/(```[\s\S]*?```)/g);
+  return parts
+    .map((part, i) => {
+      if (i % 2) return part;
+      return part
+        .split('\n')
+        .map((line) => {
+          if (/^#{1,6}\s/.test(line) || /^\s*<a id=/.test(line)) return line;
+          return line
+            .split(/(`[^`]*`|\[[^\]]*\]\([^)]*\)|<[^>]+>)/g)
+            .map((seg, j) => (j % 2 ? seg : seg.replace(/\b(DK-\d{3}|[QHLS]-\d{3})\b/g, (m) => `[${m}](${idTarget(m)})`)))
+            .join('');
+        })
+        .join('\n');
+    })
+    .join('\n');
+}
+
+for (const file of walk(SRC)) {
+  const rel = path.relative(SRC, file);
+  let t = fs.readFileSync(file, 'utf8');
+  const generated = /status: "dihasilkan otomatis/.test(t);
+  // rewrite relative markdown links
+  t = t.replace(/\]\((?!https?:|mailto:|#)([^)\s]+?)(#[^)\s]*)?\)/g, (m, target, hash = '') => {
+    if (!target.endsWith('.md')) return m;
+    const abs = path.resolve(path.dirname(file), target);
+    return `](${sitePath(path.relative(SRC, abs))}${hash.toLowerCase()})`;
+  });
+  if (!generated) t = autolink(t);
+  if (rel === 'index.md') {
+    t = t.replace(/^title: ".*"$/m, 'title: "Beranda"');
+    t = t.replace(/^---\n/, `---\ntemplate: splash\nhero:\n  title: Taaruf Universe\n  tagline: Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada syariat dan adab Islam.\n  actions:\n    - text: Baca prinsip\n      link: ${BASE}/tentang/prinsip/\n      icon: right-arrow\n    - text: Register dalil\n      link: ${BASE}/dalil/register/\n      variant: minimal\n`);
+  }
+  const out = path.join(OUT, rel);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, t);
+}
+console.log('docs synced to site/src/content/docs');

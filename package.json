@@ -1,0 +1,21 @@
+{
+  "name": "taaruf-universe",
+  "version": "26.1.000",
+  "docsVersion": "26.1.000",
+  "private": false,
+  "description": "Taaruf Universe: specification, source register and plan for an adab-bound pre-marriage ecosystem.",
+  "license": "MIT",
+  "type": "module",
+  "repository": { "type": "git", "url": "git+https://github.com/fentonmartin/taaruf-universe.git" },
+  "homepage": "https://fentonmartin.github.io/taaruf-universe/",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "render": "node scripts/render-register.mjs",
+    "check": "node scripts/render-register.mjs --check && node scripts/check-docs.mjs",
+    "test": "npm run check",
+    "site:sync": "node site/scripts/sync-docs.mjs",
+    "site:dev": "npm --prefix site run dev",
+    "site:build": "npm run site:sync && npm --prefix site run build",
+    "site:check": "node scripts/check-site-links.mjs"
+  }
+}

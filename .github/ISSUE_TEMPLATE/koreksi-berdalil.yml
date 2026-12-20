@@ -1,0 +1,53 @@
+name: Koreksi berdalil
+description: Sampaikan koreksi, sanggahan, atau kritik atas isi dan standar, disertai landasan hukum.
+title: "Koreksi: "
+labels: ["koreksi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Koreksi diterima dari siapa pun. Syaratnya: sertakan landasan agar dapat dikaji.
+        Jangan memuat data pribadi. Laporan tentang **orang** tidak diproses di sini; ikuti SECURITY.md atau kanal tertutup yang tercantum pada dokumen.
+  - type: input
+    id: bagian
+    attributes:
+      label: Bagian yang dikoreksi
+      description: Halaman, ID keputusan (DK-xxx), atau ID dalil (Q-, H-, L-, S-xxx).
+    validations:
+      required: true
+  - type: textarea
+    id: keliru
+    attributes:
+      label: Apa yang menurut Anda keliru
+    validations:
+      required: true
+  - type: dropdown
+    id: jenis
+    attributes:
+      label: Jenis landasan
+      multiple: true
+      options:
+        - Ayat Al-Qur'an
+        - Hadis
+        - Pendapat ulama
+        - Hukum positif
+        - Bukti teknis
+    validations:
+      required: true
+  - type: textarea
+    id: landasan
+    attributes:
+      label: Landasan
+      description: "Ayat: surat dan ayat. Hadis: kitab, nomor, derajat dan penilainya. Ulama: nama, karya, halaman atau tautan asli. Peraturan: nama, nomor, tahun, pasal, tautan resmi."
+    validations:
+      required: true
+  - type: textarea
+    id: hubungan
+    attributes:
+      label: Hubungan landasan dengan bagian yang dikoreksi
+    validations:
+      required: true
+  - type: textarea
+    id: berbeda
+    attributes:
+      label: Pendapat atau penilaian lain yang berbeda (bila ada)

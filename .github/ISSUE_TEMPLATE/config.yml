@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Melaporkan kerentanan
+    url: https://github.com/fentonmartin/taaruf-universe/security/advisories/new
+    about: Jangan melaporkan masalah keamanan lewat isu publik.

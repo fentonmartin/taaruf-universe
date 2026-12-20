@@ -1,0 +1,152 @@
+/* Taaruf Universe docs theme.
+   Follows the visual language of the owner's sites (fen.my.id, lab.fen.my.id):
+   monochrome, liquid-glass surfaces, dark and light themes,
+   Plus Jakarta Sans for headings and Inter for body text. Fonts are self-hosted. */
+@import '@fontsource-variable/inter';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/plus-jakarta-sans/800.css';
+
+:root {
+  --font-brand: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+  --sl-font: var(--font-body);
+  --sl-text-h1: 2.1rem;
+  --radius: 16px;
+  --glass-edge: rgba(255, 255, 255, 0.16);
+}
+
+/* ---------- dark (default) ---------- */
+:root,
+:root[data-theme='dark'] {
+  --sl-color-bg: #0b0d10;
+  --sl-color-bg-nav: rgba(16, 19, 24, 0.62);
+  --sl-color-bg-sidebar: rgba(16, 19, 24, 0.4);
+  --sl-color-bg-inline-code: rgba(255, 255, 255, 0.08);
+  --sl-color-hairline: rgba(255, 255, 255, 0.1);
+  --sl-color-hairline-light: rgba(255, 255, 255, 0.14);
+  --sl-color-hairline-shade: rgba(255, 255, 255, 0.06);
+  --sl-color-white: #f5f5f7;
+  --sl-color-gray-1: #e3e3e8;
+  --sl-color-gray-2: #c4c4cb;
+  --sl-color-gray-3: #8e8e93;
+  --sl-color-gray-4: #5b616b;
+  --sl-color-gray-5: #2c3138;
+  --sl-color-gray-6: #1a1e24;
+  --sl-color-black: #0b0d10;
+  --sl-color-accent-low: #23272e;
+  --sl-color-accent: #d1d1d6;
+  --sl-color-accent-high: #f5f5f7;
+  --glass: rgba(255, 255, 255, 0.06);
+  --blob-a: #3a3f47;
+  --blob-b: #1c1f24;
+  --blob-c: #5b616b;
+}
+
+/* ---------- light ---------- */
+:root[data-theme='light'] {
+  --sl-color-bg: #f4f5f7;
+  --sl-color-bg-nav: rgba(255, 255, 255, 0.7);
+  --sl-color-bg-sidebar: rgba(255, 255, 255, 0.5);
+  --sl-color-bg-inline-code: rgba(17, 17, 19, 0.07);
+  --sl-color-hairline: rgba(17, 17, 19, 0.1);
+  --sl-color-hairline-light: rgba(17, 17, 19, 0.14);
+  --sl-color-hairline-shade: rgba(17, 17, 19, 0.06);
+  --sl-color-white: #111113;
+  --sl-color-gray-1: #2c2c2e;
+  --sl-color-gray-2: #48484a;
+  --sl-color-gray-3: #6e6e73;
+  --sl-color-gray-4: #9aa3b0;
+  --sl-color-gray-5: #d5dae2;
+  --sl-color-gray-6: #e6e9ee;
+  --sl-color-gray-7: #f4f5f7;
+  --sl-color-black: #ffffff;
+  --sl-color-accent-low: #e6e9ee;
+  --sl-color-accent: #2c2c2e;
+  --sl-color-accent-high: #111113;
+  --glass: rgba(255, 255, 255, 0.55);
+  --glass-edge: rgba(255, 255, 255, 0.95);
+  --blob-a: #ffffff;
+  --blob-b: #d5dae2;
+  --blob-c: #e6e9ee;
+}
+
+/* soft blobs behind the glass, so the blur has something to refract */
+body {
+  background:
+    radial-gradient(40% 35% at 15% 10%, var(--blob-a), transparent 70%),
+    radial-gradient(35% 40% at 85% 55%, var(--blob-b), transparent 70%),
+    radial-gradient(30% 30% at 60% 5%, var(--blob-c), transparent 70%),
+    var(--sl-color-bg);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4,
+.site-title,
+.sl-markdown-content :is(h1, h2, h3, h4) {
+  font-family: var(--font-brand);
+  letter-spacing: -0.015em;
+}
+h1 { font-weight: 800; }
+h2, h3 { font-weight: 700; }
+
+/* glass header and sidebar */
+header.header,
+.sidebar-pane {
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(160%);
+}
+
+/* content surfaces */
+.sl-markdown-content :is(table) {
+  display: block;
+  overflow-x: auto;
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: var(--radius);
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+.sl-markdown-content table thead th {
+  font-family: var(--font-brand);
+  font-weight: 700;
+}
+.sl-markdown-content pre {
+  border-radius: var(--radius);
+  border: 1px solid var(--sl-color-hairline-light);
+}
+.sl-markdown-content blockquote {
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--glass);
+}
+.sl-markdown-content :not(pre) > code {
+  border-radius: 8px;
+}
+
+/* keep IDs such as DK-001 on one line */
+.sl-markdown-content td:first-child { white-space: nowrap; }
+
+/* Arabic text */
+[dir='rtl'][lang='ar'] {
+  font-family: 'Noto Naskh Arabic', 'Amiri', 'Scheherazade New', 'Traditional Arabic', serif;
+  font-size: 1.35rem;
+  line-height: 2.1;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  background: var(--glass);
+  border: 1px solid var(--sl-color-hairline-light);
+}
+
+/* hero on the home page */
+.hero h1 {
+  font-family: var(--font-brand);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* the generated registers are long; keep entries scannable */
+.sl-markdown-content hr { margin-block: 2rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; }
+}
