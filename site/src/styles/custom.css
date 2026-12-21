@@ -1,6 +1,5 @@
 /* Taaruf Universe docs theme.
-   Follows the visual language of the owner's sites (fen.my.id, lab.fen.my.id):
-   monochrome, liquid-glass surfaces, dark and light themes,
+   Visual language: monochrome, liquid-glass surfaces, dark and light themes,
    Plus Jakarta Sans for headings and Inter for body text. Fonts are self-hosted. */
 @import '@fontsource-variable/inter';
 @import '@fontsource/plus-jakarta-sans/600.css';
