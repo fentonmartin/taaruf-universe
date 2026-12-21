@@ -234,8 +234,22 @@ header.header,
 
 /* collapsible side panels (desktop) */
 @media (min-width: 50rem) {
-  html[data-hide-left] { --sl-sidebar-width: 0px; --sl-content-inline-start: 0px; }
+  /* Keep --sl-sidebar-width: Starlight also uses it for the width of the right-hand contents column. */
+  /* must out-rank Starlight's [data-astro-cid][data-has-sidebar] rule on <html> */
+  html[data-hide-left][data-has-sidebar] { --sl-content-inline-start: 0px; }
   html[data-hide-left] .sidebar-pane { display: none; }
+}
+/* mobile menu footer: language first, light/dark last */
+.mobile-preferences .lang-switch { order: 2; }
+.mobile-preferences .theme-toggle:not(.panel-toggle) { order: 3; }
+
+/* header tools, left to right: GitHub, left panel, right panel, language, light/dark (always last) */
+@media (min-width: 50rem) {
+  header.header .right-group { gap: 0.5rem; }
+  header.header .right-group .social-icons { order: 0; margin-inline-end: 0.5rem; }
+  header.header .right-group .panel-toggle { order: 1; }
+  header.header .right-group .lang-switch { order: 2; }
+  header.header .right-group .theme-toggle:not(.panel-toggle) { order: 3; }
 }
 @media (min-width: 72rem) {
   html[data-hide-right] .right-sidebar-container { display: none; }

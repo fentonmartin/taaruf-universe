@@ -19,10 +19,12 @@ const L = en
 </div>
 
 <style>
-  .tools { display: inline-flex; align-items: center; gap: 0.5rem; }
-  .panel-toggle { display: none; }
-  @media (min-width: 50rem) { .panel-left { display: inline-grid; } }
-  @media (min-width: 72rem) { .panel-right { display: inline-grid; } }
+  /* the buttons become direct flex items of the header group, so the page CSS can order them */
+  .tools { display: contents; }
+  /* two classes, so this wins over .theme-toggle's display regardless of source order */
+  .theme-toggle.panel-toggle { display: none; }
+  @media (min-width: 50rem) { .theme-toggle.panel-left { display: inline-grid; } }
+  @media (min-width: 72rem) { .theme-toggle.panel-right { display: inline-grid; } }
   .panel-toggle[aria-pressed='false'] { opacity: 0.55; }
   .theme-toggle {
     display: inline-grid; place-items: center;
