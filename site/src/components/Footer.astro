@@ -1,0 +1,47 @@
+---
+// The default footer (edit link, last update, previous/next) followed by one consistent row of site links.
+import Default from '@astrojs/starlight/components/Footer.astro';
+const route = Astro.locals.starlightRoute;
+const en = route?.locale === 'en';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const prefix = en ? `${base}/en` : base;
+const repo = process.env.SITE_REPO || 'fentonmartin/taaruf-universe';
+const links = en
+  ? [
+      ['Privacy and cookies', `${prefix}/tentang/privasi/`],
+      ['Terms of use', `${prefix}/tentang/syarat/`],
+      ['Security policy', `https://github.com/${repo}/security/policy`],
+      ['License (MIT)', `https://github.com/${repo}/blob/master/LICENSE`],
+      ['Sitemap', `${base}/sitemap-index.xml`],
+      ['llms.txt', `${base}/llms.txt`],
+    ]
+  : [
+      ['Privasi dan cookie', `${prefix}/tentang/privasi/`],
+      ['Syarat penggunaan', `${prefix}/tentang/syarat/`],
+      ['Kebijakan keamanan', `https://github.com/${repo}/security/policy`],
+      ['Lisensi (MIT)', `https://github.com/${repo}/blob/master/LICENSE`],
+      ['Peta situs', `${base}/sitemap-index.xml`],
+      ['llms.txt', `${base}/llms.txt`],
+    ];
+const note = en
+  ? 'Open standards and evidence, run for the community. Not a fatwa and not legal advice.'
+  : 'Standar dan dalil terbuka, dikelola untuk umat. Bukan fatwa dan bukan nasihat hukum.';
+---
+
+<Default {...Astro.props}><slot /></Default>
+<div class="site-footer">
+  <nav aria-label={en ? 'Site information' : 'Informasi situs'}>
+    <ul>
+      {links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+    </ul>
+  </nav>
+  <p>{note}</p>
+</div>
+
+<style>
+  .site-footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--sl-color-hairline); font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+  .site-footer ul { list-style: none; margin: 0 0 0.5rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; }
+  .site-footer a { color: var(--sl-color-gray-2); text-decoration: none; }
+  .site-footer a:hover, .site-footer a:focus-visible { color: var(--sl-color-text-accent); text-decoration: underline; }
+  .site-footer p { margin: 0; }
+</style>

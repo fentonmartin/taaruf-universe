@@ -1,7 +1,7 @@
 ---
 title: "Source methodology"
 description: "Accepted sources, hadith grading rules, how evidence is read and re-checked, and the limits of the methodology."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draft"
 ---
 
@@ -65,3 +65,14 @@ Each entry has a verification column that explains what was read and what was no
 3. Link it from the decisions that use it in `data/keputusan.json`.
 4. Run `npm run render` and then `npm run check`.
 5. Submit a pull request that explains the relation between the evidence and the decision.
+
+## 8. Transparency about how this was written
+
+These documents were written by the project owner with the help of artificial intelligence tools for designing, writing, and editing. So that this help does not replace the sources:
+
+- Quotations of verses, hadith, and regulations are taken from their sources (section 4), not from a model's memory, and are checked automatically.
+- Class A decisions without a verified basis are rejected by the automated check (DK-073).
+- The project owner reviews the content before it is published, and anyone can correct it with evidence (DK-040).
+- The only images on the site are the logo and its derived icons; there are no AI-generated illustrations.
+
+This disclosure is made because honesty about itself is a principle of this project (DK-003).

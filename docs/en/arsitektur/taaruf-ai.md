@@ -1,7 +1,7 @@
 ---
 title: "Taaruf AI"
 description: "The AI assistant for the ta'aruf process: its role, boundaries, evidence corpus, and how it is tested."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draft"
 ---
 

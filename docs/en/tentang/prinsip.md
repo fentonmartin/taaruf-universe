@@ -1,7 +1,7 @@
 ---
 title: "Principles and guardrails"
 description: "Non-negotiable principles, the limits of claims, and how decisions are classified and examined."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draft"
 ---
 
@@ -10,6 +10,8 @@ status: "draft"
 Taaruf Universe aims to help the ta'aruf process that leads to marriage, in a way that protects the honor of all parties. This aim rests on the statement of Allah about getting to know one another (Q-001), on intention as the determinant of deeds (H-001), and on the purpose of marriage: tranquility, love, and mercy (Q-014). Decision: DK-001.
 
 The ecosystem is **not** a dating service, entertainment, or a venue for aimless acquaintance. People who do not intend to marry are not served by the core features.
+
+Taaruf Universe is run for the community and done for the sake of Allah. For that reason users' data and trust are treated as an amanah (Q-010), good is done through cooperation (Q-009), and the standards are open so that they can be advised on and corrected with evidence (H-014, DK-040). Its technical form is in the [technical design](../arsitektur/rancangan-teknis.md).
 
 ## 2. Non-negotiable principles
 

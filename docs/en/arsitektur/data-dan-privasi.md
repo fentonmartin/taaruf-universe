@@ -1,7 +1,7 @@
 ---
 title: "Data and privacy"
 description: "Data classes, legal bases for processing, user rights, impact assessment, incidents, and obligations under Government Regulation No. 33 of 2026."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draft, not legal advice"
 ---
 

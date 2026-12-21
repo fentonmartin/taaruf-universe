@@ -1,7 +1,7 @@
 ---
 title: "Metodologi sumber"
 description: "Sumber yang diterima, aturan derajat hadis, cara membaca dan memeriksa ulang dalil, dan batas metodologi."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draf"
 ---
 
@@ -65,3 +65,14 @@ Tiap entri memiliki kolom verifikasi yang menjelaskan apa yang dibaca dan apa ya
 3. Tautkan dari keputusan yang memakainya pada `data/keputusan.json`.
 4. Jalankan `npm run render` lalu `npm run check`.
 5. Ajukan permintaan perubahan yang menjelaskan hubungan dalil dengan keputusan.
+
+## 8. Transparansi penyusunan
+
+Dokumen ini disusun oleh pemilik proyek dengan bantuan alat kecerdasan buatan untuk merancang, menulis, dan menyunting. Agar bantuan itu tidak menggantikan sumber:
+
+- Kutipan ayat, hadis, dan peraturan diambil dari sumbernya (bagian 4), bukan dari ingatan model, dan diperiksa otomatis.
+- Keputusan kelas A tanpa dasar terverifikasi ditolak oleh pemeriksaan otomatis (DK-073).
+- Pemilik proyek meninjau isi sebelum terbit, dan siapa pun dapat mengoreksinya dengan dalil (DK-040).
+- Gambar pada situs hanya logo dan ikon turunannya; tidak ada ilustrasi buatan AI.
+
+Penyebutan ini dibuat karena kejujuran tentang diri sendiri menjadi prinsip proyek ini (DK-003).

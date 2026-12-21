@@ -1,0 +1,30 @@
+# Taaruf Universe
+
+> Ekosistem digital nirlaba yang memberdayakan taaruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi. Situs ini memuat dokumentasi rancangan, register dalil terverifikasi, dan daftar keputusan. Isinya draf, bukan fatwa dan bukan nasihat hukum.
+
+Bahasa: Indonesia (utama, berlaku bila ada perbedaan) dan English (terjemahan).
+
+## Mulai
+- [Beranda](https://fen.my.id/taaruf-universe/): ringkasan proyek
+- [Prinsip dan rambu](https://fen.my.id/taaruf-universe/tentang/prinsip/): prinsip yang tidak dapat ditawar dan batas klaim
+- [Glosarium](https://fen.my.id/taaruf-universe/tentang/glosarium/)
+
+## Arsitektur
+- [Ekosistem](https://fen.my.id/taaruf-universe/arsitektur/ekosistem/)
+- [Taaruf Framework](https://fen.my.id/taaruf-universe/arsitektur/framework/)
+- [Rancangan teknis](https://fen.my.id/taaruf-universe/arsitektur/rancangan-teknis/)
+- [Data dan privasi](https://fen.my.id/taaruf-universe/arsitektur/data-dan-privasi/)
+
+## Dalil dan keputusan
+- [Metodologi](https://fen.my.id/taaruf-universe/dalil/metodologi/): cara dalil diambil dan diperiksa
+- [Register dalil](https://fen.my.id/taaruf-universe/dalil/register/)
+- [Daftar keputusan](https://fen.my.id/taaruf-universe/keputusan/daftar/)
+
+## Kebijakan situs
+- [Privasi dan cookie](https://fen.my.id/taaruf-universe/tentang/privasi/): tanpa akun, cookie, analitik, atau pelacak
+- [Syarat penggunaan](https://fen.my.id/taaruf-universe/tentang/syarat/)
+- [Kebijakan keamanan](https://github.com/fentonmartin/taaruf-universe/security/policy)
+
+## Sumber
+- [Repositori](https://github.com/fentonmartin/taaruf-universe): kode, data, dan dokumen (lisensi MIT; teks dalil tunduk pada sumbernya)
+- [Peta situs](https://fen.my.id/taaruf-universe/sitemap-index.xml)

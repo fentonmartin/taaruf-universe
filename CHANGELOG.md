@@ -2,6 +2,14 @@
 
 Format versi `[XX].[Y].[ZZZ]`. Lihat [docs/tentang/versi.md](docs/tentang/versi.md).
 
+## 26.3.000 (2026-12-21)
+
+- Halaman baru: rancangan teknis produk (niat dan amanah, komponen, aturan yang ditegakkan sistem, keamanan, pengujian, tahapan pengerjaan).
+- Halaman baru: privasi dan cookie, dan syarat penggunaan, untuk situs dokumentasi.
+- Metodologi: bagian transparansi penyusunan (bantuan AI, sumber, tinjauan).
+- Prinsip: pernyataan niat dan amanah.
+- Situs: footer seragam dengan tautan kebijakan, peta situs, llms.txt, kebijakan referrer dan CSP lewat meta, deskripsi tanpa tanda petik, kartu bagikan (og.png) diperbaiki agar teks tidak terpotong.
+
 ## 26.2.003 (2026-12-21)
 
 - Menyembunyikan menu kiri atau daftar isi kanan hanya menyembunyikan isinya; tata letak, konten, dan panel lainnya tidak bergeser.

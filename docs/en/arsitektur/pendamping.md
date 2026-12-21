@@ -1,7 +1,7 @@
 ---
 title: "Companion"
 description: "The role of the companion, three routes for those who have no one, requirements, and behavioral guardrails."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draft"
 ---
 

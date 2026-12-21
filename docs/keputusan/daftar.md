@@ -1,7 +1,7 @@
 ---
 title: "Daftar keputusan dan dasarnya"
 description: "Seluruh keputusan dan fitur beserta dasar syar'i atau hukum, jenis dasar, dan statusnya."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "dihasilkan otomatis dari data/"
 ---
 

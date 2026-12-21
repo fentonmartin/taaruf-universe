@@ -1,7 +1,7 @@
 ---
 title: "Prinsip dan rambu"
 description: "Prinsip yang tidak dapat ditawar, batas klaim, dan cara keputusan dikelompokkan serta diperiksa."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draf"
 ---
 
@@ -10,6 +10,8 @@ status: "draf"
 Taaruf Universe bertujuan membantu proses ta'aruf yang berujung pada pernikahan, dengan cara yang menjaga kehormatan semua pihak. Tujuan ini bertumpu pada firman Allah tentang saling mengenal (Q-001), pada niat sebagai penentu amal (H-001), dan pada tujuan pernikahan: ketenteraman, cinta, dan kasih sayang (Q-014). Keputusan: DK-001.
 
 Ekosistem ini **bukan** layanan pacaran, hiburan, atau ajang berkenalan tanpa arah. Orang yang belum berniat menikah tidak dilayani oleh fitur inti.
+
+Taaruf Universe dikelola untuk umat dan dikerjakan karena Allah. Karena itu data dan kepercayaan pengguna diperlakukan sebagai amanah (Q-010), kebajikan dikerjakan dengan tolong-menolong (Q-009), dan standar dibuka agar dapat dinasihati dan dikoreksi dengan dalil (H-014, DK-040). Wujud teknisnya ada pada [rancangan teknis](../arsitektur/rancangan-teknis.md).
 
 ## 2. Prinsip yang tidak dapat ditawar
 

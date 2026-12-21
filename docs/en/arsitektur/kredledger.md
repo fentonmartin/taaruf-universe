@@ -1,7 +1,7 @@
 ---
 title: "Kredledger: the trust engine"
 description: "The role of Kredledger as the mandatory record engine for verified profiles, data boundaries, and interface requirements."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draft, decision made; implementation and API contract pending"
 ---
 

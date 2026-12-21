@@ -1,7 +1,7 @@
 ---
 title: "Koreksi terbuka"
 description: "Cara siapa pun mengoreksi isi dan standar dengan landasan hukum, serta batas koreksi atas orang."
-versi: "26.2.003"
+versi: "26.3.000"
 status: "draf"
 ---
 

@@ -14,12 +14,12 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Taaruf Universe',
-      description: "Ekosistem digital nirlaba yang memberdayakan ta'aruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi.",
+      description: 'Ekosistem digital nirlaba yang memberdayakan taaruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi.',
       defaultLocale: 'root',
       locales: { root: { label: 'Indonesia', lang: 'id' }, en: { label: 'English', lang: 'en' } },
       favicon: '/favicon.ico',
       logo: { light: './src/assets/logo-light.png', dark: './src/assets/logo-dark.png', alt: 'Taaruf Universe' },
-      components: { ThemeSelect: './src/components/ThemeSelect.astro', LanguageSelect: './src/components/LanguageSelect.astro' },
+      components: { Footer: './src/components/Footer.astro', ThemeSelect: './src/components/ThemeSelect.astro', LanguageSelect: './src/components/LanguageSelect.astro' },
       social: [{ icon: 'github', label: 'GitHub', href: `https://github.com/${REPO}` }],
       editLink: { baseUrl: `https://github.com/${REPO}/edit/master/docs/` },
       customCss: ['./src/styles/custom.css'],
@@ -33,10 +33,14 @@ export default defineConfig({
         { tag: 'meta', attrs: { name: 'twitter:image', content: `${SITE}${BASE}/og.png` } },
         { tag: 'meta', attrs: { name: 'theme-color', content: '#0b0d10' } },
         { tag: 'meta', attrs: { name: 'color-scheme', content: 'dark light' } },
+        // GitHub Pages cannot send response headers, so the policies that can be expressed in markup are set here.
+        { tag: 'meta', attrs: { name: 'referrer', content: 'strict-origin-when-cross-origin' } },
+        { tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'" } },
+        { tag: 'link', attrs: { rel: 'alternate', type: 'text/plain', href: `${BASE}/llms.txt`, title: 'llms.txt' } },
       ],
       sidebar: [
-        { label: 'Mulai', translations: { en: 'Start' }, items: ['index', 'tentang/prinsip', 'tentang/glosarium', 'tentang/versi'] },
-        { label: 'Arsitektur', translations: { en: 'Architecture' }, items: ['arsitektur/ekosistem', 'arsitektur/framework', 'arsitektur/kredledger', 'arsitektur/taaruf-ai', 'arsitektur/matchmaking-beradab', 'arsitektur/pendamping', 'arsitektur/data-dan-privasi'] },
+        { label: 'Mulai', translations: { en: 'Start' }, items: ['index', 'tentang/prinsip', 'tentang/glosarium', 'tentang/versi', 'tentang/privasi', 'tentang/syarat'] },
+        { label: 'Arsitektur', translations: { en: 'Architecture' }, items: ['arsitektur/ekosistem', 'arsitektur/framework', 'arsitektur/kredledger', 'arsitektur/taaruf-ai', 'arsitektur/matchmaking-beradab', 'arsitektur/pendamping', 'arsitektur/data-dan-privasi', 'arsitektur/rancangan-teknis'] },
         { label: 'Tata kelola', translations: { en: 'Governance' }, items: ['tata-kelola/koreksi-terbuka', 'tata-kelola/yayasan-dan-kemitraan'] },
         { label: 'Dalil dan keputusan', translations: { en: 'Evidence and decisions' }, items: ['dalil/metodologi', 'dalil/register', 'dalil/quran', 'dalil/hadis', 'dalil/hukum', 'keputusan/daftar'] },
         { label: 'Rencana', translations: { en: 'Plan' }, items: ['rencana/peta-jalan', 'rencana/risiko', 'rencana/pertanyaan-terbuka'] },
