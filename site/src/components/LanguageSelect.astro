@@ -1,0 +1,39 @@
+---
+// Two-state language switch (ID / EN) in the same round glass style as the theme button.
+// Switches to the same page in the other language; the choice is remembered.
+const BASE = '/taaruf-universe';
+const path = Astro.url.pathname;
+const isEn = path.startsWith(`${BASE}/en/`) || path === `${BASE}/en`;
+const rest = isEn ? path.slice(`${BASE}/en`.length) || '/' : path.slice(BASE.length) || '/';
+const idHref = `${BASE}${rest}`;
+const enHref = `${BASE}/en${rest}`;
+const label = isEn ? 'Ganti ke Bahasa Indonesia' : 'Switch to English';
+---
+<div class="lang-switch" role="group" aria-label={isEn ? 'Language' : 'Bahasa'}>
+  <a href={idHref} hreflang="id" lang="id" class:list={[{ active: !isEn }]} aria-current={!isEn ? 'true' : undefined} data-lang="id" title="Bahasa Indonesia">ID</a>
+  <a href={enHref} hreflang="en" lang="en" class:list={[{ active: isEn }]} aria-current={isEn ? 'true' : undefined} data-lang="en" title="English">EN</a>
+</div>
+
+<style>
+  .lang-switch {
+    display: inline-flex; align-items: center; gap: 2px; padding: 3px; height: 2.4rem;
+    border: 1px solid var(--sl-color-hairline-light);
+    border-radius: 999px;
+    background: var(--glass);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  }
+  a {
+    display: inline-grid; place-items: center; min-width: 2.1rem; height: 100%; padding: 0 0.55rem;
+    border-radius: 999px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em;
+    color: var(--sl-color-gray-3); text-decoration: none; transition: background 0.15s ease, color 0.15s ease;
+  }
+  a:hover { color: var(--sl-color-white); }
+  a.active { background: var(--sl-color-white); color: var(--sl-color-black); }
+</style>
+
+<script>
+  document.addEventListener('click', (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('.lang-switch a');
+    if (a) try { localStorage.setItem('taaruf-lang', a.dataset.lang || 'id'); } catch {}
+  });
+</script>

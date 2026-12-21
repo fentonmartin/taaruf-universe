@@ -2,7 +2,7 @@
 // Rules: structure, links, source IDs, source gate, grade gate, typography, hygiene.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, DOCS, walk, dalil, keputusan, JENIS_DASAR, STATUS } from './lib.mjs';
+import { ROOT, DOCS, walk, dalil, keputusan, JENIS_DASAR, STATUS, readJson, DATA } from './lib.mjs';
 
 const errors = [];
 const err = (m) => errors.push(m);
@@ -33,8 +33,8 @@ for (const x of D) if (weak(x)) err(`dalil ${x.id}: ada penilai yang menilai lem
 const typeOf = (id) => dById.get(id)?.tipe;
 for (const k of K) {
   for (const f of ['id', 'judul', 'pernyataan', 'kelas', 'jenis_dasar', 'status']) if (!k[f]) err(`keputusan ${k.id}: field kosong: ${f}`);
-  if (!JENIS_DASAR[k.jenis_dasar]) err(`keputusan ${k.id}: jenis_dasar tidak dikenal`);
-  if (!STATUS[k.status]) err(`keputusan ${k.id}: status tidak dikenal`);
+  if (!JENIS_DASAR.id[k.jenis_dasar]) err(`keputusan ${k.id}: jenis_dasar tidak dikenal`);
+  if (!STATUS.id[k.status]) err(`keputusan ${k.id}: status tidak dikenal`);
   for (const d of k.dasar) if (!dById.has(d)) err(`keputusan ${k.id}: dasar tidak ada: ${d}`);
   const types = k.dasar.map(typeOf);
   if (k.kelas === 'A') {
@@ -48,8 +48,31 @@ for (const k of K) {
   } else err(`keputusan ${k.id}: kelas harus A atau B`);
 }
 
+
+// 3b. English parity: every decision and source has an English translation, every page has an English twin
+{
+  const enK = readJson(path.join(DATA, 'en', 'keputusan.json'));
+  const enD = readJson(path.join(DATA, 'en', 'dalil.json'));
+  const enQ = readJson(path.join(DATA, 'en', 'quran.json'));
+  for (const k of K) {
+    const e = enK[k.id];
+    if (!e) { err(`en/keputusan: ${k.id} tidak ada terjemahan`); continue; }
+    for (const f of ['judul', 'pernyataan', 'catatan', 'alasan']) if (!!k[f] !== !!e[f]) err(`en/keputusan ${k.id}: bidang ${f} tidak sepadan dengan versi Indonesia`);
+  }
+  for (const x of D) {
+    const e = enD[x.id];
+    if (!e) { err(`en/dalil: ${x.id} tidak ada terjemahan`); continue; }
+    if (!e.judul || !e.verifikasi) err(`en/dalil ${x.id}: judul atau verifikasi kosong`);
+    if ((x.tipe === 'hukum' || x.tipe === 'ulama') && !e.id_teks) err(`en/dalil ${x.id}: id_teks kosong`);
+    if (x.tipe === 'quran' && !enQ[x.id]) err(`en/quran: ${x.id} tidak ada`);
+    if (x.tipe === 'hadis' && !x.en_teks) err(`dalil ${x.id}: teks Inggris hadis kosong`);
+  }
+  const idPages = walk(DOCS).filter((f) => !f.includes(`${path.sep}en${path.sep}`)).map((f) => path.relative(DOCS, f));
+  for (const rel of idPages) if (!fs.existsSync(path.join(DOCS, 'en', rel))) err(`docs/en/${rel.replaceAll('\\', '/')}: terjemahan Inggris tidak ada`);
+}
+
 // 4. docs: front matter, links, references, typography
-const files = walk(DOCS);
+const files = walk(DOCS); // includes docs/en
 const exists = (p) => fs.existsSync(p);
 for (const f of files) {
   const rel = path.relative(ROOT, f).replaceAll('\\', '/');
@@ -66,7 +89,7 @@ for (const f of files) {
     const abs = path.resolve(path.dirname(f), target);
     if (!exists(abs)) err(`${rel}: tautan rusak: ${m[1]}`);
   }
-  if (!rel.startsWith('docs/dalil/') && !rel.startsWith('docs/keputusan/')) {
+  if (!/^docs\/(en\/)?(dalil|keputusan)\//.test(rel)) {
     for (const m of body.matchAll(/\b(DK-\d{3})\b/g)) if (!kById.has(m[1])) err(`${rel}: ${m[1]} tidak ada di data/keputusan.json`);
     for (const m of body.matchAll(/\b([QHLS]-\d{3})\b/g)) if (!dById.has(m[1])) err(`${rel}: ${m[1]} tidak ada di data/dalil.json`);
   }

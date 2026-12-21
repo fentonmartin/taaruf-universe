@@ -1,13 +1,13 @@
 ---
 title: "Kredledger: mesin kepercayaan"
 description: "Peran Kredledger sebagai mesin catatan klaim terverifikasi, apa yang dicatat, apa yang tidak, dan persyaratan antarmukanya."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf, integrasi belum diuji"
 ---
 
 ## 1. Peran
 
-Kredledger adalah **mesin kepercayaan** Taaruf Universe (DK-071): catatan **klaim terverifikasi** tentang seseorang, yang dapat ditunjukkan sebagian atas kemauan pemiliknya. Ia dikembangkan sebagai proyek tersendiri. Dokumen ini hanya menetapkan apa yang dibutuhkan Universe dari mesin itu, tanpa menyalin spesifikasi internalnya. Antarmuka dan batasnya ditetapkan melalui catatan keputusan arsitektur (ADR) sebelum integrasi.
+Kredledger adalah **mesin kepercayaan** Taaruf Universe (DK-071): catatan **klaim terverifikasi** tentang seseorang, yang dapat ditunjukkan sebagian saja atas kehendak pemiliknya. Kredledger dikembangkan sebagai proyek tersendiri. Dokumen ini hanya menetapkan apa yang dibutuhkan Universe dari mesin itu, tanpa menyalin spesifikasi internalnya. Antarmuka dan batasnya ditetapkan melalui catatan keputusan arsitektur (ADR) sebelum integrasi.
 
 > **Belum dikonfirmasi.** Kecocokan Kredledger dengan klaim atas **perorangan** dan dengan batas **tanpa skor** (DK-030) belum diuji. Persyaratan di bawah adalah persyaratan Universe; bila Kredledger belum memenuhinya, yang diubah adalah integrasinya, bukan persyaratannya.
 
@@ -31,17 +31,17 @@ Dari sisi hukum, kegiatan penskoran atau pemantauan sistematis atas orang dan pe
 
 Verifikasi wajah memproses data biometrik, yaitu data spesifik (L-001). Persetujuan eksplisit dan penilaian dampak diperlukan lebih dulu (DK-035; L-003, L-004). Usia minimum 19 tahun (DK-019; L-010).
 
-Tingkat akses mengikuti klaim: tanpa akun hanya membaca konten; punya profil butuh identitas; **mengajukan atau menerima Izin lihat butuh identitas dan pendamping terdaftar**; Nazhar butuh klaim dua arah.
+Tingkat akses mengikuti klaim: tanpa akun hanya dapat membaca konten; memiliki profil memerlukan identitas; **mengajukan atau menerima Izin lihat memerlukan identitas dan pendamping terdaftar**; Nazhar memerlukan klaim dua arah.
 
 ## 4. Referensi atas permintaan
 
 Pengganti ulasan adalah **referensi atas permintaan** (DK-031):
 
 - Diminta oleh pendamping peminat yang serius, kepada orang yang ditunjuk **pemilik** sendiri.
-- Orang yang dimintai pertimbangan dipercaya (H-012, H-013), sehingga ia menjawab jujur dan menjaga amanah majelis (H-028).
-- Yang disampaikan hanya keadaan sekarang yang relevan: kewajiban dasar agama, akhlak dalam pergaulan, dan kemampuan menanggung tanggung jawab nikah. Preseden: Nabi menyebut keadaan para peminang kepada Fatimah binti Qais ketika ia meminta pertimbangan (H-011).
-- Bila cukup berkata "ia tidak cocok untukmu", tidak boleh merinci (S-002).
-- Tidak disimpan di profil, tidak dapat diteruskan, dan dihapus setelah kasus ditutup. Tidak ada jumlah ulasan yang ditampilkan.
+- Orang yang dimintai pertimbangan dipercaya (H-012, H-013), sehingga yang bersangkutan menjawab dengan jujur dan menjaga amanah majelis (H-028).
+- Yang disampaikan hanya keadaan sekarang yang relevan: kewajiban dasar agama, akhlak dalam pergaulan, dan kemampuan menanggung tanggung jawab nikah. Preseden: Nabi menyebut keadaan para peminang kepada Fatimah binti Qais ketika Fatimah meminta pertimbangan (H-011).
+- Bila cukup dikatakan "ia tidak cocok untukmu", maka tidak boleh dirinci (S-002).
+- Referensi tidak disimpan di profil, tidak dapat diteruskan, dan dihapus setelah kasus ditutup. Tidak ada jumlah ulasan yang ditampilkan.
 
 ## 5. Persyaratan antarmuka
 
@@ -55,7 +55,7 @@ Pengganti ulasan adalah **referensi atas permintaan** (DK-031):
 | 6 | Tidak ada data pribadi pada rantai publik; bila rantai dipakai, hanya bukti kriptografis tanpa identitas | DK-034; L-002 |
 | 7 | Laporan penyalahgunaan masuk protokol tertutup; hasilnya pembatasan akun, bukan label yang tampil | DK-032 |
 
-Hak penghapusan (L-002) tidak dapat dipenuhi pada catatan yang tak dapat diubah bila ia memuat data pribadi. Karena itu persyaratan 6 berlaku.
+Hak penghapusan (L-002) tidak dapat dipenuhi pada catatan yang tidak dapat diubah bila memuat data pribadi. Karena itu persyaratan 6 berlaku.
 
 ## 6. Penomoran versi
 

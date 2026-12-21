@@ -2,7 +2,7 @@
  {
   "id": "DK-001",
   "judul": "Tujuan produk",
-  "pernyataan": "Produk membantu proses ta'aruf yang bertujuan pernikahan. Ia bukan layanan pacaran atau hiburan.",
+  "pernyataan": "Produk membantu proses ta'aruf yang bertujuan menuju pernikahan. Produk ini bukan layanan pacaran ataupun hiburan.",
   "kelas": "A",
   "dasar": [
    "Q-001",
@@ -11,13 +11,13 @@
   ],
   "jenis_dasar": "nash",
   "status": "ditetapkan",
-  "catatan": "Sesuai visi pada blueprint pemilik produk.",
+  "catatan": "Sesuai visi awal proyek.",
   "alasan": ""
  },
  {
   "id": "DK-002",
   "judul": "Rambu Islam dan adab tidak dapat ditawar",
-  "pernyataan": "Seluruh fitur harus sesuai rambu Islam dan adab. Fitur yang bertentangan dibuang, bukan diubah menjadi pengecualian.",
+  "pernyataan": "Seluruh fitur harus sesuai dengan rambu Islam dan adab. Fitur yang bertentangan dihapus, bukan dijadikan pengecualian.",
   "kelas": "A",
   "dasar": [
    "Q-015",
@@ -25,13 +25,13 @@
   ],
   "jenis_dasar": "nash",
   "status": "ditetapkan",
-  "catatan": "Keputusan pemilik produk, 21 Desember 2026.",
+  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026.",
   "alasan": ""
  },
  {
   "id": "DK-003",
   "judul": "Batas klaim kesyariahan",
-  "pernyataan": "Produk tidak menyatakan diri bersertifikat, difatwakan, atau disetujui ulama. Klaim yang diizinkan hanya: disusun mengikuti dalil yang tercantum dan terbuka untuk koreksi.",
+  "pernyataan": "Produk tidak menyatakan diri bersertifikat, difatwakan, atau disetujui ulama. Klaim yang diizinkan hanya bahwa produk disusun mengikuti dalil yang tercantum dan terbuka untuk koreksi.",
   "kelas": "A",
   "dasar": [
    "Q-012",
@@ -45,7 +45,7 @@
  {
   "id": "DK-004",
   "judul": "AI tidak memberi fatwa",
-  "pernyataan": "Asisten AI hanya mengutip korpus dalil terverifikasi. Di luar korpus ia menolak menjawab dan merujuk pengguna kepada orang berilmu.",
+  "pernyataan": "Asisten AI hanya mengutip korpus dalil yang telah diverifikasi. Di luar korpus, asisten menolak menjawab dan merujuk pengguna kepada orang berilmu.",
   "kelas": "A",
   "dasar": [
    "Q-012",
@@ -76,7 +76,7 @@
  {
   "id": "DK-010",
   "judul": "Tidak ada percakapan langsung dua calon tanpa pendamping",
-  "pernyataan": "Seluruh komunikasi calon berlangsung lewat pendamping atau ruang yang dibaca pendamping. Tidak ada pesan pribadi antar calon.",
+  "pernyataan": "Seluruh komunikasi calon berlangsung melalui pendamping atau ruang yang dibaca pendamping. Tidak ada pesan pribadi antarcalon.",
   "kelas": "A",
   "dasar": [
    "H-006",
@@ -87,7 +87,7 @@
   ],
   "jenis_dasar": "penerapan",
   "status": "usulan",
-  "catatan": "Hadis melarang khalwat secara fisik. Penerapannya pada percakapan daring pribadi adalah ijtihad produk (menutup jalan kepada larangan). Terbuka untuk koreksi berdalil.",
+  "catatan": "Hadis melarang khalwat secara fisik. Penerapannya pada percakapan daring pribadi adalah ijtihad produk, sebagai langkah menutup jalan menuju larangan itu. Terbuka untuk koreksi berdalil.",
   "alasan": ""
  },
  {
@@ -109,7 +109,7 @@
  {
   "id": "DK-012",
   "judul": "Izin lihat CV hanya bagi yang berazam meminang",
-  "pernyataan": "Permintaan melihat CV mensyaratkan pernyataan azam serius menikah dan pendamping terdaftar.",
+  "pernyataan": "Permintaan melihat CV mewajibkan pernyataan azam serius menikah dan pendamping yang terdaftar.",
   "kelas": "A",
   "dasar": [
    "H-009",
@@ -118,13 +118,13 @@
   ],
   "jenis_dasar": "pendapat-ulama",
   "status": "perlu-penguatan",
-  "catatan": "Syarat azam diambil dari satu pendapat ulama (sumber sekunder, S-001). Perlu dikuatkan dengan karya asli dan pendapat ulama lain.",
+  "catatan": "Syarat azam diambil dari satu pendapat ulama (sumber sekunder, S-001). Perlu dikuatkan dengan karya aslinya dan pendapat ulama lain.",
   "alasan": ""
  },
  {
   "id": "DK-013",
   "judul": "Tidak ada katalog atau penelusuran orang",
-  "pernyataan": "Individu tidak dapat menelusuri atau menjelajahi daftar orang. Peminat hanya dapat mengajukan permintaan atas calon yang dikenalkan lewat pendamping.",
+  "pernyataan": "Individu tidak dapat menelusuri atau menjelajahi daftar orang. Peminat hanya dapat mengajukan permintaan atas calon yang dikenalkan melalui pendamping.",
   "kelas": "A",
   "dasar": [
    "S-001",
@@ -132,19 +132,19 @@
   ],
   "jenis_dasar": "pendapat-ulama",
   "status": "perlu-penguatan",
-  "catatan": "Dasar: syarat 'bukan untuk mengetahui banyak perempuan' (S-001).",
+  "catatan": "Dasar: syarat \"bukan untuk mengetahui banyak perempuan\" (S-001).",
   "alasan": ""
  },
  {
   "id": "DK-014",
   "judul": "Kuota permintaan aktif",
-  "pernyataan": "Setiap orang dibatasi jumlah permintaan Izin lihat yang aktif bersamaan (usulan 3).",
+  "pernyataan": "Setiap orang dibatasi jumlah permintaan Izin lihat yang aktif secara bersamaan (diusulkan 3).",
   "kelas": "B",
   "dasar": [],
   "jenis_dasar": "kebijakan",
   "status": "usulan",
   "catatan": "",
-  "alasan": "Angka adalah parameter desain untuk menegakkan DK-013. Dapat diubah lewat pengujian pilot."
+  "alasan": "Angka ini adalah parameter rancangan untuk menegakkan DK-013 dan dapat diubah berdasarkan hasil uji coba."
  },
  {
   "id": "DK-015",
@@ -160,13 +160,13 @@
   ],
   "jenis_dasar": "nash",
   "status": "usulan",
-  "catatan": "Dasar: persetujuan calon (UU 1/1974 Pasal 6(1); KHI Pasal 16-17) dan teladan penolakan atau diam yang tidak dijelaskan (H-002).",
+  "catatan": "Dasar: persetujuan calon (UU 1/1974 Pasal 6(1); KHI Pasal 16-17) dan teladan penolakan atau sikap diam tanpa penjelasan (H-002).",
   "alasan": ""
  },
  {
   "id": "DK-016",
-  "judul": "Kunci kandidat pada tahap khitbah",
-  "pernyataan": "Calon yang sedang dalam khitbah tidak dapat menerima permintaan Izin lihat baru dari pihak lain.",
+  "judul": "Calon yang sedang dikhitbah tidak menerima permintaan baru",
+  "pernyataan": "Calon yang sedang berada dalam khitbah tidak dapat menerima permintaan Izin lihat baru dari pihak lain.",
   "kelas": "A",
   "dasar": [
    "H-015",
@@ -179,8 +179,8 @@
  },
  {
   "id": "DK-017",
-  "judul": "Wali dikonfirmasi manusia; sistem tidak menggantikan wali",
-  "pernyataan": "Untuk perempuan, wali terkonfirmasi sebelum permintaan diproses. Bila wali nasab tidak ada atau enggan, diarahkan ke jalur wali hakim menurut ketentuan resmi.",
+  "judul": "Wali dikonfirmasi oleh manusia; sistem tidak menggantikan wali",
+  "pernyataan": "Untuk perempuan, wali sudah terkonfirmasi sebelum permintaan diproses. Bila wali nasab tidak ada atau enggan, pengguna diarahkan ke jalur wali hakim sesuai ketentuan resmi.",
   "kelas": "A",
   "dasar": [
    "H-017",
@@ -221,7 +221,7 @@
   ],
   "jenis_dasar": "hukum-positif",
   "status": "kewajiban-hukum",
-  "catatan": "Batas usia adalah ketentuan hukum positif. Nash tidak menetapkan angka; ia mengaitkan dengan baligh dan kesiapan.",
+  "catatan": "Batas usia adalah ketentuan hukum positif. Nash tidak menetapkan angka; nash mengaitkannya dengan balig dan kesiapan.",
   "alasan": ""
  },
  {
@@ -242,8 +242,8 @@
  },
  {
   "id": "DK-021",
-  "judul": "Pendamping sejenis kelamin sebagai bawaan",
-  "pernyataan": "Pendamping sejenis kelamin dengan pesertanya, kecuali wali menetapkan lain.",
+  "judul": "Pendamping sejenis kelamin sebagai pengaturan awal",
+  "pernyataan": "Pendamping sama jenis kelaminnya dengan peserta, kecuali wali menetapkan lain.",
   "kelas": "B",
   "dasar": [
    "Q-002",
@@ -252,7 +252,7 @@
   "jenis_dasar": "kebijakan",
   "status": "usulan",
   "catatan": "",
-  "alasan": "Tidak ada nash langsung yang diverifikasi untuk aturan ini. Alasan: menjaga pandangan dan kenyamanan. Perlu dikaji."
+  "alasan": "Tidak ada nash langsung yang diverifikasi untuk aturan ini. Alasannya: menjaga pandangan dan kenyamanan. Perlu dikaji."
  },
  {
   "id": "DK-022",
@@ -265,7 +265,7 @@
   ],
   "jenis_dasar": "kebijakan",
   "status": "usulan",
-  "catatan": "Syariat membolehkan imbalan jasa yang disepakati (H-029, Q-011). Pilihan 'tetap' lebih ketat daripada syarat minimal.",
+  "catatan": "Syariat membolehkan imbalan jasa yang disepakati (H-029, Q-011). Pilihan biaya tetap lebih ketat daripada syarat minimal.",
   "alasan": "Mencegah dorongan memaksakan pertemuan."
  },
  {
@@ -280,7 +280,7 @@
   ],
   "jenis_dasar": "penerapan",
   "status": "usulan",
-  "catatan": "Skor dan pencocokan memicu penilaian dampak (UU PDP Pasal 34(2)(d),(e)). Tidak menilai fisik, suku, atau kekayaan; nash mengutamakan agama (H-022) tetapi tidak melarang pertimbangan lain, sehingga ini kebijakan produk.",
+  "catatan": "Skor dan pencocokan memicu penilaian dampak (UU PDP Pasal 34(2)(d),(e)). Sistem tidak menilai fisik, suku, atau kekayaan; nash mengutamakan agama (H-022) tetapi tidak melarang pertimbangan lain, sehingga ini kebijakan produk.",
   "alasan": ""
  },
  {
@@ -304,7 +304,7 @@
  {
   "id": "DK-031",
   "judul": "Referensi atas permintaan",
-  "pernyataan": "Referensi tentang seseorang hanya diberikan atas permintaan pendamping peminat serius, kepada orang yang ditunjuk pemilik, terbatas pada keadaan sekarang yang relevan, secukupnya, tidak disimpan di profil, dan tidak dapat diteruskan.",
+  "pernyataan": "Referensi tentang seseorang hanya diberikan atas permintaan pendamping peminat serius, kepada orang yang ditunjuk pemilik, terbatas pada keadaan terkini yang relevan, secukupnya, tidak disimpan di profil, dan tidak dapat diteruskan.",
   "kelas": "A",
   "dasar": [
    "H-011",
@@ -321,7 +321,7 @@
  {
   "id": "DK-032",
   "judul": "Laporan tentang individu melalui kanal tertutup",
-  "pernyataan": "Sanggahan atau laporan tentang seseorang tidak dipublikasikan. Ia masuk kanal tertutup dan diperiksa kebenarannya sebelum tindakan.",
+  "pernyataan": "Sanggahan atau laporan tentang seseorang tidak dipublikasikan. Laporan itu masuk ke kanal tertutup dan diperiksa kebenarannya sebelum ada tindakan.",
   "kelas": "A",
   "dasar": [
    "Q-004",
@@ -364,8 +364,8 @@
  },
  {
   "id": "DK-035",
-  "judul": "Verifikasi identitas mempertimbangkan data biometrik",
-  "pernyataan": "Verifikasi wajah memperlakukan data biometrik sebagai data spesifik: persetujuan eksplisit dan penilaian dampak lebih dulu.",
+  "judul": "Verifikasi wajah diperlakukan sebagai pemrosesan data biometrik",
+  "pernyataan": "Verifikasi wajah memproses data biometrik, yang tergolong data spesifik. Persetujuan eksplisit dan penilaian dampak harus diperoleh lebih dahulu.",
   "kelas": "A",
   "dasar": [
    "L-001",
@@ -390,7 +390,7 @@
   ],
   "jenis_dasar": "nash",
   "status": "ditetapkan",
-  "catatan": "Keputusan pemilik produk, 21 Desember 2026: koreksi harus menyertakan landasan hukum untuk dikaji.",
+  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026: koreksi harus menyertakan landasan hukum untuk dikaji.",
   "alasan": ""
  },
  {
@@ -409,7 +409,7 @@
  },
  {
   "id": "DK-042",
-  "judul": "Koreksi atas orang tidak dilakukan terbuka",
+  "judul": "Koreksi atas orang tidak dilakukan secara terbuka",
   "pernyataan": "Tidak ada kolom komentar atau ulasan publik pada profil atau pendamping.",
   "kelas": "A",
   "dasar": [
@@ -432,13 +432,13 @@
   ],
   "jenis_dasar": "kebijakan",
   "status": "ditetapkan",
-  "catatan": "Keputusan pemilik produk, 21 Desember 2026. Tidak ada nash yang mewajibkan atau melarang pembentukan dewan. Risiko diterima: tanpa peninjau independen, kesalahan dalil lebih mungkin lolos. Ditinjau ulang bila koreksi berdalil menuntutnya.",
-  "alasan": "Alasan pemilik: pendekatan edukatif yang berpegang pada dalil, dengan koreksi terbuka bagi siapa pun."
+  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026. Tidak ada nash yang mewajibkan atau melarang pembentukan dewan. Risiko yang diterima: tanpa peninjau independen, kesalahan dalil lebih mungkin lolos. Keputusan ini ditinjau ulang bila koreksi berdalil menuntutnya.",
+  "alasan": "Pemilik produk memilih pendekatan edukatif yang berpegang pada dalil, dengan koreksi terbuka bagi siapa pun."
  },
  {
   "id": "DK-044",
   "judul": "Profil tidak publik",
-  "pernyataan": "Tidak ada profil publik, direktori orang, atau halaman profil yang dapat dicari. Akses hanya Privat, Izin lihat, dan Nazhar.",
+  "pernyataan": "Tidak ada profil publik, direktori orang, atau halaman profil yang dapat dicari. Akses hanya melalui Privat, Izin lihat, dan Nazhar.",
   "kelas": "A",
   "dasar": [
    "H-023",
@@ -448,7 +448,7 @@
   ],
   "jenis_dasar": "penerapan",
   "status": "ditetapkan",
-  "catatan": "Keputusan pemilik produk, 21 Desember 2026.",
+  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026.",
   "alasan": ""
  },
  {
@@ -461,13 +461,13 @@
   ],
   "jenis_dasar": "hukum-positif",
   "status": "usulan",
-  "catatan": "Susunan organ dikonfirmasi notaris. 'Pengawas' adalah organ hukum, bukan pengawas syariah.",
+  "catatan": "Susunan organ dikonfirmasi oleh notaris. \"Pengawas\" adalah organ menurut undang-undang, bukan pengawas syariah.",
   "alasan": ""
  },
  {
   "id": "DK-046",
   "judul": "Pemisahan sosial dan komersial",
-  "pernyataan": "Sponsor, afiliasi, dan iklan hanya pada ranah komersial dan konten publik. Tidak ada di dalam proses, profil, atau jawaban AI. Data pengguna tidak pernah dibagikan ke mitra.",
+  "pernyataan": "Sponsor, afiliasi, dan iklan hanya pada ranah komersial dan konten publik. Tidak ada yang masuk ke dalam proses, profil, atau jawaban AI. Data pengguna tidak pernah dibagikan kepada mitra.",
   "kelas": "A",
   "dasar": [
    "Q-010",
@@ -482,7 +482,7 @@
  {
   "id": "DK-050",
   "judul": "Persetujuan eksplisit per tujuan, dapat ditarik",
-  "pernyataan": "Pemrosesan data berdasar persetujuan eksplisit untuk tujuan tertentu, dan persetujuan dapat ditarik kapan saja.",
+  "pernyataan": "Pemrosesan data berdasarkan persetujuan eksplisit untuk tujuan tertentu, dan persetujuan dapat ditarik kapan saja.",
   "kelas": "A",
   "dasar": [
    "L-003",
@@ -523,7 +523,7 @@
  {
   "id": "DK-053",
   "judul": "Transfer lintas negara memerlukan dasar hukum",
-  "pernyataan": "Mengirim data ke penyedia model di luar negeri hanya dengan dasar sesuai Pasal 56 dan perjanjian pemrosesan; data dimasking.",
+  "pernyataan": "Data hanya boleh dikirim ke penyedia model di luar negeri dengan dasar yang sesuai dengan Pasal 56 UU PDP dan perjanjian pemrosesan, serta dalam keadaan disamarkan.",
   "kelas": "A",
   "dasar": [
    "L-007"
@@ -549,8 +549,8 @@
  },
  {
   "id": "DK-055",
-  "judul": "Petugas pelindungan data",
-  "pernyataan": "PPDP ditunjuk bila ambang Pasal 53 terpenuhi, dan dipertimbangkan sejak pilot.",
+  "judul": "Pejabat atau petugas pelindungan data",
+  "pernyataan": "Pejabat atau petugas pelindungan data pribadi ditunjuk bila syarat pada Pasal 53 UU PDP terpenuhi, dan penunjukannya dipertimbangkan sejak tahap uji coba.",
   "kelas": "A",
   "dasar": [
    "L-006",
@@ -563,8 +563,8 @@
  },
  {
   "id": "DK-056",
-  "judul": "Patuh PP 33/2026",
-  "pernyataan": "Kewajiban PP 33/2026 dipetakan dan dipenuhi sebelum 16 Januari 2027.",
+  "judul": "Mematuhi PP 33/2026",
+  "pernyataan": "Kewajiban dalam PP 33/2026 dipetakan dan dipenuhi sebelum 16 Januari 2027.",
   "kelas": "A",
   "dasar": [
    "L-008"
@@ -589,7 +589,7 @@
  },
  {
   "id": "DK-058",
-  "judul": "Data kesehatan dan keuangan paling dibatasi",
+  "judul": "Data kesehatan dan keuangan dibatasi paling ketat",
   "pernyataan": "Data kesehatan dan keuangan pribadi tidak dibuka pada lapisan A dan hanya atas persetujuan per tahap.",
   "kelas": "A",
   "dasar": [
@@ -605,40 +605,40 @@
  {
   "id": "DK-070",
   "judul": "Format versi [XX].[Y].[ZZZ]",
-  "pernyataan": "Artefak diberi versi tahun.versi.perbaikan, mis. 26.1.000. XX = tahun generasi arsitektur, Y = rilis fitur (mulai 1), ZZZ = perbaikan (tiga digit).",
+  "pernyataan": "Artefak diberi versi dengan format tahun.versi.perbaikan, misalnya 26.1.000. XX adalah tahun generasi arsitektur, Y adalah rilis fitur (dimulai dari 1), dan ZZZ adalah perbaikan (tiga digit).",
   "kelas": "B",
   "dasar": [],
   "jenis_dasar": "kebijakan",
   "status": "ditetapkan",
-  "catatan": "Keputusan pemilik, 21 Desember 2026.",
-  "alasan": "Kejelasan versi dan keselarasan dengan konvensi Kredledger."
+  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026.",
+  "alasan": "Kejelasan versi dan keselarasan dengan konvensi penomoran Kredledger."
  },
  {
   "id": "DK-071",
   "judul": "Kredledger sebagai mesin kepercayaan",
-  "pernyataan": "Catatan klaim terverifikasi dijalankan oleh Kredledger. Antarmuka dan batasnya ditetapkan melalui ADR.",
+  "pernyataan": "Catatan klaim terverifikasi dijalankan oleh Kredledger. Antarmuka dan batasnya ditetapkan melalui catatan keputusan arsitektur.",
   "kelas": "B",
   "dasar": [],
   "jenis_dasar": "kebijakan",
   "status": "ditetapkan",
-  "catatan": "Keputusan pemilik, 21 Desember 2026. Kecocokan dengan subjek perorangan dan tanpa skor belum dikonfirmasi.",
-  "alasan": "Mesin kepercayaan terpisah yang sudah direncanakan pemilik."
+  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026. Kecocokan Kredledger dengan subjek perorangan dan dengan batas tanpa skor belum dikonfirmasi.",
+  "alasan": "Mesin kepercayaan yang dikembangkan terpisah oleh pemilik produk."
  },
  {
   "id": "DK-072",
-  "judul": "Dokumen berbahasa Indonesia",
-  "pernyataan": "Dokumen utama berbahasa Indonesia. Ringkasan README tersedia dalam bahasa Inggris.",
+  "judul": "Dokumen dalam dua bahasa",
+  "pernyataan": "Dokumen tersedia dalam Bahasa Indonesia sebagai versi utama dan Bahasa Inggris sebagai terjemahan. Bila terdapat perbedaan, versi Indonesia yang berlaku.",
   "kelas": "B",
   "dasar": [],
   "jenis_dasar": "kebijakan",
   "status": "usulan",
   "catatan": "",
-  "alasan": "Pengguna sasaran berbahasa Indonesia dan dalil dikutip beserta terjemahan Indonesia."
+  "alasan": "Pengguna sasaran utama berbahasa Indonesia, sedangkan pembaca teknis dan mitra dapat membutuhkan versi Inggris."
  },
  {
   "id": "DK-073",
   "judul": "Gerbang sumber",
-  "pernyataan": "Keputusan kelas A tanpa dasar terverifikasi tidak boleh berstatus ditetapkan. Pemeriksaan dilakukan otomatis pada CI.",
+  "pernyataan": "Keputusan kelas A tanpa dasar terverifikasi tidak boleh berstatus ditetapkan. Pemeriksaan dilakukan secara otomatis pada CI.",
   "kelas": "B",
   "dasar": [],
   "jenis_dasar": "kebijakan",

@@ -1,7 +1,7 @@
 ---
 title: "Yayasan dan kemitraan"
 description: "Struktur badan yang direncanakan, pemisahan sosial dan komersial, dan prinsip kemitraan."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf, struktur hukum belum ditetapkan"
 ---
 
@@ -21,7 +21,7 @@ Kegiatan komersial berada pada badan terpisah. Yayasan dapat mendirikan badan us
 
 Pagar berikut berlaku pada semua tahap (DK-046):
 
-1. Sponsor, afiliasi, dan iklan hanya di ranah komersial dan konten publik.
+1. Sponsor, afiliasi, dan iklan hanya berada di ranah komersial dan konten publik.
 2. Tidak ada sponsor, iklan, atau rekomendasi vendor di dalam profil, Ruang Taaruf, atau jawaban AI.
 3. Data pengguna tidak pernah dibagikan ke mitra, sponsor, atau pengiklan. Pemrosesan dibatasi pada tujuan yang disetujui pengguna (L-003) dan data adalah amanah (Q-010).
 
@@ -34,9 +34,9 @@ Jenis kemitraan yang direncanakan:
 | Pendamping mitra | Murabbi, lembaga, komunitas, program ta'aruf | Terdaftar pada direktori; terikat kode adab; biaya tetap (DK-022) |
 | Lembaga pendidikan dan konseling | Kelas pranikah, konseling | Konten dan rujukan di ranah pengetahuan |
 | Vendor halal | Katering, perencana pernikahan, keuangan syariah | Hanya di ranah komersial; tidak masuk proses |
-| Program ta'aruf lain | Berbagi profil standar | Penggunaan asisten oleh mitra hanya lewat kontrak yang membawa seluruh batas pada [Taaruf AI](../arsitektur/taaruf-ai.md) |
+| Program ta'aruf lain | Berbagi profil standar | Penggunaan asisten oleh mitra hanya lewat kontrak yang memuat seluruh batas pada [Taaruf AI](../arsitektur/taaruf-ai.md) |
 
-Direktori lembaga dimulai kecil: 3 sampai 5 mitra yang dikenal dan diverifikasi manual, bukan direktori terbuka.
+Direktori lembaga dimulai dari skala kecil: 3 sampai 5 mitra yang dikenal dan diverifikasi manual, bukan direktori terbuka.
 
 ## 5. Keberlanjutan
 

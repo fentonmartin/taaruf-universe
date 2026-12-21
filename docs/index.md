@@ -1,7 +1,7 @@
 ---
 title: "Taaruf Universe"
 description: "Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada syariat dan adab Islam."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf, tahap perancangan"
 ---
 
@@ -19,8 +19,8 @@ status: "draf, tahap perancangan"
 
 | Lapisan | Peran | Dokumen |
 |---|---|---|
-| Kepercayaan | Yayasan nirlaba menjaga standar, kebijakan, dan laporan transparansi | [Yayasan dan kemitraan](tata-kelola/yayasan-dan-kemitraan.md) |
-| Identitas dan proses | Profil berstandar Taaruf Framework, izin lihat, ruang ta'aruf, asisten AI | [Framework](arsitektur/framework.md), [Taaruf AI](arsitektur/taaruf-ai.md) |
+| Kepercayaan | Yayasan nirlaba yang menjaga standar, kebijakan, dan laporan transparansi | [Yayasan dan kemitraan](tata-kelola/yayasan-dan-kemitraan.md) |
+| Identitas dan proses | Profil berstandar Taaruf Framework, Izin lihat, Ruang Taaruf, asisten AI | [Framework](arsitektur/framework.md), [Taaruf AI](arsitektur/taaruf-ai.md) |
 | Pengetahuan | Artikel dan alat edukasi yang menjadi sumber korpus dalil | [Ekosistem](arsitektur/ekosistem.md) |
 | Kemitraan | Lembaga, murabbi, dan komunitas pendamping | [Pendamping](arsitektur/pendamping.md) |
 | Mesin kepercayaan | Catatan klaim terverifikasi (Kredledger) | [Kredledger](arsitektur/kredledger.md) |
@@ -34,6 +34,6 @@ status: "draf, tahap perancangan"
 
 ## Batasan yang perlu diketahui
 
-- Dokumen ini bukan fatwa dan bukan nasihat hukum. Ia menghimpun dalil beserta penerapannya pada rancangan produk, dan setiap penerapan terbuka untuk dikoreksi.
+- Dokumen ini bukan fatwa dan bukan nasihat hukum. Dokumen ini menghimpun dalil beserta penerapannya pada rancangan produk, dan setiap penerapan terbuka untuk dikoreksi.
 - Beberapa rujukan masih berupa sumber sekunder dan ditandai jelas. Daftarnya ada pada [pertanyaan terbuka](rencana/pertanyaan-terbuka.md).
 - Versi dokumen mengikuti format `[XX].[Y].[ZZZ]`. Lihat [versi dan penomoran](tentang/versi.md).

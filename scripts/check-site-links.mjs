@@ -7,7 +7,7 @@ const DIST = path.join(ROOT, 'site', 'dist');
 const BASE = '/taaruf-universe';
 if (!fs.existsSync(DIST)) { console.error('site/dist tidak ada; jalankan npm run site:build dahulu'); process.exit(1); }
 
-const pages = walk(DIST, '.html');
+const pages = walk(DIST, '.html').filter((f) => path.basename(f) !== '404.html');
 const ids = new Map();
 const htmlOf = (f) => fs.readFileSync(f, 'utf8');
 for (const f of pages) {

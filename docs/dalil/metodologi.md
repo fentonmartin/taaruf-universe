@@ -1,7 +1,7 @@
 ---
 title: "Metodologi sumber"
 description: "Sumber yang diterima, aturan derajat hadis, cara membaca dan memeriksa ulang dalil, dan batas metodologi."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf"
 ---
 
@@ -28,7 +28,7 @@ Dua contoh yang diuji dan **dikecualikan** karena perbedaan penilaian pada datas
 
 | Hadis | Penilaian pada dataset | Keputusan |
 |---|---|---|
-| Jami' at-Tirmidzi no. 1084 (agama dan akhlak peminang) | Ahmad Shakir: hasan; Al-Albani: hasan; Zubair Ali Zai: daif | Tidak dipakai. Gantinya dasar lain (H-022) |
+| Jami' at-Tirmidzi no. 1084 (agama dan akhlak peminang) | Ahmad Shakir: hasan; Al-Albani: hasan; Zubair Ali Zai: daif | Tidak dipakai. Diganti dengan dasar lain (H-022) |
 | Sunan Ibnu Majah no. 2340 (tidak ada bahaya dan tidak membalas bahaya) | Al-Albani: sahih; Fuad Abdul Baqi: sahih; Syu'aib al-Arna'uth: sahih lighairihi; Zubair Ali Zai: daif | Tidak dipakai |
 
 Penilai yang tersedia pada dataset bukan seluruh ulama hadis. Aturan ini adalah aturan kehati-hatian produk, bukan putusan final tentang derajat hadis.
@@ -39,7 +39,7 @@ Penilai yang tersedia pada dataset bukan seluruh ulama hadis. Aturan ini adalah 
 |---|---|
 | Ayat | Diambil dari API equran.id (teks Arab dan terjemahan Kemenag) |
 | Hadis | Diambil dari dataset hadith-api (fawazahmed0) lewat jsDelivr: teks Arab, terjemahan Indonesia, terjemahan Inggris, dan penilaian derajat. Penomoran mengikuti Sunnah.com |
-| Muslim | Dataset memberi nomor bersub (misalnya 1480.01). Dokumen menulis nomor dasar dan nomor riwayat |
+| Muslim | Dataset memberi nomor dengan subnomor (misalnya 1480.01). Dokumen menulis nomor dasar dan nomor riwayat |
 | Peraturan | PDF resmi dari JDIH BPK diekstrak menjadi teks; kutipan dibersihkan dari galat pengenalan huruf dan hasilnya ditandai pada kolom verifikasi |
 
 Tiap entri memiliki kolom verifikasi yang menjelaskan apa yang dibaca dan apa yang belum. Pemeriksaan otomatis memastikan entri hadis memuat kata kunci yang sesuai dengan topiknya pada teks Inggris, agar nomor yang keliru tidak lolos.
@@ -54,9 +54,9 @@ Tiap entri memiliki kolom verifikasi yang menjelaskan apa yang dibaca dan apa ya
 ## 6. Batas
 
 - Sunnah.com menolak akses otomatis sehingga pembandingan langsung belum dilakukan oleh penyusun. Pembaca disarankan memeriksanya.
-- Terjemahan Indonesia hadis berasal dari dataset (bukan terjemahan resmi lembaga) dan memuat nama rawi pada sanad. Beberapa hadis belum memiliki terjemahan Indonesia dan memakai teks Inggris.
+- Terjemahan hadis dalam bahasa Indonesia berasal dari dataset (bukan terjemahan resmi lembaga) dan memuat nama rawi pada sanad. Beberapa hadis belum memiliki terjemahan Indonesia dan memakai teks Inggris.
 - Ringkasan pada beberapa entri (misalnya S-002 dan L-007) adalah ringkasan penyusun dan ditandai.
-- Perbedaan pendapat ulama tidak diurai di sini kecuali bila memengaruhi keputusan; ia dicatat pada [pertanyaan terbuka](../rencana/pertanyaan-terbuka.md).
+- Perbedaan pendapat ulama tidak diurai di sini kecuali bila memengaruhi keputusan; perbedaan itu dicatat pada [pertanyaan terbuka](../rencana/pertanyaan-terbuka.md).
 
 ## 7. Menambah dalil
 

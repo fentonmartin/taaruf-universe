@@ -1,7 +1,7 @@
 ---
 title: "Prinsip dan rambu"
 description: "Prinsip yang tidak dapat ditawar, batas klaim, dan cara keputusan dikelompokkan serta diperiksa."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf"
 ---
 
@@ -34,7 +34,7 @@ Produk ini tidak dibimbing oleh dewan pengawas syariah. Itu keputusan pemilik pr
 
 - Produk **tidak boleh** menyatakan diri "bersertifikat syariah", "difatwakan", "disetujui ulama", atau yang semakna.
 - Klaim yang **boleh**: "disusun mengikuti dalil berikut" disertai daftar dalilnya, dan "terbuka untuk koreksi".
-- Hal yang tidak diketahui tidak diikuti (Q-012) dan perkataan harus benar (Q-007). Karena itu, bila dalil belum ada atau masih sekunder, dokumen ini mengatakannya.
+- Mengikuti sesuatu yang tidak diketahui dilarang (Q-012) dan berkata benar diperintahkan (Q-007). Karena itu, bila dalil belum ada atau masih sekunder, dokumen ini menyebutkannya terus terang.
 
 Risiko yang diterima: tanpa peninjau independen, kesalahan dalil lebih mungkin lolos. Kompensasinya adalah dalil yang terbuka, korpus kecil yang dapat diperiksa siapa pun, dan [koreksi terbuka](../tata-kelola/koreksi-terbuka.md).
 
@@ -54,8 +54,8 @@ Setiap keputusan kelas A menyebut jenis dasarnya agar pembaca tahu seberapa kuat
 1. **Nash langsung.** Ayat atau hadis menyebut hal itu secara langsung.
 2. **Penerapan atas nash.** Nash menetapkan prinsipnya; penerapannya pada produk adalah ijtihad. Penerapan seperti ini ditandai agar dapat dikoreksi, misalnya menerapkan larangan khalwat pada percakapan daring pribadi (DK-010).
 3. **Hukum positif.** Ketentuan peraturan perundang-undangan Indonesia.
-4. **Pendapat ulama (sumber sekunder).** Pendapat yang dikutip lewat situs kajian. Berstatus *perlu penguatan* sampai dibaca pada karya asli.
-5. **Kebijakan desain.** Pilihan tanpa nash. Hanya boleh untuk kelas B atau keputusan yang berstatus *usulan*.
+4. **Pendapat ulama (sumber sekunder).** Pendapat yang dikutip lewat situs kajian. Berstatus *perlu penguatan* sampai dibaca pada karya aslinya.
+5. **Kebijakan rancangan.** Pilihan tanpa nash. Hanya boleh untuk kelas B atau keputusan yang berstatus *usulan*.
 
 ## 6. Cara mengoreksi
 

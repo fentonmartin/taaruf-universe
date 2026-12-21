@@ -1,18 +1,18 @@
 ---
 title: "Matchmaking beradab"
 description: "Cara sistem boleh membantu mempertemukan calon tanpa melanggar rambu: rambu wajib, alur Izin lihat, dan batas saran kandidat."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf"
 ---
 
-Taaruf Universe boleh membantu mempertemukan calon pasangan, dengan satu syarat yang tidak dapat ditawar: rambu Islam dan adab. Bila sebuah fitur bentrok dengan rambu, fiturnya yang dibuang (DK-002).
+Taaruf Universe boleh membantu mempertemukan calon pasangan, dengan satu syarat yang tidak dapat ditawar: rambu Islam dan adab. Bila sebuah fitur bertentangan dengan rambu, fitur itu yang dibuang (DK-002).
 
 ## 1. Rambu wajib
 
 | # | Rambu | Dasar | Wujud pada produk | Keputusan |
 |---|---|---|---|---|
 | 1 | Niat serius menikah | H-001, Q-001 | Pernyataan azam sebelum meminta lihat CV; tanpa obrolan bebas | DK-001, DK-012 |
-| 2 | **Tidak berkhalwat**; selalu ada pihak ketiga | H-006, H-007, H-008 | Tidak ada pesan pribadi antar calon; semua lewat pendamping atau ruang yang dibaca pendamping | DK-010 |
+| 2 | **Tidak berkhalwat**; selalu ada pihak ketiga | H-006, H-007, H-008 | Tidak ada pesan pribadi antarcalon; semua lewat pendamping atau ruang yang dibaca pendamping | DK-010 |
 | 3 | Menjaga pandangan dan aurat | Q-002, Q-003 | Foto hanya pada Nazhar atas persetujuan dua arah | DK-011 |
 | 4 | **Melihat calon dibolehkan bagi yang bertekad meminang**, dengan syarat | H-009, H-010, S-001 | Tidak ada penelusuran katalog; Izin lihat hanya dengan azam dan kuota | DK-012, DK-013, DK-014 |
 | 5 | Wali tidak digantikan | H-017, H-018, H-019, H-020, H-021, L-011 | Wali terkonfirmasi manusia; wali hakim lewat jalur resmi | DK-017 |
@@ -46,11 +46,11 @@ Peminat
 
 Kandidat yang sedang berada pada tahap khitbah tidak menerima permintaan baru (DK-016).
 
-Angka (3 permintaan, 90 hari) adalah parameter desain, bukan hasil dalil (DK-014). Ia dapat berubah berdasarkan pilot.
+Angka (3 permintaan, 90 hari) adalah parameter rancangan, bukan hasil dalil (DK-014). Angka itu dapat berubah berdasarkan hasil uji coba.
 
 ## 3. Saran kandidat
 
-Mulai tahap lanjut (setelah pilot tertutup lulus uji), sistem boleh menyarankan kandidat dengan batas berikut (DK-023):
+Mulai tahap lanjut (setelah uji coba tertutup lulus), sistem boleh menyarankan kandidat dengan batas berikut (DK-023):
 
 1. Saran **hanya kepada pendamping manusia**, bukan kepada individu. Pendamping boleh menolak saran.
 2. Hanya dari kriteria yang dinyatakan pengguna sendiri.
@@ -62,8 +62,8 @@ Dari sisi hukum, pencocokan dan penskoran tergolong pemrosesan berisiko tinggi y
 
 ## 4. Yang tidak akan dilakukan
 
-- Obrolan langsung antar calon.
+- Obrolan langsung antarcalon.
 - Katalog, pencarian, atau filter atas manusia.
 - Peringkat atau persentase "kecocokan".
 - Menampilkan alasan penolakan atau menandai orang yang menolak.
-- Meminta atau menerima uang antar pihak.
+- Meminta atau menerima uang antarpihak.

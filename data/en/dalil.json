@@ -1,0 +1,266 @@
+{
+ "Q-001": {
+  "judul": "Purpose of getting to know one another (ta'aruf)",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-002": {
+  "judul": "Command to lower the gaze (men)",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-003": {
+  "judul": "Command to lower the gaze and guard modesty (women)",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-004": {
+  "judul": "Verifying news (tabayyun)",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-005": {
+  "judul": "Prohibition of mockery",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-006": {
+  "judul": "Prohibition of suspicion, spying, and backbiting",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-007": {
+  "judul": "Speaking the truth",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-008": {
+  "judul": "Fulfilling promises and contracts",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-009": {
+  "judul": "Cooperating in righteousness",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-010": {
+  "judul": "Delivering trusts",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-011": {
+  "judul": "Trade by mutual consent",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-012": {
+  "judul": "Not following what one does not know",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-013": {
+  "judul": "Mutual counsel in truth and patience",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-014": {
+  "judul": "Purpose of marriage: tranquility, love, and mercy",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-015": {
+  "judul": "Submission to the decree of Allah and His Messenger",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "Q-016": {
+  "judul": "Asking those who have knowledge",
+  "verifikasi": "Text read directly from a primary digital source (equran.id)."
+ },
+ "H-001": {
+  "judul": "Intention",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-002": {
+  "judul": "Umar offers Hafsah to Uthman and Abu Bakr",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-003": {
+  "judul": "A woman offers herself to the Prophet",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-004": {
+  "judul": "A woman's consent before she is given in marriage",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-005": {
+  "judul": "A woman's consent before she is given in marriage",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-006": {
+  "judul": "Prohibition of seclusion without a mahram",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-007": {
+  "judul": "Prohibition of seclusion without a mahram",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-008": {
+  "judul": "The third party in seclusion",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-009": {
+  "judul": "Looking at a woman one intends to propose to",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-010": {
+  "judul": "Looking at a woman one intends to propose to",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-011": {
+  "judul": "Fatimah bint Qais seeks advice about her suitors",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-012": {
+  "judul": "One who is consulted is trusted",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-013": {
+  "judul": "One who is consulted is trusted",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-014": {
+  "judul": "Religion is sincere advice",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-015": {
+  "judul": "Prohibition of proposing over the proposal of one's brother",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-016": {
+  "judul": "Prohibition of proposing over the proposal of one's brother",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-017": {
+  "judul": "No marriage without a guardian",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-018": {
+  "judul": "No marriage without a guardian",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-019": {
+  "judul": "No marriage without a guardian",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-020": {
+  "judul": "Marriage without the guardian's permission; the ruler is the guardian",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-021": {
+  "judul": "Marriage without the guardian's permission",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-022": {
+  "judul": "Choosing the one who is committed to religion",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-023": {
+  "judul": "Concealing the faults of a fellow Muslim",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-024": {
+  "judul": "Concealing the faults of a fellow Muslim",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-025": {
+  "judul": "Definition of ghibah (backbiting)",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-026": {
+  "judul": "Avoiding suspicion and spying",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-027": {
+  "judul": "Honesty",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-028": {
+  "judul": "Gatherings are a trust",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "H-029": {
+  "judul": "The worker's wages must be paid",
+  "verifikasi": "Text and grade were read from the dataset; checking against Sunnah.com is recommended because Sunnah.com blocks automated access."
+ },
+ "L-001": {
+  "judul": "Specific and general personal data",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK. Note: the item \"kewarganegaraan\" (nationality) in paragraph (3) was not legible in the extraction result and was filled in based on the sequence of the item letters; check the original text.",
+  "rujukan": "Law No. 27 of 2022 (Personal Data Protection), Article 4",
+  "id_teks": "Article 4 paragraph (2): Specific Personal Data includes health data and information, biometric data, genetic data, criminal records, children's data, personal financial data, and/or other data in accordance with the provisions of laws and regulations. Article 4 paragraph (3): General Personal Data includes full name, sex, nationality, religion, marital status, and/or Personal Data combined to identify a person."
+ },
+ "L-002": {
+  "judul": "Rights of the data subject: erasure, withdrawal of consent, objection to automated decisions",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK.",
+  "rujukan": "Law No. 27 of 2022, Articles 8, 9, and 10",
+  "id_teks": "Article 8: A Personal Data Subject has the right to terminate the processing of, erase, and/or destroy Personal Data concerning himself or herself in accordance with the provisions of laws and regulations. Article 9: A Personal Data Subject has the right to withdraw the consent to the processing of Personal Data concerning himself or herself that has been given to the Personal Data Controller. Article 10 paragraph (1): A Personal Data Subject has the right to object to decision-making actions that are based solely on automated processing, including profiling, that give rise to legal consequences or have a significant impact on the Personal Data Subject."
+ },
+ "L-003": {
+  "judul": "Basis for processing personal data",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK (letters b to f are not quoted here).",
+  "rujukan": "Law No. 27 of 2022, Article 20",
+  "id_teks": "Article 20 paragraph (1): The Personal Data Controller must have a basis for processing Personal Data. Paragraph (2) letter a: the basis for processing includes explicit valid consent from the Personal Data Subject for 1 (one) or several specific purposes that have been communicated by the Personal Data Controller to the Personal Data Subject."
+ },
+ "L-004": {
+  "judul": "Personal Data Protection impact assessment",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK.",
+  "rujukan": "Law No. 27 of 2022, Article 34 paragraphs (1) and (2)",
+  "id_teks": "Paragraph (1): The Personal Data Controller must conduct a Personal Data Protection impact assessment where the processing of Personal Data has a potentially high risk to the Personal Data Subject. Paragraph (2): high-risk processing includes (a) automated decision-making that has legal consequences or a significant impact; (b) processing of specific Personal Data; (c) large-scale processing; (d) systematic evaluation, scoring, or monitoring of Personal Data Subjects; (e) matching or combining groups of data; (f) the use of new technology; and/or (g) processing that restricts the exercise of the rights of the Personal Data Subject."
+ },
+ "L-005": {
+  "judul": "Notification of Personal Data Protection failure",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK (the verb 'menyampaikan' (to deliver) was not legible in the extraction result; check the original text).",
+  "rujukan": "Law No. 27 of 2022, Article 46 paragraph (1)",
+  "id_teks": "In the event of a Personal Data Protection failure, the Personal Data Controller must deliver written notification no later than 3 x 24 (three times twenty-four) hours to the Personal Data Subject and the agency."
+ },
+ "L-006": {
+  "judul": "Personal Data Protection officer or functionary",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK.",
+  "rujukan": "Law No. 27 of 2022, Article 53 paragraph (1)",
+  "id_teks": "The Personal Data Controller and Personal Data Processor must appoint an officer or functionary who performs the Personal Data Protection function where: (a) the processing is for the purpose of public service; (b) the core activities are of a nature, scope, and/or purpose that requires regular and systematic monitoring of Personal Data on a large scale; and (c) the core activities consist of the processing of Personal Data on a large scale for specific Personal Data and/or data related to criminal offences."
+ },
+ "L-007": {
+  "judul": "Transfer of personal data outside the territory of Indonesia",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK (a summary of the paragraphs, not a full quotation).",
+  "rujukan": "Law No. 27 of 2022, Article 56 paragraphs (1) to (4)",
+  "id_teks": "The Personal Data Controller must ensure that the recipient country has a level of Personal Data Protection that is equal to or higher (paragraph 2); if this is not met, it must ensure that there is adequate and binding Personal Data Protection (paragraph 3); if paragraphs (2) and (3) are not met, it must obtain the consent of the Personal Data Subject (paragraph 4)."
+ },
+ "L-008": {
+  "judul": "Implementing regulation of the PDP Law and its effective date",
+  "verifikasi": "Read from the official copy published on the PPID website of a regional government and from a third-party regulation database; the text on JDIH BPK has not been found. The effective date (16 January 2027) is a calculation of six months from 16 July 2026.",
+  "rujukan": "Government Regulation No. 33 of 2026 (Implementing Regulation of the PDP Law), Articles 142 and 225",
+  "id_teks": "Article 225: This Government Regulation comes into force after 6 (six) months from the date of promulgation. Enacted and promulgated in Jakarta on 16 July 2026 (State Gazette of 2026 Number 88). Article 142 paragraph (1): The Personal Data Controller and Personal Data Processor must appoint a PPDP where the processing is for the purpose of public service, the core activities require regular and systematic monitoring of Personal Data on a large scale, and/or large-scale processing of specific Personal Data."
+ },
+ "L-009": {
+  "judul": "Validity of marriage and consent of both prospective spouses",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK.",
+  "rujukan": "Law No. 1 of 1974 (Marriage), Article 2 paragraph (1) and Article 6 paragraph (1)",
+  "id_teks": "Article 2 paragraph (1): A marriage is valid if it is conducted according to the law of the respective religion and belief of the parties. Article 6 paragraph (1): A marriage must be based on the consent of both prospective spouses."
+ },
+ "L-010": {
+  "judul": "Minimum age for marriage",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK. Note: Article 15 paragraph (1) of the KHI still states 16 years for the prospective wife; that provision has been displaced by this Law.",
+  "rujukan": "Law No. 16 of 2019 (amendment of the Marriage Law), Article 7 paragraph (1)",
+  "id_teks": "Marriage is permitted only if the man and the woman have reached the age of 19 (nineteen) years."
+ },
+ "L-011": {
+  "judul": "Pillars, consent of the prospective spouses, and the marriage guardian (wali)",
+  "verifikasi": "The same text was read in three sources (the BPHN file, a copy of the Presidential Instruction, and an online compilation). Document type: Presidential Instruction as a guideline, not a law.",
+  "rujukan": "Compilation of Islamic Law (KHI) (Presidential Instruction No. 1 of 1991), Articles 14, 16, 17, 19, 20, and 23",
+  "id_teks": "Article 14: To conduct a marriage there must be a prospective husband, a prospective wife, a marriage guardian (wali), two witnesses, and ijab and qabul (offer and acceptance). Article 16 paragraph (1): Marriage is based on the consent of the prospective spouses. Article 17 paragraph (2): If it turns out that the marriage is not consented to by one of the prospective spouses, the marriage cannot be conducted. Article 19: The marriage guardian (wali) in a marriage is a pillar that must be fulfilled for a female prospective spouse, who acts to give her in marriage. Article 20 paragraph (2): The marriage guardian (wali) consists of the wali nasab and the wali hakim. Article 23 paragraph (1): The wali hakim may act as marriage guardian (wali) only if the wali nasab does not exist, or it is not possible to bring him, or his place of residence is not known, or he is absent (gaib), or 'adlal, or unwilling."
+ },
+ "L-012": {
+  "judul": "Foundation: organs and non-profit nature",
+  "verifikasi": "Read from the official PDF copy on JDIH BPK. 'Pengawas' (Supervisor) here is a legal organ of the foundation, not a sharia supervisor.",
+  "rujukan": "Law No. 16 of 2001 (Foundations) Article 1 point 1, Article 2, Article 7 paragraph (1), Article 40; and Law No. 28 of 2004 Article 5 (amendment)",
+  "id_teks": "Article 1 point 1 (Law 16/2001): A foundation is a legal entity consisting of separated assets and designated to achieve certain objectives in the social, religious, and humanitarian fields, which has no members. Article 2: A foundation has organs consisting of the Patron, the Board, and the Supervisor. Article 7 paragraph (1): A foundation may establish a business entity whose activities accord with the aims and objectives of the foundation. Article 40 paragraph (1): The Supervisor is the organ of the Foundation that is tasked with supervising and giving advice to the Board in carrying out the activities of the Foundation. Article 5 paragraph (1) (as amended by Law 28/2004): the assets of the Foundation are prohibited from being transferred or distributed, directly or indirectly, whether in the form of salary, wages, or honoraria, or other forms that can be valued in money, to the Patron, the Board, and the Supervisor (with the exception in paragraph (2) for certain Board members)."
+ },
+ "S-001": {
+  "judul": "Conditions for looking at a prospective spouse according to Ibn Uthaymin",
+  "verifikasi": "Read from a search snippet, not the full page and not the original work of Ibn Uthaymin. It must be checked against the original work before being relied on as the sole basis. This is one scholar's opinion.",
+  "rujukan": "IslamQA (archive): conditions for looking at a woman who is being proposed to, quoting Shaykh Ibn Uthaymin",
+  "id_teks": "Conditions for the permissibility of looking at a woman whom one intends to propose to, according to Ibn Uthaymin: (1) it is done not while alone together; (2) without desire; (3) it is highly likely that the proposal will be accepted; (4) looking at what is customarily visible; (5) resolve to propose to her, namely that the looking is the result of his intention to go forward to the guardian (wali) to propose; as for one who wishes to get to know many women, it is not permitted."
+ },
+ "S-002": {
+  "judul": "Limits of information about a suitor or the person proposed to",
+  "verifikasi": "Read from an Arabic-language snippet; this brief translation was made by the compiler and is not an official translation. It needs to be checked by an Arabic speaker.",
+  "rujukan": "IslamQA (Arabic) no. 553797: limits on informing one suitor about the shortcomings of another",
+  "id_teks": "Summary translated by the compiler (this is an English translation of the compiler's Indonesian summary of an Arabic snippet): the person who is consulted may convey the condition of the suitor or the person proposed to that relates to religion, character, and the ability to bear the responsibilities of marriage, if the asker is serious; what is assessed is the present condition, not the past; this counts as advice, not ghibah; the answer is only for the suitor or his representative; and one must not exceed the limit that achieves the benefit (maslahah): if it suffices to say 'he is not suitable for you', then one must not give details."
+ }
+}

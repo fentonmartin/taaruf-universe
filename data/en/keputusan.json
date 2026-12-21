@@ -1,0 +1,212 @@
+{
+ "DK-001": {
+  "judul": "Product purpose",
+  "pernyataan": "The product assists a ta'aruf process aimed at marriage. This product is not a dating or entertainment service.",
+  "catatan": "In line with the initial project vision."
+ },
+ "DK-002": {
+  "judul": "Islamic guardrails and adab are non-negotiable",
+  "pernyataan": "All features must comply with the Islamic guardrails and adab. A conflicting feature is removed, not converted into an exception.",
+  "catatan": "Established by the product owner on 21 December 2026."
+ },
+ "DK-003": {
+  "judul": "Limit of sharia claims",
+  "pernyataan": "The product does not declare itself certified, issued a fatwa, or approved by scholars. The only permitted claim is: composed following the evidence listed and open to correction.",
+  "catatan": "A direct consequence of the decision to have no sharia supervisory board (DK-043)."
+ },
+ "DK-004": {
+  "judul": "AI does not issue fatwas",
+  "pernyataan": "The AI assistant only quotes the verified evidence corpus. Outside the corpus, the assistant declines to answer and refers the user to people of knowledge."
+ },
+ "DK-005": {
+  "judul": "Humans decide, AI assists the process",
+  "pernyataan": "The decision to accept, decline, marry, or stop always rests with humans (the candidate, the wali, the companion). The AI does not state that a match is suitable or unsuitable."
+ },
+ "DK-010": {
+  "judul": "No direct conversation between two candidates without a companion",
+  "pernyataan": "All communication between candidates takes place through a companion or a room read by a companion. There are no private messages between candidates.",
+  "catatan": "The hadith prohibits physical khalwat. Its application to private online conversation is a product ijtihad, as a step to close the path leading to that prohibition. Open to correction supported by evidence."
+ },
+ "DK-011": {
+  "judul": "Photos only at the Nazhar stage with two-way consent",
+  "pernyataan": "Photos are not shown under View permission. Photos are shown only at the Nazhar stage after both parties consent.",
+  "catatan": "The hadith permits looking for one who is determined to propose. Restricting this by stage is a precautionary policy."
+ },
+ "DK-012": {
+  "judul": "View permission for a CV only for one with azam to propose",
+  "pernyataan": "A request to view a CV requires a statement of serious azam to marry and a registered companion.",
+  "catatan": "The azam requirement is taken from one scholarly opinion (secondary source, S-001). It needs to be strengthened with original works and the opinions of other scholars."
+ },
+ "DK-013": {
+  "judul": "No catalog or searching of people",
+  "pernyataan": "Individuals cannot search or browse lists of people. An interested party can only submit a request regarding a candidate introduced through a companion.",
+  "catatan": "Basis: the condition 'not to get to know many women' (S-001)."
+ },
+ "DK-014": {
+  "judul": "Active request quota",
+  "pernyataan": "Each person is limited in the number of View permission requests that are active at the same time (proposed: 3).",
+  "alasan": "This number is a design parameter to enforce DK-013 and may be changed based on pilot results."
+ },
+ "DK-015": {
+  "judul": "A CV owner may decline without giving a reason",
+  "pernyataan": "A refusal requires no reason, is not labeled, and does not affect the trust record.",
+  "catatan": "Basis: the consent of the candidates (Law No. 1 of 1974 Article 6(1); Compilation of Islamic Law (KHI) Articles 16-17) and the example of a refusal or silence left unexplained (H-002)."
+ },
+ "DK-016": {
+  "judul": "A candidate under khitbah does not receive new requests",
+  "pernyataan": "A candidate who is in a khitbah cannot receive new View permission requests from other parties."
+ },
+ "DK-017": {
+  "judul": "The wali is confirmed by a human; the system does not replace the wali",
+  "pernyataan": "For a woman, the wali is confirmed before a request is processed. If the wali nasab is absent or unwilling, the matter is directed to the wali hakim route according to official provisions.",
+  "catatan": "The details of the authority of the wali hakim (especially in the case of a wali adhal) follow the decision of the religious court under Compilation of Islamic Law (KHI) Article 23(2)."
+ },
+ "DK-018": {
+  "judul": "The consent of both candidates is recorded",
+  "pernyataan": "The process does not continue without the consent of both candidates. Consent may be withdrawn."
+ },
+ "DK-019": {
+  "judul": "Minimum age of 19 years",
+  "pernyataan": "Users who are prospective spouses are at least 19 years old.",
+  "catatan": "The age limit is a provision of positive law. The nash does not set a number; it links the matter to baligh and readiness."
+ },
+ "DK-020": {
+  "judul": "A companion is mandatory for View permission",
+  "pernyataan": "There is no View permission without a registered companion on both sides. Three companion routes are available (personal, partner, assigned)."
+ },
+ "DK-021": {
+  "judul": "A companion of the same sex as the default",
+  "pernyataan": "The companion is of the same sex as the participant, unless the wali determines otherwise.",
+  "alasan": "There is no direct verified nash for this rule. Reason: guarding the gaze and comfort. It needs to be studied."
+ },
+ "DK-022": {
+  "judul": "Companion service fee is fixed, not a per-couple commission",
+  "pernyataan": "The compensation of a partner companion takes the form of a fixed fee. There is no commission on a successful match. A companion does not receive or pass on money between the parties.",
+  "catatan": "Sharia permits agreed compensation for services (H-029, Q-011). The fixed fee choice is stricter than the minimum requirement.",
+  "alasan": "To prevent an incentive to force meetings."
+ },
+ "DK-023": {
+  "judul": "Candidate suggestions only to a companion",
+  "pernyataan": "The system may suggest candidates only to a human companion, based on criteria stated by the user, accompanied by reasons that can be examined. There is no score, ranking, or compatibility percentage.",
+  "catatan": "Scoring and matching trigger an impact assessment (PDP Law Article 34(2)(d),(e)). It does not assess physical appearance, ethnicity, or wealth; the nash gives priority to religion (H-022) but does not prohibit other considerations, so this is a product policy."
+ },
+ "DK-030": {
+  "judul": "Kredledger contains only verifiable positive claims",
+  "pernyataan": "There is no person score, ranking, public review, or negative label on the trust record.",
+  "catatan": "Owner's decision: Kredledger becomes the trust engine. Its content is limited to verified positive claims."
+ },
+ "DK-031": {
+  "judul": "References on request",
+  "pernyataan": "A reference about a person is given only at the request of the companion of a serious interested party, to a person designated by the owner, limited to the relevant current circumstances, only as much as necessary, not stored in the profile, and not able to be forwarded.",
+  "catatan": "The detailed limits follow S-002 (secondary source)."
+ },
+ "DK-032": {
+  "judul": "Reports about individuals through a closed channel",
+  "pernyataan": "A rebuttal or report about a person is not published. It enters a closed channel and its truth is examined before any action."
+ },
+ "DK-033": {
+  "judul": "Claims can be revoked; the owner can see the issuer and the viewers",
+  "pernyataan": "Every claim can be revoked by the issuer or the owner. The owner can see who issued and who viewed their claims."
+ },
+ "DK-034": {
+  "judul": "No personal data on a public chain",
+  "pernyataan": "Personal data is not stored on a public blockchain. If a chain is used, only cryptographic proofs without identity are stored.",
+  "catatan": "The right to erasure (PDP Law Article 8) cannot be fulfilled on an immutable record if it contains personal data."
+ },
+ "DK-035": {
+  "judul": "Face verification is treated as biometric data processing",
+  "pernyataan": "Face verification processes biometric data, which is classified as specific personal data. Explicit consent and an impact assessment must be in place beforehand."
+ },
+ "DK-040": {
+  "judul": "Open correction of content and standards",
+  "pernyataan": "Anyone may submit a correction, rebuttal, or critique of the content, the evidence corpus, the Framework, and the policies. A correction must include evidence and sources.",
+  "catatan": "Established by the product owner on 21 December 2026: a correction must include a legal basis so that it can be reviewed."
+ },
+ "DK-041": {
+  "judul": "An entry is temporarily withdrawn if there is an unanswered correction supported by evidence",
+  "pernyataan": "A corpus entry corrected with evidence is withdrawn from AI answers until a reasoned decision is made."
+ },
+ "DK-042": {
+  "judul": "Corrections about persons are not made openly",
+  "pernyataan": "There is no comment field or public review on a profile or a companion."
+ },
+ "DK-043": {
+  "judul": "No sharia supervisory board",
+  "pernyataan": "The product does not form a sharia supervisory board or any other reviewer. Truth is safeguarded by open evidence and open correction.",
+  "catatan": "Established by the product owner on 21 December 2026. No nash requires or prohibits forming a board. Accepted risk: without an independent reviewer, an error in evidence is more likely to pass. This decision is reviewed again if a correction supported by evidence demands it.",
+  "alasan": "The product owner chose an educational approach that holds to evidence, with open correction by anyone."
+ },
+ "DK-044": {
+  "judul": "No public profiles",
+  "pernyataan": "There are no public profiles, directories of people, or searchable profile pages. Access is only Private, View permission, and Nazhar.",
+  "catatan": "Established by the product owner on 21 December 2026."
+ },
+ "DK-045": {
+  "judul": "A foundation as the guardian of standards",
+  "pernyataan": "Standards, policies, and transparency reports are held by a non-profit foundation with the organs of trustees (pembina), management (pengurus), and supervisors (pengawas) according to law.",
+  "catatan": "The composition of the organs is confirmed by a notary. The \"Supervisor\" (pengawas) is an organ under statute, not a sharia supervisor."
+ },
+ "DK-046": {
+  "judul": "Separation of social and commercial",
+  "pernyataan": "Sponsors, affiliates, and advertisements are only in the commercial domain and public content. They are absent from within the process, profiles, or AI answers. User data is never shared with partners."
+ },
+ "DK-050": {
+  "judul": "Explicit consent per purpose, withdrawable",
+  "pernyataan": "Data processing is based on explicit consent for a specific purpose, and consent may be withdrawn at any time."
+ },
+ "DK-051": {
+  "judul": "Impact assessment before the first user",
+  "pernyataan": "A personal data protection impact assessment is prepared before the first user because the processing involves specific personal data, matching, and new technology."
+ },
+ "DK-052": {
+  "judul": "Incident notification within 3 x 24 hours",
+  "pernyataan": "A personal data protection failure is notified in writing to the data subject and the authority no later than 3 x 24 hours."
+ },
+ "DK-053": {
+  "judul": "Cross-border transfer requires a legal basis",
+  "pernyataan": "Data may only be sent to a model provider abroad on a basis that complies with Article 56 of the PDP Law and a processing agreement, and only in masked form."
+ },
+ "DK-054": {
+  "judul": "No training of models on user data",
+  "pernyataan": "User data is not used to train models.",
+  "catatan": "Processing is limited to the consented purpose (PDP Law Article 20(2)(a))."
+ },
+ "DK-055": {
+  "judul": "Personal data protection officer",
+  "pernyataan": "A personal data protection officer is appointed when the conditions in Article 53 of the PDP Law are met, and the appointment is considered from the pilot stage."
+ },
+ "DK-056": {
+  "judul": "Comply with Government Regulation No. 33 of 2026",
+  "pernyataan": "The obligations in Government Regulation No. 33 of 2026 are mapped and fulfilled before 16 January 2027."
+ },
+ "DK-057": {
+  "judul": "Right to object to automated decisions",
+  "pernyataan": "No decision with a significant impact is taken solely by an automated system."
+ },
+ "DK-058": {
+  "judul": "Health and financial data are the most restricted",
+  "pernyataan": "Personal health and financial data are not disclosed at layer A and only with consent per stage."
+ },
+ "DK-070": {
+  "judul": "Version format [XX].[Y].[ZZZ]",
+  "pernyataan": "Artifacts are versioned in the format year.version.fix, for example 26.1.000. XX is the architecture generation year, Y is the feature release (starting from 1), and ZZZ is the fix (three digits).",
+  "catatan": "Established by the product owner on 21 December 2026.",
+  "alasan": "Clarity of versions and alignment with the Kredledger numbering convention."
+ },
+ "DK-071": {
+  "judul": "Kredledger as the trust engine",
+  "pernyataan": "The record of verified claims is run by Kredledger. Its interface and limits are set through architecture decision records.",
+  "catatan": "Established by the product owner on 21 December 2026. The fit of Kredledger with individual subjects and with the no-score limit has not been confirmed.",
+  "alasan": "A trust engine developed separately by the product owner."
+ },
+ "DK-072": {
+  "judul": "Documents in two languages",
+  "pernyataan": "Documents are available in Bahasa Indonesia as the primary version and English as a translation. If there is a discrepancy, the Indonesian version prevails.",
+  "alasan": "The main target users speak Indonesian, while technical readers and partners may need an English version."
+ },
+ "DK-073": {
+  "judul": "Source gate",
+  "pernyataan": "A class A decision without a verified basis must not have the status established. The check is performed automatically in CI.",
+  "alasan": "To enforce the requirement that every feature and decision must be sourced."
+ }
+}

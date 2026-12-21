@@ -1,11 +1,11 @@
 ---
 title: "Data dan privasi"
 description: "Kelas data, dasar hukum pemrosesan, hak pengguna, penilaian dampak, insiden, dan kewajiban pada PP 33/2026."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf, bukan nasihat hukum"
 ---
 
-> Halaman ini merangkum penerapan peraturan pada rancangan produk. Ia bukan nasihat hukum. Pastikan penerapannya dengan konsultan hukum sebelum pengguna pertama.
+> Halaman ini merangkum penerapan peraturan pada rancangan produk. Halaman ini bukan nasihat hukum. Penerapannya perlu dipastikan dengan konsultan hukum sebelum pengguna pertama.
 
 ## 1. Kelas data
 
@@ -50,11 +50,11 @@ Konsekuensi: penilaian dampak **selesai sebelum pengguna pertama** (DK-051). Pen
 ## 5. Insiden dan lintas negara
 
 - **Kegagalan pelindungan data** diberitahukan secara tertulis kepada subjek data dan lembaga paling lambat 3 x 24 jam (L-005; DK-052).
-- **Transfer ke luar negeri** (misalnya penyedia model AI di luar negeri) hanya bila negara penerima setara atau lebih tinggi pelindungannya, atau ada pelindungan memadai yang mengikat, atau ada persetujuan subjek data (L-007; DK-053). Data dimasking sebelum dikirim.
+- **Transfer ke luar negeri** (misalnya penyedia model AI di luar negeri) hanya bila negara penerima memiliki tingkat pelindungan yang setara atau lebih tinggi, atau ada pelindungan memadai yang mengikat, atau ada persetujuan subjek data (L-007; DK-053). Data disamarkan sebelum dikirim.
 
 ## 6. Petugas pelindungan data
 
-Pejabat atau petugas pelindungan data wajib ditunjuk antara lain bila kegiatan inti memerlukan pemantauan teratur dan sistematis atas data skala besar, atau memproses data spesifik skala besar (L-006). PP 33/2026 menegaskan penunjukan itu (L-008, Pasal 142). Penunjukan dipertimbangkan sejak pilot (DK-055).
+Pejabat atau petugas pelindungan data wajib ditunjuk antara lain bila kegiatan inti memerlukan pemantauan teratur dan sistematis atas data skala besar, atau memproses data spesifik skala besar (L-006). PP 33/2026 menegaskan penunjukan itu (L-008, Pasal 142). Penunjukan dipertimbangkan sejak tahap uji coba (DK-055).
 
 ## 7. PP 33/2026
 

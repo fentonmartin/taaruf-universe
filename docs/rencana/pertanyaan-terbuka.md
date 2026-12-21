@@ -1,7 +1,7 @@
 ---
 title: "Pertanyaan terbuka"
 description: "Hal yang belum diverifikasi atau belum diputuskan, ditulis terang agar tidak menjadi celah."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "diperbarui setiap versi"
 ---
 
@@ -11,20 +11,20 @@ Halaman ini mencatat apa yang **belum** diketahui atau diputuskan. Mengakui cela
 
 | # | Hal | Keadaan | Tindakan |
 |---|---|---|---|
-| A1 | Syarat azam dan larangan melihat untuk mengetahui banyak perempuan (DK-012, DK-013) | Hanya dari satu pendapat ulama yang dikutip lewat sumber sekunder (S-001) | Membaca karya asli dan pendapat ulama lain; menguatkan atau mengubah keputusan |
+| A1 | Syarat azam dan larangan melihat untuk mengetahui banyak perempuan (DK-012, DK-013) | Hanya bersumber dari satu pendapat ulama yang dikutip lewat sumber sekunder (S-001) | Membaca karya asli dan pendapat ulama lain; menguatkan atau mengubah keputusan |
 | A2 | Batas informasi tentang peminang (DK-031) | Dari cuplikan berbahasa Arab; terjemahan ringkas buatan penyusun (S-002) | Pemeriksaan oleh penutur Arab dan pembacaan sumber asli |
 | A3 | Penerapan larangan khalwat pada percakapan daring pribadi (DK-010) | Ijtihad produk; hadis berbicara tentang berduaan secara fisik | Terbuka untuk koreksi berdalil |
 | A4 | Pendamping sejenis kelamin (DK-021) | Tidak ada nash langsung yang diverifikasi | Dikaji; dapat dihapus bila tidak berdasar |
 | A5 | Pengecualian wali dan prosedur wali hakim secara rinci | Mengikuti KHI Pasal 23 dan putusan Pengadilan Agama; prosedur rinci belum dipelajari | Konsultasi dengan KUA dan pengadilan agama |
 | A6 | Hukum AI sebagai pihak yang membantu proses ta'aruf | Belum ada sumber yang menjawab langsung | Dijawab lewat koreksi terbuka atau rujukan yang dipilih pemilik produk |
-| A7 | Sunnah.com tidak dapat diakses otomatis (menolak akses otomatis) | Teks hadis dibaca dari dataset hadith-api | Pembaca disarankan memeriksa ke Sunnah.com atau kitab asli |
+| A7 | Sunnah.com menolak akses otomatis | Teks hadis dibaca dari dataset hadith-api | Pembaca disarankan memeriksa ke Sunnah.com atau kitab asli |
 
 ## B. Hukum positif
 
 | # | Hal | Keadaan |
 |---|---|---|
 | B1 | Naskah PP 33/2026 pada JDIH BPK | Belum ditemukan; dibaca dari salinan resmi yang dipublikasikan pemerintah daerah dan basis data pihak ketiga (L-008) |
-| B2 | Butir "kewarganegaraan" pada UU PDP Pasal 4 ayat (3) | Tidak terbaca pada ekstraksi PDF; diisi dari urutan huruf butir (L-001). Periksa teks asli |
+| B2 | Butir "kewarganegaraan" pada UU PDP Pasal 4 ayat (3) | Tidak terbaca pada ekstraksi PDF; diisi dari urutan huruf butir (L-001). Perlu diperiksa pada teks asli |
 | B3 | Kewajiban PSE lingkup privat dan perizinan sektor (KBLI) | Teks aslinya belum dibaca |
 | B4 | Kewajiban rinci PP 33/2026 selain Pasal 142 dan 225 | Belum dibaca satu per satu |
 | B5 | Retensi data (usulan 30 hari) | Belum disandarkan pada ketentuan tertentu |

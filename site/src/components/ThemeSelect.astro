@@ -1,14 +1,18 @@
 ---
 // Icon-only light/dark toggle, same look as fen.my.id (sun in dark mode, moon in light mode).
+const en = Astro.url.pathname.startsWith('/taaruf-universe/en');
+const L = en
+  ? { left: 'Show or hide the left menu', leftT: 'Left menu', right: 'Show or hide the page contents', rightT: 'Contents', theme: 'Switch light or dark mode', themeT: 'Light / dark' }
+  : { left: 'Tampilkan atau sembunyikan menu kiri', leftT: 'Menu kiri', right: 'Tampilkan atau sembunyikan daftar isi halaman', rightT: 'Daftar isi', theme: 'Ganti mode terang atau gelap', themeT: 'Terang / gelap' };
 ---
 <div class="tools">
-<button type="button" class="theme-toggle panel-toggle panel-left" data-panel-toggle="left" aria-label="Tampilkan atau sembunyikan menu kiri" aria-pressed="true" title="Menu kiri">
+<button type="button" class="theme-toggle panel-toggle panel-left" data-panel-toggle="left" aria-label={L.left} aria-pressed="true" title={L.leftT}>
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg>
 </button>
-<button type="button" class="theme-toggle panel-toggle panel-right" data-panel-toggle="right" aria-label="Tampilkan atau sembunyikan daftar isi halaman" aria-pressed="true" title="Daftar isi">
+<button type="button" class="theme-toggle panel-toggle panel-right" data-panel-toggle="right" aria-label={L.right} aria-pressed="true" title={L.rightT}>
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M15 4v16"/></svg>
 </button>
-<button type="button" class="theme-toggle" data-theme-toggle aria-label="Ganti mode terang atau gelap" title="Terang / gelap">
+<button type="button" class="theme-toggle" data-theme-toggle aria-label={L.theme} title={L.themeT}>
   <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
   <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
 </button>

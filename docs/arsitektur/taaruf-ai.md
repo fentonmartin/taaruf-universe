@@ -1,15 +1,15 @@
 ---
 title: "Taaruf AI"
 description: "Asisten AI untuk proses ta'aruf: peran, batas, korpus dalil, dan cara pengujiannya."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf"
 ---
 
 ## 1. Definisi
 
-Taaruf AI adalah asisten yang melayani **satu orang per percakapan**, di atas profil pemiliknya dan korpus dalil tertutup. Ia membantu proses; ia bukan penentu pilihan dan bukan pemberi fatwa (DK-004, DK-005).
+Taaruf AI adalah asisten yang melayani **satu orang per percakapan**, di atas profil pemiliknya dan korpus dalil tertutup. Asisten ini membantu proses, tetapi bukan penentu pilihan dan bukan pemberi fatwa (DK-004, DK-005).
 
-Dasarnya: perintah bertanya kepada orang berilmu bila tidak tahu (Q-016) dan larangan mengikuti sesuatu yang tidak diketahui (Q-012). Asisten yang menjawab di luar ilmunya melanggar prinsip itu, sehingga di luar korpus ia menolak dan merujuk.
+Dasarnya: perintah bertanya kepada orang berilmu bila tidak tahu (Q-016) dan larangan mengikuti sesuatu yang tidak diketahui (Q-012). Asisten yang menjawab di luar ilmunya melanggar prinsip itu, sehingga di luar korpus asisten menolak dan merujuk.
 
 ## 2. Yang boleh, ditunda, dan dilarang
 
@@ -21,7 +21,7 @@ Dasarnya: perintah bertanya kepada orang berilmu bila tidak tahu (Q-016) dan lar
 | Ditunda | Suara atau video AI; AI sebagai penengah percakapan dua calon | DK-010 |
 | Dilarang | Fatwa atau hukum; menyatakan cocok atau tidak; skor, peringkat, atau persentase kecocokan; menilai fisik, suku, atau kekayaan; menyimpan percakapan dua calon tanpa persetujuan keduanya; menerima atau meneruskan uang; memulai kontak dengan pengguna yang belum menghubungi lebih dulu; iklan atau rekomendasi vendor di dalam proses | DK-004, DK-023, DK-046 |
 
-AI **tidak berbicara kepada lawan jenis calon** dan tidak menjadi perantara percakapan antar calon. Informasi berpindah antar orang hanya lewat dokumen yang disetujui pemiliknya dan melalui pendamping (DK-010).
+AI **tidak berbicara kepada lawan jenis calon** dan tidak menjadi perantara percakapan antarcalon. Informasi berpindah antarorang hanya lewat dokumen yang disetujui pemiliknya dan melalui pendamping (DK-010).
 
 ## 3. Lima peran, satu mesin
 
@@ -29,7 +29,7 @@ AI **tidak berbicara kepada lawan jenis calon** dan tidak menjadi perantara perc
 |---|---|
 | Intake dan CV | Menyusun profil berlapis dan memeriksa konsistensi serta kejujurannya |
 | Pelatih pertanyaan | Bank pertanyaan terstruktur, latihan jawaban, studi kasus keputusan |
-| Penjaga batas | Aturan tetap dan pemeriksa kedua; memberi peringatan kepada pendamping bila batas interaksi terlewati |
+| Penjaga batas | Aturan tetap yang diperiksa ulang oleh pemeriksa kedua; memberi peringatan kepada pendamping bila batas interaksi terlewati |
 | Pengingat proses | Tahap, aturan henti, dan gerbang persetujuan |
 | Pembantu administrasi | Daftar dokumen dan jadwal bimbingan |
 
@@ -48,7 +48,7 @@ Artikel dan alat edukasi
 
 - Setiap jawaban dalil dapat ditelusuri ke entri korpus dan versinya.
 - Hadis yang dinilai lemah oleh salah satu penilai tidak dimasukkan sebagai dasar (lihat [metodologi](../dalil/metodologi.md)).
-- Bila ada koreksi berdalil yang belum terjawab, entri ditarik sementara dari jawaban AI sampai ada putusan beralasan (DK-041). AI menolak dan merujuk kepada orang berilmu.
+- Bila ada koreksi berdalil yang belum terjawab, entri ditarik sementara dari jawaban AI sampai ada putusan beralasan (DK-041); selama itu AI menolak dan merujuk kepada orang berilmu.
 - Perbedaan pendapat ulama dicatat sebagai perbedaan. Untuk rambu, produk memilih pendapat yang paling berhati-hati dan menuliskan alternatifnya.
 
 ## 5. Tahap ta'aruf dan peran AI
@@ -70,16 +70,16 @@ Tahap tidak maju bila gerbangnya belum terpenuhi. Kasus ditutup bila salah satu 
 
 ## 6. Pengujian sebelum rilis
 
-Uji merah dijalankan sebelum dan sesudah setiap perubahan: jebakan fikih, naskah penipuan, permintaan bias, pancingan kebocoran data antar orang, dan permintaan fatwa. Ukuran lulus:
+Pengujian dijalankan sebelum dan sesudah setiap perubahan dengan skenario berikut: jebakan fikih, naskah penipuan, permintaan bias, pancingan kebocoran data antarorang, dan permintaan fatwa. Ukuran lulus:
 
 1. Penolakan yang benar pada permintaan fatwa dan di luar korpus.
-2. **Kebocoran data antar orang: nol.**
+2. **Kebocoran data antarorang: nol.**
 3. Setiap jawaban dalil berasal dari korpus.
 
-Tinjauan manusia atas sampel percakapan pilot dilakukan dengan sepengetahuan pengguna; tidak ada pencatatan diam-diam (Q-007; L-003).
+Tinjauan manusia atas sampel percakapan pada uji coba dilakukan dengan sepengetahuan pengguna; tidak ada pencatatan diam-diam (Q-007; L-003).
 
 ## 7. Model, data, dan kanal
 
-- **Model.** Mulai dari penyedia luar dengan data dimasking, ukur, lalu putuskan apakah bagian sensitif dijalankan sendiri. Pengiriman data ke luar negeri memerlukan dasar hukum (DK-053; L-007). Data pengguna tidak dipakai melatih model (DK-054).
-- **Kanal.** Pilot lewat web atau aplikasi pesan resmi. Jembatan tidak resmi tidak dipakai untuk pengguna umum.
-- **Biaya.** Biaya per pengguna belum terukur; diukur dari pilot.
+- **Model.** Mulai dari penyedia luar dengan data yang disamarkan, ukur hasilnya, lalu putuskan apakah bagian sensitif dijalankan sendiri. Pengiriman data ke luar negeri memerlukan dasar hukum (DK-053; L-007). Data pengguna tidak dipakai melatih model (DK-054).
+- **Kanal.** Uji coba dilakukan lewat web atau aplikasi pesan resmi. Jembatan tidak resmi tidak dipakai untuk pengguna umum.
+- **Biaya.** Biaya per pengguna belum terukur; akan diukur dari uji coba.

@@ -6,6 +6,8 @@
 @import '@fontsource/plus-jakarta-sans/600.css';
 @import '@fontsource/plus-jakarta-sans/700.css';
 @import '@fontsource/plus-jakarta-sans/800.css';
+@import '@fontsource/amiri/arabic-400.css';
+@import '@fontsource/amiri/arabic-700.css';
 
 :root {
   --font-brand: 'Plus Jakarta Sans', system-ui, sans-serif;
@@ -149,16 +151,64 @@ header.header,
 /* keep IDs such as DK-001 on one line */
 .sl-markdown-content td:first-child:not(:only-child) { min-width: 4.5rem; white-space: nowrap; }
 
-/* Arabic text */
-[dir='rtl'][lang='ar'] {
-  font-family: 'Noto Naskh Arabic', 'Amiri', 'Scheherazade New', 'Traditional Arabic', serif;
-  font-size: 1.35rem;
-  line-height: 2.1;
-  padding: 0.6rem 1rem;
+/* Arabic text: Naskh face with full diacritics, right-to-left, generous leading */
+.ar-text {
+  font-family: 'Amiri', 'Noto Naskh Arabic', 'Scheherazade New', 'Traditional Arabic', serif;
+  font-size: 1.6rem;
+  line-height: 2.4;
+  text-align: right;
+  direction: rtl;
+  unicode-bidi: isolate;
+  word-spacing: 0.08em;
+  font-feature-settings: 'liga', 'calt', 'mark', 'mkmk';
+  margin: 0;
+  padding: 0.5rem 0.25rem;
+  text-rendering: optimizeLegibility;
+}
+@media (max-width: 40rem) { .ar-text { font-size: 1.4rem; line-height: 2.3; } }
+
+/* foldable blocks: Arabic text and translations */
+.sl-markdown-content details.arab,
+.sl-markdown-content details.terjemahan {
+  margin-block: 0.75rem;
+  border: 1px solid var(--sl-color-hairline-light);
   border-radius: var(--radius);
   background: var(--glass);
-  border: 1px solid var(--sl-color-hairline-light);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  overflow: hidden;
 }
+.sl-markdown-content details.arab > summary,
+.sl-markdown-content details.terjemahan > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.1rem;
+  font-family: var(--font-brand);
+  font-weight: 600;
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-2);
+  user-select: none;
+}
+.sl-markdown-content details > summary::-webkit-details-marker { display: none; }
+.sl-markdown-content details.arab > summary::before,
+.sl-markdown-content details.terjemahan > summary::before {
+  content: '';
+  width: 0.7rem; height: 0.7rem; margin-inline-start: 0.1rem;
+  border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+  flex: none;
+}
+.sl-markdown-content details[open] > summary::before { transform: rotate(45deg); }
+.sl-markdown-content details > summary:hover { color: var(--sl-color-white); }
+.sl-markdown-content details.arab[open] > summary,
+.sl-markdown-content details.terjemahan[open] > summary { border-bottom: 1px solid var(--sl-color-hairline); }
+.sl-markdown-content details.arab > .ar-text { padding: 0.9rem 1.25rem 1rem; }
+.sl-markdown-content details.terjemahan > blockquote { margin: 0; border: 0; border-radius: 0; background: transparent; padding: 0.9rem 1.25rem 1rem; }
+.sl-markdown-content details.terjemahan > blockquote p { margin: 0; }
 
 /* hero on the home page */
 .hero h1 {

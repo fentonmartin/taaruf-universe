@@ -1,7 +1,7 @@
 ---
 title: "Ekosistem dan domain"
 description: "Peta lapisan Taaruf Universe, peran empat domain yang sudah dimiliki, dan pemisahan ranah sosial dan komersial."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf"
 ---
 
@@ -10,15 +10,15 @@ status: "draf"
 | Lapisan | Peran | Badan |
 |---|---|---|
 | Kepercayaan | Standar adab, kebijakan, kanal koreksi, standar klaim, laporan transparansi | Yayasan nirlaba (L-012) |
-| Identitas dan proses | Profil berstandar Taaruf Framework, Izin lihat, Ruang Taaruf, konsol pendamping, asisten AI | Produk utama |
-| Pengetahuan | Artikel, alat mini, direktori komunitas; sumber korpus dalil | Lengan konten |
+| Identitas dan proses | Profil berstandar Taaruf Framework, Izin lihat, Ruang Taaruf, dasbor pendamping, asisten AI | Produk utama |
+| Pengetahuan | Artikel, alat mini, direktori komunitas; sumber korpus dalil | Unit konten |
 | Kemitraan | Lembaga, murabbi, komunitas, vendor halal; direktori lembaga terverifikasi | Badan komersial terpisah |
 | Mesin kepercayaan | Catatan klaim terverifikasi | [Kredledger](kredledger.md) |
 | Operasi | Verifikasi identitas, penjaga batas, tinjauan sampel percakapan, dukungan | Tim |
 
 ## 2. Empat domain
 
-Keempat domain berikut sudah dimiliki. Peran di bawah adalah rancangan penggunaannya; layanan di atasnya belum berjalan.
+Keempat domain berikut sudah dimiliki. Peran di bawah ini merupakan rancangan penggunaannya; layanan di atasnya belum berjalan.
 
 | Domain | Peran | Badan |
 |---|---|---|
@@ -32,7 +32,7 @@ Catatan: peran `taaruf.org` pada rancangan ini (yayasan dan standar) lebih sempi
 ## 3. Aturan lintas domain
 
 1. **`taaruf.me` bukan situs profil umum** (DK-044). Tidak ada halaman profil yang dapat dicari, tidak ada direktori orang, dan halaman akun tidak diindeks mesin pencari. Pengunjung tanpa akun hanya melihat penjelasan produk.
-2. **Pemisahan sosial dan komersial** (DK-046). Sponsor, afiliasi, dan iklan hanya berada pada ranah komersial dan konten publik. Tidak ada di dalam profil, Ruang Taaruf, atau jawaban AI. Data pengguna tidak pernah dibagikan ke mitra.
+2. **Pemisahan sosial dan komersial** (DK-046). Sponsor, afiliasi, dan iklan hanya berada pada ranah komersial dan konten publik. Ketiganya tidak ada di dalam profil, Ruang Taaruf, atau jawaban AI. Data pengguna tidak pernah dibagikan ke mitra.
 3. **Lencana kepercayaan di semua domain**: "Bagian dari Taaruf Universe, dinaungi yayasan" dan tautan ke halaman standar, agar pengunjung dapat menelusuri siapa yang bertanggung jawab.
 4. **Satu sumber kebenaran untuk standar.** Spesifikasi Framework, standar adab, dan korpus dalil diterbitkan terbuka pada ranah yayasan dan dirujuk dari domain lain.
 

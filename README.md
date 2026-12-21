@@ -1,7 +1,7 @@
 # Taaruf Universe
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
-[![Docs](https://img.shields.io/badge/docs-26.1.000-111111?style=flat-square)](CHANGELOG.md)
+[![Docs](https://img.shields.io/badge/docs-26.2.000-111111?style=flat-square)](CHANGELOG.md)
 [![Check](https://github.com/fentonmartin/taaruf-universe/actions/workflows/check.yml/badge.svg)](https://github.com/fentonmartin/taaruf-universe/actions/workflows/check.yml)
 [![Deploy](https://github.com/fentonmartin/taaruf-universe/actions/workflows/pages.yml/badge.svg)](https://github.com/fentonmartin/taaruf-universe/actions/workflows/pages.yml)
 ![Node](https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square&logo=node.js&logoColor=white)

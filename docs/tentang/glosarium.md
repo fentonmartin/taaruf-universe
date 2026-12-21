@@ -1,7 +1,7 @@
 ---
 title: "Glosarium"
 description: "Istilah syar'i, hukum, dan produk yang dipakai dalam dokumen ini."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "draf"
 ---
 
@@ -13,14 +13,14 @@ Definisi syar'i di bawah ini adalah penjelasan umum untuk pembaca, bukan batasan
 |---|---|
 | **Ta'aruf** | Proses saling mengenal antara laki-laki dan perempuan yang bertujuan menikah, dengan adab dan pendampingan. Kata dasarnya merujuk pada Q-001. |
 | **Khitbah** | Pinangan: pernyataan keinginan menikahi seorang perempuan kepada walinya. Pada tahap khitbah, orang lain tidak boleh meminang di atasnya (H-015, H-016). |
-| **Nazhar** | Melihat calon yang hendak dipinang. Dibolehkan bagi yang bertekad meminang (H-009, H-010) dengan syarat tertentu. Pada blueprint awal ditulis "nadzor"; dokumen ini memakai "nazhar". |
+| **Nazhar** | Melihat calon yang hendak dipinang. Dibolehkan bagi yang bertekad meminang (H-009, H-010) dengan syarat tertentu. Pada cetak biru awal ditulis "nadzor"; dokumen ini memakai "nazhar". |
 | **Azam** | Tekad yang bulat untuk meminang. Syarat nazhar menurut pendapat yang dikutip pada S-001. |
 | **Khalwat** | Berdua-duaan laki-laki dan perempuan yang bukan mahram di tempat tertutup, tanpa pihak ketiga yang disyaratkan (H-006, H-007, H-008). |
 | **Mahram** | Orang yang haram dinikahi selamanya karena nasab, persusuan, atau pernikahan. Dalam hadis khalwat, kehadiran mahram membuat berduaan tidak terjadi. |
 | **Wali nasab** | Wali nikah dari garis kerabat laki-laki calon mempelai perempuan (ayah, kakek, dan seterusnya) menurut urutan pada KHI Pasal 21 (L-011). |
 | **Wali hakim** | Wali yang bertindak bila wali nasab tidak ada, tidak mungkin dihadirkan, gaib, adhal, atau enggan (L-011; H-020). |
 | **Mustasyar** | Orang yang dimintai pertimbangan. "Orang yang dimintai pertimbangan adalah orang yang dipercaya" (H-012, H-013). |
-| **Ghibah** | Membicarakan saudaranya dengan sesuatu yang ia tidak suka (H-025). |
+| **Ghibah** | Membicarakan saudaranya dengan sesuatu yang tidak disukai saudaranya itu (H-025). |
 | **Tabayyun** | Memeriksa kebenaran suatu berita sebelum bertindak (Q-004). |
 | **Aib** | Kekurangan atau kesalahan seseorang yang seharusnya ditutupi (H-023, H-024). |
 | **Nash** | Teks Al-Qur'an dan hadis. |

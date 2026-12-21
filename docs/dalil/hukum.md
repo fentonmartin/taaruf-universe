@@ -1,11 +1,11 @@
 ---
 title: "Hukum positif dan pendapat ulama"
 description: "Ketentuan peraturan perundang-undangan Indonesia dan pendapat ulama sekunder yang dipakai sebagai dasar."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "dihasilkan otomatis dari data/"
 ---
 
-> Halaman ini dihasilkan otomatis dari berkas `data/`. Jangan menyunting langsung; ubah datanya lalu jalankan `npm run render`.
+> Halaman ini dihasilkan otomatis dari berkas `data/`. Jangan disunting langsung; ubah datanya lalu jalankan `npm run render`.
 
 <a id="l-001"></a>
 
@@ -18,7 +18,7 @@ status: "dihasilkan otomatis dari data/"
 - Sumber teks: JDIH BPK (peraturan.bpk.go.id) dan sumber yang disebut
 - Tautan: <https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022>
 - Dipakai oleh keputusan: [DK-034](../keputusan/daftar.md#dk-034), [DK-035](../keputusan/daftar.md#dk-035), [DK-044](../keputusan/daftar.md#dk-044), [DK-058](../keputusan/daftar.md#dk-058)
-- Verifikasi: Dibaca dari salinan PDF resmi JDIH BPK. Catatan: butir 'kewarganegaraan' pada ayat (3) tidak terbaca pada hasil ekstraksi dan diisi dari pengetahuan umum; periksa teks asli.
+- Verifikasi: Dibaca dari salinan PDF resmi JDIH BPK. Catatan: butir "kewarganegaraan" pada ayat (3) tidak terbaca pada hasil ekstraksi dan diisi berdasarkan urutan huruf butir; periksa teks asli.
 
 **Kutipan atau ringkasan:**
 
@@ -165,7 +165,7 @@ status: "dihasilkan otomatis dari data/"
 - Sumber teks: JDIH BPK (peraturan.bpk.go.id) dan sumber yang disebut
 - Tautan: <https://www.datahukum.com/peraturan/PP-33-2026>
 - Dipakai oleh keputusan: [DK-055](../keputusan/daftar.md#dk-055), [DK-056](../keputusan/daftar.md#dk-056)
-- Verifikasi: Dibaca dari salinan resmi yang dipublikasikan situs PPID pemerintah daerah dan dari basis data peraturan pihak ketiga; naskah di JDIH BPK belum ditemukan. Tanggal berlaku (16 Januari 2027) adalah perhitungan enam bulan dari 16 Juli 2026.
+- Verifikasi: Dibaca dari salinan resmi yang dipublikasikan situs PPID pemerintah daerah dan dari basis data peraturan pihak ketiga; naskah di JDIH BPK belum ditemukan. Tanggal berlaku (16 Januari 2027) dihitung enam bulan sejak 16 Juli 2026.
 
 **Kutipan atau ringkasan:**
 
@@ -228,7 +228,7 @@ status: "dihasilkan otomatis dari data/"
 - Sumber teks: JDIH BPK (peraturan.bpk.go.id) dan sumber yang disebut
 - Tautan: <https://bphn.go.id/data/documents/perkawinan.pdf>
 - Dipakai oleh keputusan: [DK-005](../keputusan/daftar.md#dk-005), [DK-015](../keputusan/daftar.md#dk-015), [DK-017](../keputusan/daftar.md#dk-017), [DK-018](../keputusan/daftar.md#dk-018)
-- Verifikasi: Naskah sama dibaca pada tiga sumber (berkas BPHN, salinan Inpres, dan kompilasi daring). Jenis dokumen: Inpres sebagai pedoman, bukan undang-undang.
+- Verifikasi: Naskah yang sama dibaca pada tiga sumber (berkas BPHN, salinan Inpres, dan kompilasi daring). Jenis dokumen: Inpres sebagai pedoman, bukan undang-undang.
 
 **Kutipan atau ringkasan:**
 
@@ -270,7 +270,7 @@ status: "dihasilkan otomatis dari data/"
 - Sumber teks: Cuplikan halaman IslamQA (dibaca lewat mesin pencari)
 - Tautan: <https://archive-1446.islamqa.info/id/answers/145678/apa-saja-yang-dibolehkan-untuk-dilihat-pada-wanita-yang-dipinang>
 - Dipakai oleh keputusan: [DK-012](../keputusan/daftar.md#dk-012), [DK-013](../keputusan/daftar.md#dk-013)
-- Verifikasi: Dibaca dari cuplikan pencarian, bukan halaman penuh dan bukan karya asli Ibnu Utsaimin. Perlu diperiksa ke karya asli sebelum dijadikan dasar tunggal. Ini satu pendapat ulama.
+- Verifikasi: Dibaca dari cuplikan pencarian, bukan halaman penuh dan bukan karya asli Ibnu Utsaimin. Perlu dicocokkan dengan karya asli sebelum dijadikan dasar tunggal. Ini hanya satu pendapat ulama.
 
 **Kutipan atau ringkasan:**
 
@@ -291,10 +291,10 @@ status: "dihasilkan otomatis dari data/"
 - Sumber teks: Cuplikan halaman IslamQA berbahasa Arab
 - Tautan: <https://islamqa.info/ar/answers/553797>
 - Dipakai oleh keputusan: [DK-031](../keputusan/daftar.md#dk-031)
-- Verifikasi: Dibaca dari cuplikan berbahasa Arab; terjemahan ringkas ini buatan penyusun, bukan terjemahan resmi. Perlu diperiksa penutur Arab.
+- Verifikasi: Dibaca dari cuplikan berbahasa Arab; terjemahan ringkas ini dibuat oleh penyusun, bukan terjemahan resmi. Perlu diperiksa oleh penutur bahasa Arab.
 
 **Kutipan atau ringkasan:**
 
-> Ringkasan terjemahan saya: yang dimintai pertimbangan boleh menyampaikan keadaan peminang atau yang dipinang yang berkaitan dengan agama, akhlak, dan kemampuan menanggung tanggung jawab nikah bila penanya serius; yang dinilai adalah keadaan yang ada sekarang, bukan masa lalu; ini termasuk nasihat, bukan ghibah; jawaban hanya untuk peminang atau wakilnya; dan tidak boleh melampaui batas yang mewujudkan maslahat: bila cukup berkata 'ia tidak cocok untukmu' maka tidak boleh merinci.
+> Ringkasan terjemahan oleh penyusun: yang dimintai pertimbangan boleh menyampaikan keadaan peminang atau yang dipinang yang berkaitan dengan agama, akhlak, dan kemampuan menanggung tanggung jawab nikah bila penanya serius; yang dinilai adalah keadaan yang ada sekarang, bukan masa lalu; ini termasuk nasihat, bukan ghibah; jawaban hanya untuk peminang atau wakilnya; dan tidak boleh melampaui batas yang mewujudkan maslahat: bila cukup berkata 'ia tidak cocok untukmu' maka tidak boleh merinci.
 
 

@@ -1,13 +1,13 @@
 ---
 title: "Register dalil"
 description: "Daftar seluruh dalil dan sumber hukum yang dipakai, lengkap dengan kedudukan dan keputusan yang bergantung padanya."
-versi: "26.1.000"
+versi: "26.2.000"
 status: "dihasilkan otomatis dari data/"
 ---
 
-> Halaman ini dihasilkan otomatis dari berkas `data/`. Jangan menyunting langsung; ubah datanya lalu jalankan `npm run render`.
+> Halaman ini dihasilkan otomatis dari berkas `data/`. Jangan disunting langsung; ubah datanya lalu jalankan `npm run render`.
 
-Setiap fitur dan keputusan pada [daftar keputusan](../keputusan/daftar.md) menunjuk ke satu atau lebih dalil di bawah ini. Metode verifikasi dan aturan derajat dijelaskan di [metodologi sumber](metodologi.md).
+Setiap fitur dan keputusan pada [daftar keputusan](../keputusan/daftar.md) menunjuk ke satu atau lebih dalil di bawah ini. Metode verifikasi dan aturan derajat dijelaskan pada [metodologi sumber](metodologi.md).
 
 ## Al-Qur'an (16)
 
@@ -34,35 +34,35 @@ Setiap fitur dan keputusan pada [daftar keputusan](../keputusan/daftar.md) menun
 
 | ID | Rujukan | Kedudukan | Dipakai oleh |
 |---|---|---|---|
-| [H-001](hadis.md#h-001) | Shahih al-Bukhari no. 1 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-001 |
-| [H-002](hadis.md#h-002) | Shahih al-Bukhari no. 5122 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-015, DK-020 |
-| [H-003](hadis.md#h-003) | Shahih al-Bukhari no. 5087 | Termuat dalam kitab Shahih (kriteria penyusun) | - |
-| [H-004](hadis.md#h-004) | Shahih al-Bukhari no. 5136 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-005, DK-015, DK-018 |
-| [H-005](hadis.md#h-005) | Shahih Muslim no. 1419 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusun) | DK-005, DK-015, DK-018 |
-| [H-006](hadis.md#h-006) | Shahih al-Bukhari no. 5233 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-010, DK-020 |
-| [H-007](hadis.md#h-007) | Shahih Muslim no. 1341 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusun) | DK-010, DK-020 |
-| [H-008](hadis.md#h-008) | Jami' at-Tirmidzi no. 2165 | Ahmad Muhammad Shakir: Sahih; Al-Albani: Sahih; Bashar Awad Maarouf: Hasan Sahih; Zubair Ali Zai: Sahih | DK-010 |
+| [H-001](hadis.md#h-001) | Shahih al-Bukhari no. 1 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-001 |
+| [H-002](hadis.md#h-002) | Shahih al-Bukhari no. 5122 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-015, DK-020 |
+| [H-003](hadis.md#h-003) | Shahih al-Bukhari no. 5087 | Termuat dalam kitab Shahih (kriteria penyusunnya) | - |
+| [H-004](hadis.md#h-004) | Shahih al-Bukhari no. 5136 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-005, DK-015, DK-018 |
+| [H-005](hadis.md#h-005) | Shahih Muslim no. 1419 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-005, DK-015, DK-018 |
+| [H-006](hadis.md#h-006) | Shahih al-Bukhari no. 5233 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-010, DK-020 |
+| [H-007](hadis.md#h-007) | Shahih Muslim no. 1341 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-010, DK-020 |
+| [H-008](hadis.md#h-008) | Jami' at-Tirmidzi no. 2165 | Ahmad Muhammad Shakir: Sahih; Al-Albani: Sahih; Bashar Awad Maarouf: Hasan sahih; Zubair Ali Zai: Sahih | DK-010 |
 | [H-009](hadis.md#h-009) | Jami' at-Tirmidzi no. 1087 | Ahmad Muhammad Shakir: Sahih; Al-Albani: Sahih; Zubair Ali Zai: Sahih | DK-011, DK-012, DK-013 |
 | [H-010](hadis.md#h-010) | Sunan Abu Dawud no. 2082 | Al-Albani: Hasan; Muhammad Muhyi Al-Din Abdul Hamid: Hasan; Shuaib Al Arnaut: Hasan; Zubair Ali Zai: Hasan | DK-011, DK-012 |
-| [H-011](hadis.md#h-011) | Shahih Muslim no. 1480 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusun) | DK-031 |
+| [H-011](hadis.md#h-011) | Shahih Muslim no. 1480 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-031 |
 | [H-012](hadis.md#h-012) | Sunan Abu Dawud no. 5128 | Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Shuaib Al Arnaut: Hasan; Zubair Ali Zai: Hasan | DK-031 |
-| [H-013](hadis.md#h-013) | Jami' at-Tirmidzi no. 2822 | Ahmad Muhammad Shakir: Sahih Lighairihi; Al-Albani: Sahih; Bashar Awad Maarouf: Hasan; Zubair Ali Zai: Hasan | DK-031 |
-| [H-014](hadis.md#h-014) | Shahih Muslim no. 55 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusun) | DK-040 |
-| [H-015](hadis.md#h-015) | Shahih Muslim no. 1408 (riwayat ke-7) | Termuat dalam kitab Shahih (kriteria penyusun) | DK-016 |
-| [H-016](hadis.md#h-016) | Shahih al-Bukhari no. 5142 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-016 |
+| [H-013](hadis.md#h-013) | Jami' at-Tirmidzi no. 2822 | Ahmad Muhammad Shakir: Sahih lighairihi; Al-Albani: Sahih; Bashar Awad Maarouf: Hasan; Zubair Ali Zai: Hasan | DK-031 |
+| [H-014](hadis.md#h-014) | Shahih Muslim no. 55 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-040 |
+| [H-015](hadis.md#h-015) | Shahih Muslim no. 1408 (riwayat ke-7) | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-016 |
+| [H-016](hadis.md#h-016) | Shahih al-Bukhari no. 5142 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-016 |
 | [H-017](hadis.md#h-017) | Sunan Abu Dawud no. 2085 | Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Sahih; Zubair Ali Zai: Sahih | DK-005, DK-017 |
 | [H-018](hadis.md#h-018) | Jami' at-Tirmidzi no. 1101 | Ahmad Muhammad Shakir: Sahih; Al-Albani: Sahih; Zubair Ali Zai: Sahih | DK-017 |
 | [H-019](hadis.md#h-019) | Sunan Ibnu Majah no. 1881 | Al-Albani: Sahih; Muhammad Fouad Abd al-Baqi: Sahih; Shuaib Al Arnaut: Sahih; Zubair Ali Zai: Sahih | DK-017 |
 | [H-020](hadis.md#h-020) | Sunan Abu Dawud no. 2083 | Al-Albani: Sahih; Zubair Ali Zai: Hasan | DK-017 |
-| [H-021](hadis.md#h-021) | Jami' at-Tirmidzi no. 1102 | Zubair Ali Zai: Isnaad Sahih | DK-017 |
-| [H-022](hadis.md#h-022) | Shahih al-Bukhari no. 5090 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-023 |
-| [H-023](hadis.md#h-023) | Shahih al-Bukhari no. 2442 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-030, DK-032, DK-042, DK-044, DK-058 |
-| [H-024](hadis.md#h-024) | Shahih Muslim no. 2699 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusun) | DK-030 |
-| [H-025](hadis.md#h-025) | Shahih Muslim no. 2589 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-030, DK-032, DK-042 |
-| [H-026](hadis.md#h-026) | Shahih al-Bukhari no. 6064 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-030 |
-| [H-027](hadis.md#h-027) | Shahih al-Bukhari no. 6094 | Termuat dalam kitab Shahih (kriteria penyusun) | - |
-| [H-028](hadis.md#h-028) | Sunan Abu Dawud no. 4868 | Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Hasan; Zubair Ali Zai: Isnaad Hasan | DK-031 |
-| [H-029](hadis.md#h-029) | Shahih al-Bukhari no. 2227 | Termuat dalam kitab Shahih (kriteria penyusun) | DK-022 |
+| [H-021](hadis.md#h-021) | Jami' at-Tirmidzi no. 1102 | Zubair Ali Zai: sanad: Sahih | DK-017 |
+| [H-022](hadis.md#h-022) | Shahih al-Bukhari no. 5090 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-023 |
+| [H-023](hadis.md#h-023) | Shahih al-Bukhari no. 2442 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-030, DK-032, DK-042, DK-044, DK-058 |
+| [H-024](hadis.md#h-024) | Shahih Muslim no. 2699 (riwayat ke-1) | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-030 |
+| [H-025](hadis.md#h-025) | Shahih Muslim no. 2589 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-030, DK-032, DK-042 |
+| [H-026](hadis.md#h-026) | Shahih al-Bukhari no. 6064 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-030 |
+| [H-027](hadis.md#h-027) | Shahih al-Bukhari no. 6094 | Termuat dalam kitab Shahih (kriteria penyusunnya) | - |
+| [H-028](hadis.md#h-028) | Sunan Abu Dawud no. 4868 | Al-Albani: Sahih; Muhammad Muhyi Al-Din Abdul Hamid: Hasan; Zubair Ali Zai: sanad: Hasan | DK-031 |
+| [H-029](hadis.md#h-029) | Shahih al-Bukhari no. 2227 | Termuat dalam kitab Shahih (kriteria penyusunnya) | DK-022 |
 
 ## Hukum positif (12)
 
