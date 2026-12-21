@@ -195,14 +195,15 @@ header.header,
 .sl-markdown-content details > summary::-webkit-details-marker { display: none; }
 .sl-markdown-content details.arab > summary::before,
 .sl-markdown-content details.terjemahan > summary::before {
-  content: '';
-  width: 0.7rem; height: 0.7rem; margin-inline-start: 0.1rem;
-  border-right: 2.5px solid currentColor; border-bottom: 2.5px solid currentColor;
-  transform: rotate(-45deg);
+  content: '\203A';
+  display: inline-block;
+  font-size: 1.35rem;
+  line-height: 1;
+  font-weight: 700;
   transition: transform 0.15s ease;
   flex: none;
 }
-.sl-markdown-content details[open] > summary::before { transform: rotate(45deg); }
+.sl-markdown-content details[open] > summary::before { transform: rotate(90deg); }
 .sl-markdown-content details > summary:hover { color: var(--sl-color-white); }
 .sl-markdown-content details.arab[open] > summary,
 .sl-markdown-content details.terjemahan[open] > summary { border-bottom: 1px solid var(--sl-color-hairline); }
