@@ -1,7 +1,7 @@
 ---
 title: "Taaruf Universe"
 description: "A non-profit digital ecosystem empowering dignified taaruf through open frameworks, trusted partnerships, and privacy-first technology."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draft, design stage"
 ---
 

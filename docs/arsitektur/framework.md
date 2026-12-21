@@ -1,7 +1,7 @@
 ---
 title: "Taaruf Framework"
 description: "Skema data berversi untuk profil ta'aruf: tiga lapisan, tiga mode akses, dan peta versi."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draf, spesifikasi bidang belum ditulis"
 ---
 

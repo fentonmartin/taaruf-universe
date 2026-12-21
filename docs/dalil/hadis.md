@@ -1,7 +1,7 @@
 ---
 title: "Korpus hadis"
 description: "Hadis yang dipakai sebagai dasar, dengan teks Arab, terjemahan, dan penilaian derajat."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "dihasilkan otomatis dari data/"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Risks"
 description: "Main risks, their impact, mitigations, and related decisions."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draft"
 ---
 

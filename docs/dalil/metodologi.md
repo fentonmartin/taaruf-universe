@@ -1,7 +1,7 @@
 ---
 title: "Metodologi sumber"
 description: "Sumber yang diterima, aturan derajat hadis, cara membaca dan memeriksa ulang dalil, dan batas metodologi."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draf"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Kredledger: mesin kepercayaan"
 description: "Peran Kredledger sebagai mesin catatan klaim terverifikasi, apa yang dicatat, apa yang tidak, dan persyaratan antarmukanya."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draf, integrasi belum diuji"
 ---
 

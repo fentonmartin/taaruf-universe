@@ -1,7 +1,7 @@
 ---
 title: "Taaruf Framework"
 description: "A versioned data schema for ta'aruf profiles: three layers, three access modes, and the version map."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draft, field specification not yet written"
 ---
 

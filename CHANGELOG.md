@@ -2,6 +2,12 @@
 
 Format versi `[XX].[Y].[ZZZ]`. Lihat [docs/tentang/versi.md](docs/tentang/versi.md).
 
+## 26.2.002 (2026-12-21)
+
+- Perbaikan situs: menyembunyikan menu kiri tidak lagi merusak kolom daftar isi di kanan, dan konten kini bergeser ke kiri dengan benar.
+- Tombol terang atau gelap kini paling kanan pada bilah atas (desktop dan menu ponsel).
+- Tombol sembunyikan menu tidak lagi muncul di ponsel.
+
 ## 26.2.001 (2026-12-21)
 
 - Seluruh penyebutan nama domain dihapus dari dokumen dan data; ekosistem kini dijelaskan sebagai empat ranah layanan (Yayasan, Produk, Pengetahuan, Kemitraan).

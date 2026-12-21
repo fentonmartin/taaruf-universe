@@ -1,7 +1,7 @@
 ---
 title: "Yayasan dan kemitraan"
 description: "Struktur badan yang direncanakan, pemisahan sosial dan komersial, dan prinsip kemitraan."
-versi: "26.2.001"
+versi: "26.2.002"
 status: "draf, struktur hukum belum ditetapkan"
 ---
 
