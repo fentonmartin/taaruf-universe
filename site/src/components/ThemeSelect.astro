@@ -1,6 +1,6 @@
 ---
-// Icon-only light/dark toggle, same look as fen.my.id (sun in dark mode, moon in light mode).
-const en = Astro.url.pathname.startsWith('/taaruf-universe/en');
+// Icon-only light/dark toggle (sun in dark mode, moon in light mode).
+const en = Astro.url.pathname.startsWith(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/en`);
 const L = en
   ? { left: 'Show or hide the left menu', leftT: 'Left menu', right: 'Show or hide the page contents', rightT: 'Contents', theme: 'Switch light or dark mode', themeT: 'Light / dark' }
   : { left: 'Tampilkan atau sembunyikan menu kiri', leftT: 'Menu kiri', right: 'Tampilkan atau sembunyikan daftar isi halaman', rightT: 'Daftar isi', theme: 'Ganti mode terang atau gelap', themeT: 'Terang / gelap' };

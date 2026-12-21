@@ -1,7 +1,7 @@
 ---
 title: "Versi dan penomoran"
 description: "Format nomor versi tahun.versi.perbaikan dan aturan perubahan artefak."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draf"
 ---
 
@@ -29,7 +29,7 @@ Format ini sengaja tidak memakai urutan sederhana 1, 2, 3, agar pembaca dapat se
 
 | Artefak | Contoh | Catatan |
 |---|---|---|
-| Kumpulan dokumen (repositori ini) | `26.2.000` | Nomor ada pada `package.json` dan setiap halaman |
+| Kumpulan dokumen (repositori ini) | `26.2.001` | Nomor ada pada `package.json` dan setiap halaman |
 | Taaruf Framework | `26.1.000` | Setiap versi yang terbit tidak diubah; koreksi menjadi versi baru |
 | Korpus dalil asisten AI | `26.1.000` | Setiap jawaban dalil dapat ditelusuri ke versi korpus |
 | Standar adab | `26.1.000` | Berubah hanya melalui koreksi terbuka |

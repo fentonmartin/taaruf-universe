@@ -1,13 +1,13 @@
 ---
 title: "Taaruf Universe"
-description: "Specification, evidence register, and plan for a pre-marriage ecosystem bound by Islamic law and adab (Islamic etiquette)."
-versi: "26.2.000"
+description: "A non-profit digital ecosystem empowering dignified taaruf through open frameworks, trusted partnerships, and privacy-first technology."
+versi: "26.2.001"
 status: "draft, design stage"
 ---
 
 **Taaruf Universe** is the design of a pre-marriage ecosystem bound by Islamic law and adab (Islamic etiquette). The ecosystem is built around one purpose: to help people who are serious about marriage go through the ta'aruf process in a way that is protected, honest, and accompanied.
 
-> **Status.** The project is at the design stage. All four domains (`taaruf.org`, `taaruf.me`, `taaruf.co`, `taaruf.xyz`) are already owned, but no services are running on them yet. This document is a specification and a plan, not a claim about an existing product.
+> **Status.** The project is at the design stage and no services are running yet. This document is a specification and a plan, not a claim about an existing product.
 
 ## Three things that set this document apart
 

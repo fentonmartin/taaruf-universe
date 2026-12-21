@@ -1,17 +1,19 @@
 # Taaruf Universe
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
-[![Docs](https://img.shields.io/badge/docs-26.2.000-111111?style=flat-square)](CHANGELOG.md)
+[![Docs](https://img.shields.io/badge/docs-26.2.001-111111?style=flat-square)](CHANGELOG.md)
 [![Check](https://github.com/fentonmartin/taaruf-universe/actions/workflows/check.yml/badge.svg)](https://github.com/fentonmartin/taaruf-universe/actions/workflows/check.yml)
 [![Deploy](https://github.com/fentonmartin/taaruf-universe/actions/workflows/pages.yml/badge.svg)](https://github.com/fentonmartin/taaruf-universe/actions/workflows/pages.yml)
 ![Node](https://img.shields.io/badge/node-%3E%3D20-339933?style=flat-square&logo=node.js&logoColor=white)
 [![Live](https://img.shields.io/badge/live-fen.my.id%2Ftaaruf--universe-111111?style=flat-square)](https://fen.my.id/taaruf-universe/)
 
+*A non-profit digital ecosystem empowering dignified taaruf through open frameworks, trusted partnerships, and privacy-first technology.*
+
 Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada syariat dan adab Islam.
 
 **Baca:** https://fen.my.id/taaruf-universe/ (alamat `fentonmartin.github.io/taaruf-universe` mengarah ke sana)
 
-> **Status: tahap perancangan.** Belum ada layanan yang berjalan. Keempat domain (`taaruf.org`, `.me`, `.co`, `.xyz`) sudah dimiliki, tetapi peran yang tertulis adalah rancangan. Repositori ini berisi dokumen, data sumber, dan alat pemeriksa dokumen, bukan produk jadi. Dokumen ini bukan fatwa dan bukan nasihat hukum.
+> **Status: tahap perancangan.** Belum ada layanan yang berjalan; yang tertulis adalah rancangan. Repositori ini berisi dokumen, data sumber, dan alat pemeriksa dokumen, bukan produk jadi. Dokumen ini bukan fatwa dan bukan nasihat hukum.
 
 ## Apa ini
 

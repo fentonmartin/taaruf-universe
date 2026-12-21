@@ -1,7 +1,7 @@
 ---
 title: "Pertanyaan terbuka"
 description: "Hal yang belum diverifikasi atau belum diputuskan, ditulis terang agar tidak menjadi celah."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "diperbarui setiap versi"
 ---
 
@@ -38,8 +38,8 @@ Halaman ini mencatat apa yang **belum** diketahui atau diputuskan. Mengakui cela
 | C3 | Struktur badan hukum yayasan dan badan komersial | Belum dijalankan; perlu notaris dan konsultan pajak |
 | C4 | Ukuran pasar dan kesediaan membayar | Tidak ada data terverifikasi; belum dipublikasikan |
 | C5 | Biaya token dan mutu model | Belum diukur |
-| C6 | Peran `taaruf.org` (yayasan dan standar) menggantikan peran "komunitas" pada catatan domain awal | Menunggu penetapan |
-| C7 | Layanan pada keempat domain | Domain sudah dimiliki; layanan belum berjalan |
+| C6 | Peran ranah Yayasan (yayasan dan standar) menggantikan peran "komunitas" pada catatan awal | Menunggu penetapan |
+| C7 | Layanan pada keempat ranah | Layanan belum berjalan |
 
 ## D. Keputusan yang menunggu penetapan
 

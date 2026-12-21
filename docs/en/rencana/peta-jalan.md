@@ -1,7 +1,7 @@
 ---
 title: "Roadmap"
 description: "A 12-month phased plan: validation, foundation, closed pilot, partnerships, and ethical growth, with an exit gate for each phase."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draft, the plan is subject to change"
 ---
 
@@ -28,7 +28,7 @@ This plan indicates direction; it is not a commitment to dates. Each phase has a
 - Standards documents and a draft foundation governance.
 - **Taaruf Framework `26.1.000`** made open, with the field schema for layers A, B, C.
 - Initial version of the profile: Private mode and View permission, summary export (DK-044).
-- Initial articles and educational tools for the knowledge domain.
+- Initial articles and educational tools for the Knowledge area.
 - **Impact assessment and privacy policy completed before the first user** (DK-051).
 - Mapping of obligations under Government Regulation No. 33 of 2026 before 16 January 2027 (DK-056).
 
@@ -51,7 +51,7 @@ This plan indicates direction; it is not a commitment to dates. Each phase has a
 ## Phase 3: ethical growth
 
 - Claims from partner institutions.
-- Sponsors and official affiliates in the commercial domain, with the guardrails of DK-046.
+- Sponsors and official affiliates in the Partnership area, with the guardrails of DK-046.
 - Registration as an electronic system operator, legal entity, and sector licensing; a data protection officer when the conditions are met (DK-055).
 - Framework `26.3.000` and `26.4.000` according to partner needs.
 

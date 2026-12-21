@@ -1,7 +1,7 @@
 ---
 title: "Open questions"
 description: "Matters not yet verified or not yet decided, stated plainly so that they do not become loopholes."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "updated with every version"
 ---
 
@@ -38,8 +38,8 @@ This page records what is **not yet** known or decided. Acknowledging a gap is b
 | C3 | Legal entity structure of the foundation and commercial entity | Not yet carried out; requires a notary and tax consultant |
 | C4 | Market size and willingness to pay | No verified data; not yet published |
 | C5 | Token cost and model quality | Not yet measured |
-| C6 | Role of `taaruf.org` (foundation and standards) replacing the "community" role in the initial domain notes | Awaiting decision |
-| C7 | Services on the four domains | Domains already owned; services not yet running |
+| C6 | Role of the Foundation area (foundation and standards) replacing the "community" role in the initial notes | Awaiting decision |
+| C7 | Services in the four areas | Services not yet running |
 
 ## D. Decisions awaiting determination
 

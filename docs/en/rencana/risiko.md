@@ -1,7 +1,7 @@
 ---
 title: "Risks"
 description: "Main risks, their impact, mitigations, and related decisions."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draft"
 ---
 
@@ -18,6 +18,6 @@ status: "draft"
 | 9 | Personal data rules tighten or change | Fines, service shutdown | Impact assessment; mapping of Government Regulation No. 33 of 2026 before 16 January 2027; legal consultation | DK-051, DK-056 |
 | 10 | Data transfer to overseas model providers | Cross-border violation | Masking; processing agreement; self-hosted model option for sensitive parts | DK-053 |
 | 11 | Conflict of interest between the foundation and the commercial entity | Reputation and legal | Social-commercial guardrails; transparency; legal and tax advice | DK-045, DK-046 |
-| 12 | Too large at the start | Stalled project | Focus on the initial version of the profile and Framework `26.1.000`; other domains need only a light page | [Roadmap](peta-jalan.md) |
+| 12 | Too large at the start | Stalled project | Focus on the initial version of the profile and Framework `26.1.000`; other areas need only a light page | [Roadmap](peta-jalan.md) |
 | 13 | Kredledger integration does not meet Universe requirements | Claim feature delayed or changed | Requirements are decided by Universe; change the integration, not the requirements; architecture decision record before integration | DK-071 |
 | 14 | Overstated sharia claims by third parties or media | Public misunderstanding | Statement of claim limits on every main page; open corrections | DK-003 |

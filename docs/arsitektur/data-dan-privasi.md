@@ -1,7 +1,7 @@
 ---
 title: "Data dan privasi"
 description: "Kelas data, dasar hukum pemrosesan, hak pengguna, penilaian dampak, insiden, dan kewajiban pada PP 33/2026."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draf, bukan nasihat hukum"
 ---
 

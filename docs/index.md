@@ -1,13 +1,13 @@
 ---
 title: "Taaruf Universe"
-description: "Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada syariat dan adab Islam."
-versi: "26.2.000"
+description: "Ekosistem digital nirlaba yang memberdayakan ta'aruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi."
+versi: "26.2.001"
 status: "draf, tahap perancangan"
 ---
 
 **Taaruf Universe** adalah rancangan ekosistem pra-nikah yang berpegang pada syariat dan adab Islam. Ekosistem ini dibangun di sekitar satu tujuan: membantu orang yang serius menikah menjalani proses ta'aruf dengan cara yang terjaga, jujur, dan terdampingi.
 
-> **Status.** Proyek ini berada pada tahap perancangan. Keempat domain (`taaruf.org`, `taaruf.me`, `taaruf.co`, `taaruf.xyz`) sudah dimiliki, tetapi layanan di atasnya belum berjalan. Dokumen ini adalah spesifikasi dan rencana, bukan klaim tentang produk yang sudah ada.
+> **Status.** Proyek ini berada pada tahap perancangan dan belum ada layanan yang berjalan. Dokumen ini adalah spesifikasi dan rencana, bukan klaim tentang produk yang sudah ada.
 
 ## Tiga hal yang membedakan dokumen ini
 

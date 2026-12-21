@@ -1,7 +1,7 @@
 ---
 title: "Risiko"
 description: "Risiko utama, dampaknya, mitigasi, dan keputusan yang terkait."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draf"
 ---
 
@@ -18,6 +18,6 @@ status: "draf"
 | 9 | Aturan data pribadi mengetat atau berubah | Denda, penghentian layanan | Penilaian dampak; pemetaan PP 33/2026 sebelum 16 Januari 2027; konsultasi hukum | DK-051, DK-056 |
 | 10 | Transfer data ke penyedia model luar negeri | Pelanggaran lintas negara | Penyamaran data; perjanjian pemrosesan; opsi model yang dijalankan sendiri untuk bagian sensitif | DK-053 |
 | 11 | Konflik kepentingan yayasan dan badan komersial | Reputasi dan hukum | Pagar sosial-komersial; transparansi; nasihat hukum dan pajak | DK-045, DK-046 |
-| 12 | Terlalu besar di awal | Proyek terbengkalai | Fokus pada versi awal profil dan Framework `26.1.000`; domain lain cukup berupa halaman ringan | [Peta jalan](peta-jalan.md) |
+| 12 | Terlalu besar di awal | Proyek terbengkalai | Fokus pada versi awal profil dan Framework `26.1.000`; ranah lain cukup berupa halaman ringan | [Peta jalan](peta-jalan.md) |
 | 13 | Integrasi Kredledger tidak memenuhi persyaratan Universe | Fitur klaim tertunda atau berubah | Persyaratan ditetapkan Universe; ubah integrasi, bukan persyaratan; catatan keputusan arsitektur sebelum integrasi | DK-071 |
 | 14 | Klaim kesyariahan berlebihan oleh pihak ketiga atau media | Kesalahpahaman publik | Pernyataan batas klaim pada setiap halaman utama; koreksi terbuka | DK-003 |

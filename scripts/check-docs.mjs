@@ -82,6 +82,7 @@ for (const f of files) {
   if (!/^title:/m.test(fm[1])) err(`${rel}: title tidak ada`);
   if (!/^description:/m.test(fm[1])) err(`${rel}: description tidak ada`);
   if (/\u2014/.test(t)) err(`${rel}: mengandung tanda pisah panjang (em dash)`);
+  if (/taaruf\.(org|me|co|xyz)\b/i.test(t)) err(`${rel}: menyebut nama domain; dokumen publik tidak boleh menyebut domain`);
   const body = t.replace(/```[\s\S]*?```/g, '');
   for (const m of body.matchAll(/\]\((?!https?:|mailto:|#)([^)\s]+)\)/g)) {
     const target = m[1].split('#')[0];

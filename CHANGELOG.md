@@ -2,13 +2,18 @@
 
 Format versi `[XX].[Y].[ZZZ]`. Lihat [docs/tentang/versi.md](docs/tentang/versi.md).
 
+## 26.2.001 (2026-12-21)
+
+- Seluruh penyebutan nama domain dihapus dari dokumen dan data; ekosistem kini dijelaskan sebagai empat ranah layanan (Yayasan, Produk, Pengetahuan, Kemitraan).
+- Beranda memuat deskripsi organisasi: "Ekosistem digital nirlaba yang memberdayakan ta'aruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi."
+- Situs dapat diterbitkan dari dua repositori (pribadi dan organisasi) dengan isi yang sama; alamat dan nama repositori dibaca dari variabel lingkungan dengan nilai bawaan masing-masing repositori.
+
 ## 26.2.000 (2026-12-21)
 
 - Versi English untuk seluruh halaman, register dalil, dan daftar keputusan, dengan tombol bahasa (ID | EN) pada situs.
 - Situs: logo dan favicon, ikon mode terang atau gelap, tombol sembunyikan menu kiri dan daftar isi, tabel penuh lebar, pencarian di tengah.
 - Teks Arab ditampilkan dengan fon Naskh dan harakat, dalam bagian lipat; terjemahan juga dalam bagian lipat.
 - Bahasa Indonesia dirapikan; istilah "uji merah" diganti "pengujian"; catatan keputusan dirapikan (DK-001 sampai DK-072).
-- Status domain: keempat domain sudah dimiliki, layanan belum berjalan.
 
 ## 26.1.000 (2026-12-21)
 

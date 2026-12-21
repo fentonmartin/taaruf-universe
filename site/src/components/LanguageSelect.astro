@@ -1,7 +1,7 @@
 ---
 // Two-state language switch (ID / EN) in the same round glass style as the theme button.
 // Switches to the same page in the other language; the choice is remembered.
-const BASE = '/taaruf-universe';
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname;
 const isEn = path.startsWith(`${BASE}/en/`) || path === `${BASE}/en`;
 const rest = isEn ? path.slice(`${BASE}/en`.length) || '/' : path.slice(BASE.length) || '/';

@@ -1,7 +1,7 @@
 ---
 title: "Open corrections"
 description: "How anyone can correct content and standards with a legal basis, and the limits of correction concerning people."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draft"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Positive law and scholars' opinions"
 description: "Indonesian statutory provisions and secondary scholarly opinions used as a basis. The English text is an unofficial translation."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "generated automatically from data/"
 ---
 

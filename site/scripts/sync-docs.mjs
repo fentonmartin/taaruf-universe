@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.resolve(here, '../../docs');
 const OUT = path.resolve(here, '../src/content/docs');
-const BASE = '/taaruf-universe';
+const BASE = (process.env.SITE_BASE || '/taaruf-universe').replace(/\/$/, '');
 
 fs.rmSync(OUT, { recursive: true, force: true });
 
@@ -86,8 +86,8 @@ for (const file of walk(SRC)) {
   if (!generated) t = autolink(t, pre);
   if (rel === 'index.md' || rel === path.join('en', 'index.md')) {
     const H = isEn
-      ? { title: 'Home', tag: 'Specification, evidence register, and plan for a pre-marriage ecosystem bound by Islamic law and adab.', a1: 'Read the principles', a2: 'Evidence register' }
-      : { title: 'Beranda', tag: 'Spesifikasi, register dalil, dan rencana ekosistem pra-nikah yang berpegang pada syariat dan adab Islam.', a1: 'Baca prinsip', a2: 'Register dalil' };
+      ? { title: 'Home', tag: 'A non-profit digital ecosystem empowering dignified taaruf through open frameworks, trusted partnerships, and privacy-first technology.', a1: 'Read the principles', a2: 'Evidence register' }
+      : { title: 'Beranda', tag: "Ekosistem digital nirlaba yang memberdayakan ta'aruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi.", a1: 'Baca prinsip', a2: 'Register dalil' };
     t = t.replace(/^title: ".*"$/m, `title: "${H.title}"`);
     t = t.replace(/^---\n/, `---\ntemplate: splash\nhero:\n  title: Taaruf Universe\n  tagline: ${H.tag}\n  actions:\n    - text: ${H.a1}\n      link: ${BASE}${pre}/tentang/prinsip/\n      icon: right-arrow\n    - text: ${H.a2}\n      link: ${BASE}${pre}/dalil/register/\n      variant: minimal\n`);
   }

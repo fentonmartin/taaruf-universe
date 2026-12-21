@@ -1,7 +1,7 @@
 ---
 title: "Hukum positif dan pendapat ulama"
 description: "Ketentuan peraturan perundang-undangan Indonesia dan pendapat ulama sekunder yang dipakai sebagai dasar."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "dihasilkan otomatis dari data/"
 ---
 

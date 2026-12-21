@@ -4,7 +4,7 @@ import path from 'node:path';
 import { ROOT, walk } from './lib.mjs';
 
 const DIST = path.join(ROOT, 'site', 'dist');
-const BASE = '/taaruf-universe';
+const BASE = (process.env.SITE_BASE || '/taaruf-universe').replace(/\/$/, '');
 if (!fs.existsSync(DIST)) { console.error('site/dist tidak ada; jalankan npm run site:build dahulu'); process.exit(1); }
 
 const pages = walk(DIST, '.html').filter((f) => path.basename(f) !== '404.html');

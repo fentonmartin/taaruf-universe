@@ -1,7 +1,7 @@
 ---
 title: "Decision register and its bases"
 description: "All decisions and features with their sharia or legal basis, kind of basis, and status."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "generated automatically from data/"
 ---
 
@@ -451,7 +451,7 @@ Standards, policies, and transparency reports are held by a non-profit foundatio
 
 ### DK-046 · Separation of social and commercial
 
-Sponsors, affiliates, and advertisements are only in the commercial domain and public content. They are absent from within the process, profiles, or AI answers. User data is never shared with partners.
+Sponsors, affiliates, and advertisements are only in the commercial realm and public content. They are absent from within the process, profiles, or AI answers. User data is never shared with partners.
 
 - Class: A
 - Kind of basis: Application of scriptural text (product ijtihad)

@@ -1,7 +1,7 @@
 ---
 title: "Glossary"
 description: "Sharia, legal, and product terms used in this document."
-versi: "26.2.000"
+versi: "26.2.001"
 status: "draft"
 ---
 
