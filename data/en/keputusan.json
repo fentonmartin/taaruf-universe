@@ -208,5 +208,11 @@
   "judul": "Source gate",
   "pernyataan": "A class A decision without a verified basis must not have the status established. The check is performed automatically in CI.",
   "alasan": "To enforce the requirement that every feature and decision must be sourced."
+ },
+ "DK-074": {
+  "judul": "Mandatory Kredledger verification for Taaruf users",
+  "pernyataan": "Taaruf Universe users must be verified through Kredledger before using core services. Creating and managing a community must use a verified community creator and moderators. Kredledger receives only identity/age and verification evidence truly needed for one profile claim; all other data stays in Taaruf and is not sent through Kredledger. The verification page remains in Kredledger with a disclaimer and separate consent for in-system verification and the API connection between systems. Taaruf displays only the 'Kredledger verified profile' claim; other claims are not attributed to Kredledger.",
+  "catatan": "Established by the product owner on 21 December 2026. Technical detail, API contract, data concentration, and retention still need to be specified in an ADR/contract.",
+  "alasan": "Prevents fake AI/robot registrations and ensures communities contain real people; identity verification is a precondition for community trust."
  }
 }

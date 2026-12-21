@@ -33,7 +33,7 @@ Halaman ini mencatat apa yang **belum** diketahui atau diputuskan. Mengakui cela
 
 | # | Hal | Keadaan |
 |---|---|---|
-| C1 | Kecocokan Kredledger dengan klaim atas perorangan dan batas tanpa skor | Belum dikonfirmasi; persyaratan Universe di [Kredledger](../arsitektur/kredledger.md) |
+| C1 | Wajib verifikasi Kredledger untuk pengguna dan komunitas; satu klaim profil terverifikasi | Diputuskan: wajib; teknis, kontrak API, dan legal masih uji; persyaratan Universe di [Kredledger](../arsitektur/kredledger.md) |
 | C2 | Spesifikasi bidang Taaruf Framework | Belum ditulis |
 | C3 | Struktur badan hukum yayasan dan badan komersial | Belum dijalankan; perlu notaris dan konsultan pajak |
 | C4 | Ukuran pasar dan kesediaan membayar | Tidak ada data terverifikasi; belum dipublikasikan |

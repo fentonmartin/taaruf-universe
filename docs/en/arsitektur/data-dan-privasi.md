@@ -25,6 +25,14 @@ Two points matter for this product:
 | Biometric | Face verification result | Specific personal data; explicit consent; impact assessment (DK-035) |
 | Conversations with AI | Content of conversations | Only to serve the owner; not used to train models (DK-054) |
 
+### 1a. Kredledger data boundary
+
+- Kredledger receives only minimum identity/age and verification evidence for one profile claim.
+- Other data (CV layers A/B/C, criteria, communities, messages, references, health/financial) stays in Taaruf; it is not sent to or copied into Kredledger.
+- Taaruf stores the credential ID, claim metadata, consent ID, and access log; raw evidence stays in Kredledger.
+- Separate consent: in-system verification, API connection/result fulfillment to Taaruf, and biometrics if used; disclaimer, withdrawal, and retention must be clear (DK-074).
+- Data-controller/processor allocation and DPIA/DPA still need legal consultation. Draft: Taaruf as profile-data controller, Kredledger as verification processor.
+
 ## 2. Basis for processing and consent
 
 A data controller must have a basis for processing, one of which is valid explicit consent for one or more specific purposes that have been communicated to the data subject (L-003). Therefore:

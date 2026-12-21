@@ -13,8 +13,8 @@ This plan indicates direction; it is not a commitment to dates. Each phase has a
 |---|---|---|---|
 | 0 Validation | Weeks 1 to 2 | Examining need and acceptance without new code | No evidence-based correction remains unanswered; there are parties willing to pay or to support |
 | 1 Foundation | Months 1 to 3 | Standards documents, Framework `26.1.000`, initial version of the profile, initial content | The initial version is used by volunteers; the impact assessment is complete |
-| 1b Closed AI pilot | Months 2 to 4 | Layered CV, question coach, reminders, boundary guard, consent register | Zero data leakage between persons; companions judge it helpful |
-| 2 Partnerships and process | Months 4 to 6 | View permission, Kredledger v1, partner companions, Taaruf Room, payment, candidate suggestions to companions | Partners active; evidence-based corrections answered; zero leakage between persons |
+| 1b Closed AI pilot | Months 2 to 4 | Layered CV, question coach, reminders, boundary guard, consent register, minimum Kredledger verification | Zero data leakage between persons; all pilot users and companions minimum-verified; companions judge it helpful |
+| 2 Partnerships and process | Months 4 to 6 | View permission, mandatory Kredledger verified profile, partner companions, Taaruf Room, payment, candidate suggestions to companions | Contract/ADR/consent/community ready; partners active; evidence-based corrections answered; zero leakage between persons |
 | 3 Ethical growth | Months 7 to 12 | Registration and licensing, partner claims, sponsors with guardrails, evaluation | 12-month evaluation |
 
 ## Phase 0: validation
@@ -35,6 +35,7 @@ This plan indicates direction; it is not a commitment to dates. Each phase has a
 ## Phase 1b: closed AI pilot
 
 - 20 to 30 users and 10 companions, with no public.
+- All pilot users and companions complete minimum Kredledger verification before core features; community creation is blocked until verified.
 - No candidate suggestions; suggestions begin in phase 2 (DK-023).
 - Testing before and after each change.
 - Stop conditions: see the section below.
@@ -42,7 +43,8 @@ This plan indicates direction; it is not a commitment to dates. Each phase has a
 ## Phase 2: partnerships and process
 
 - 3 to 5 pilot partners.
-- Framework `26.2.000` (privacy and sharing) and Kredledger v1: identity, wali, and companion claims.
+- Framework `26.2.000` (privacy and sharing) and Kredledger: one verified-profile claim; verification mandatory for all users.
+- Community creation requires a verified creator and moderators; verified status does not open the CV or create a public profile.
 - Full View permission flow, quota, and refusal without reasons (DK-012 to DK-016).
 - Taaruf Room and companion dashboard.
 - Identity verification and payment.

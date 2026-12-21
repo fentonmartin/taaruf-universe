@@ -29,7 +29,7 @@ status: "generated automatically from data/"
 
 Source gate: a class A decision may not have the status `ditetapkan` (decided) if its basis is only design policy or a secondary opinion. This check runs automatically (`npm run check`).
 
-**Summary:** 45 decisions; 10 decided by the product owner; 25 proposed, awaiting decision; 2 needs a stronger basis; 8 legal obligation.
+**Summary:** 46 decisions; 11 decided by the product owner; 25 proposed, awaiting decision; 2 needs a stronger basis; 8 legal obligation.
 
 ## Summary table
 
@@ -80,6 +80,7 @@ Source gate: a class A decision may not have the status `ditetapkan` (decided) i
 | [DK-071](#dk-071) | Kredledger as the trust engine | B | ditetapkan | - |
 | [DK-072](#dk-072) | Documents in two languages | B | usulan | - |
 | [DK-073](#dk-073) | Source gate | B | ditetapkan | - |
+| [DK-074](#dk-074) | Mandatory Kredledger verification for Taaruf users | B | ditetapkan | - |
 
 ## Details
 
@@ -607,4 +608,17 @@ A class A decision without a verified basis must not have the status established
 - Status: Decided by the product owner
 - Basis: none (class B)
 - Reason: To enforce the requirement that every feature and decision must be sourced.
+
+<a id="dk-074"></a>
+
+### DK-074 · Mandatory Kredledger verification for Taaruf users
+
+Taaruf Universe users must be verified through Kredledger before using core services. Creating and managing a community must use a verified community creator and moderators. Kredledger receives only identity/age and verification evidence truly needed for one profile claim; all other data stays in Taaruf and is not sent through Kredledger. The verification page remains in Kredledger with a disclaimer and separate consent for in-system verification and the API connection between systems. Taaruf displays only the 'Kredledger verified profile' claim; other claims are not attributed to Kredledger.
+
+- Class: B
+- Kind of basis: Design policy (no scriptural text)
+- Status: Decided by the product owner
+- Basis: none (class B)
+- Notes: Established by the product owner on 21 December 2026. Technical detail, API contract, data concentration, and retention still need to be specified in an ADR/contract.
+- Reason: Prevents fake AI/robot registrations and ensures communities contain real people; identity verification is a precondition for community trust.
 

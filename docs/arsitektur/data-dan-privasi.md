@@ -25,6 +25,14 @@ Dua hal penting bagi produk ini:
 | Biometrik | Hasil verifikasi wajah | Data spesifik; persetujuan eksplisit; penilaian dampak (DK-035) |
 | Percakapan dengan AI | Isi percakapan | Hanya untuk melayani pemilik; tidak dipakai melatih model (DK-054) |
 
+### 1a. Batas data Kredledger
+
+- Kredledger menerima hanya identitas/usia dan bukti verifikasi minimum untuk satu klaim profil.
+- Data lain (lapisan CV A/B/C, kriteria, komunitas, pesan, referensi, kesehatan/keuangan) tetap di Taaruf; tidak dikirim atau disalin ke Kredledger.
+- Taaruf menyimpan ID kredensial, metadata klaim, ID consent, dan log akses; evidence mentah tetap di Kredledger.
+- Persetujuan terpisah: verifikasi in-system, koneksi API/pemenuhan hasil ke Taaruf, dan biometrik bila dipakai; disclaimer, pencabutan, dan retensi harus jelas (DK-074).
+- Pembagian peran pengendali/pemroses dan DPIA/DPA masih perlu konsultasi hukum. Draf: Taaruf sebagai pengendali data profil, Kredledger sebagai pemroses verifikasi.
+
 ## 2. Dasar pemrosesan dan persetujuan
 
 Pengendali data wajib memiliki dasar pemrosesan, dan salah satunya adalah persetujuan eksplisit yang sah untuk satu atau beberapa tujuan tertentu yang telah disampaikan kepada subjek data (L-003). Karena itu:

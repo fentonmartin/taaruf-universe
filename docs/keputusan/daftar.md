@@ -29,7 +29,7 @@ status: "dihasilkan otomatis dari data/"
 
 Gerbang sumber: keputusan kelas A tidak boleh berstatus `ditetapkan` bila dasarnya hanya kebijakan rancangan atau pendapat sekunder. Pemeriksaan ini berjalan otomatis (`npm run check`).
 
-**Ringkasan:** 45 keputusan; 10 ditetapkan pemilik produk; 25 usulan, menunggu penetapan; 2 perlu penguatan dasar; 8 kewajiban hukum.
+**Ringkasan:** 46 keputusan; 11 ditetapkan pemilik produk; 25 usulan, menunggu penetapan; 2 perlu penguatan dasar; 8 kewajiban hukum.
 
 ## Ringkasan tabel
 
@@ -80,6 +80,7 @@ Gerbang sumber: keputusan kelas A tidak boleh berstatus `ditetapkan` bila dasarn
 | [DK-071](#dk-071) | Kredledger sebagai mesin kepercayaan | B | ditetapkan | - |
 | [DK-072](#dk-072) | Dokumen dalam dua bahasa | B | usulan | - |
 | [DK-073](#dk-073) | Gerbang sumber | B | ditetapkan | - |
+| [DK-074](#dk-074) | Wajib verifikasi Kredledger untuk pengguna Taaruf | B | ditetapkan | - |
 
 ## Rincian
 
@@ -581,7 +582,7 @@ Catatan klaim terverifikasi dijalankan oleh Kredledger. Antarmuka dan batasnya d
 - Jenis dasar: Kebijakan rancangan (tanpa nash)
 - Status: Ditetapkan pemilik produk
 - Dasar: tidak ada (kelas B)
-- Catatan: Ditetapkan pemilik produk pada 21 Desember 2026. Kecocokan Kredledger dengan subjek perorangan dan dengan batas tanpa skor belum dikonfirmasi.
+- Catatan: Ditetapkan pemilik produk pada 21 Desember 2026. Kini dipakai wajib untuk pengguna Taaruf; cakupan dan batasnya diatur DK-074.
 - Alasan: Mesin kepercayaan yang dikembangkan terpisah oleh pemilik produk.
 
 <a id="dk-072"></a>
@@ -607,4 +608,17 @@ Keputusan kelas A tanpa dasar terverifikasi tidak boleh berstatus ditetapkan. Pe
 - Status: Ditetapkan pemilik produk
 - Dasar: tidak ada (kelas B)
 - Alasan: Menegakkan syarat setiap fitur dan keputusan wajib bersumber.
+
+<a id="dk-074"></a>
+
+### DK-074 · Wajib verifikasi Kredledger untuk pengguna Taaruf
+
+Pengguna Taaruf Universe wajib terverifikasi melalui Kredledger sebelum menggunakan layanan inti. Pembuatan dan pengelolaan komunitas wajib memakai pembuat komunitas dan moderator yang terverifikasi. Kredledger menerima hanya data identitas/usia dan bukti verifikasi yang benar-benar diperlukan untuk satu klaim profil; data lain tetap di Taaruf dan tidak dikirim lewat Kredledger. Halaman verifikasi tetap berada di Kredledger dengan disclaimer dan persetujuan terpisah untuk verifikasi in-system dan koneksi API antar sistem. Taaruf hanya menampilkan klaim 'profil terverifikasi Kredledger'; klaim lain tidak diklaim sebagai Kredledger.
+
+- Kelas: B
+- Jenis dasar: Kebijakan rancangan (tanpa nash)
+- Status: Ditetapkan pemilik produk
+- Dasar: tidak ada (kelas B)
+- Catatan: Ditetapkan pemilik produk pada 21 Desember 2026. Keterangan teknis, kontrak API, konsentrasi data, dan retensi masih perlu deskripsikan dalam ADR/kontrak.
+- Alasan: Mencegah registrasi AI/robot palsu dan memastikan komunitas berisi orang nyata; verifikasi identitas menjadi prasyarat kepercayaan komunitas.
 

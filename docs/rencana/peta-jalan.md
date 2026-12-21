@@ -13,8 +13,8 @@ Rencana ini berupa arah, bukan janji tanggal. Setiap fase memiliki **gerbang kel
 |---|---|---|---|
 | 0 Validasi | Minggu 1 sampai 2 | Memeriksa kebutuhan dan penerimaan tanpa kode baru | Tidak ada koreksi berdalil yang belum terjawab; ada pihak yang bersedia membayar atau mendukung |
 | 1 Fondasi | Bulan 1 sampai 3 | Dokumen standar, Framework `26.1.000`, versi awal profil, konten awal | Versi awal dipakai relawan; penilaian dampak selesai |
-| 1b Uji coba AI tertutup | Bulan 2 sampai 4 | CV berlapis, pelatih pertanyaan, pengingat, penjaga batas, daftar persetujuan | Kebocoran data antarorang nol; pendamping merasa terbantu |
-| 2 Kemitraan dan proses | Bulan 4 sampai 6 | Izin lihat, Kredledger v1, pendamping mitra, Ruang Taaruf, pembayaran, saran kandidat kepada pendamping | Mitra aktif; koreksi berdalil terjawab; kebocoran antarorang nol |
+| 1b Uji coba AI tertutup | Bulan 2 sampai 4 | CV berlapis, pelatih pertanyaan, pengingat, penjaga batas, daftar persetujuan, verifikasi minimum Kredledger | Kebocoran antarorang nol; semua pengguna dan pendamping pilot terverifikasi minimum; pendamping menilai terbantu |
+| 2 Kemitraan dan proses | Bulan 4 sampai 6 | Izin lihat, profil terverifikasi Kredledger wajib, pendamping mitra, Ruang Taaruf, pembayaran, saran kandidat kepada pendamping | Kontrak/ADR/konsentrum/komunitas siap; mitra aktif; koreksi berdalil terjawab; kebocoran antarorang nol |
 | 3 Pertumbuhan etis | Bulan 7 sampai 12 | Pendaftaran dan perizinan, klaim mitra, sponsor dengan pagar, evaluasi | Evaluasi 12 bulan |
 
 ## Fase 0: validasi
@@ -35,6 +35,7 @@ Rencana ini berupa arah, bukan janji tanggal. Setiap fase memiliki **gerbang kel
 ## Fase 1b: uji coba AI tertutup
 
 - 20 sampai 30 pengguna dan 10 pendamping, tanpa publik.
+- Semua pengguna dan pendamping pilot menyelesaikan verifikasi minimum Kredledger sebelum fitur inti; pembuatan komunitas diblokir sampai terverifikasi.
 - Tanpa saran kandidat; saran dimulai pada fase 2 (DK-023).
 - Pengujian sebelum dan sesudah tiap perubahan.
 - Syarat berhenti: lihat bagian di bawah.
@@ -42,7 +43,8 @@ Rencana ini berupa arah, bukan janji tanggal. Setiap fase memiliki **gerbang kel
 ## Fase 2: kemitraan dan proses
 
 - 3 sampai 5 mitra percontohan.
-- Framework `26.2.000` (privasi dan berbagi) dan Kredledger v1: klaim identitas, wali, pendamping.
+- Framework `26.2.000` (privasi dan berbagi) dan Kredledger: satu klaim profil terverifikasi; verifikasi wajib untuk semua pengguna.
+- Pembuatan komunitas mensyaratkan pembuat dan moderator terverifikasi; status terverifikasi tidak membuka CV atau membuat profil publik.
 - Alur Izin lihat penuh, kuota, dan penolakan tanpa alasan (DK-012 sampai DK-016).
 - Ruang Taaruf dan dasbor pendamping.
 - Verifikasi identitas dan pembayaran.

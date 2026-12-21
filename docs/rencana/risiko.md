@@ -21,3 +21,5 @@ status: "draf"
 | 12 | Terlalu besar di awal | Proyek terbengkalai | Fokus pada versi awal profil dan Framework `26.1.000`; ranah lain cukup berupa halaman ringan | [Peta jalan](peta-jalan.md) |
 | 13 | Integrasi Kredledger tidak memenuhi persyaratan Universe | Fitur klaim tertunda atau berubah | Persyaratan ditetapkan Universe; ubah integrasi, bukan persyaratan; catatan keputusan arsitektur sebelum integrasi | DK-071 |
 | 14 | Klaim kesyariahan berlebihan oleh pihak ketiga atau media | Kesalahpahaman publik | Pernyataan batas klaim pada setiap halaman utama; koreksi terbuka | DK-003 |
+| 15 | Kredledger/API mati atau status tidak tersedia | Verifikasi dan fitur inti terhenti; pengguna mencari jalan pintas | Gerbang wajib; fail closed; SLA status list; pesan "tidak dapat diverifikasi"; mode antre/jelas; rencana insiden | DK-071, DK-074, DK-052 |
+| 16 | Pengumpulan data profil berlebihan | Pelanggaran privasi, hukum, dan kepercayaan | Hanya identitas/usia dan bukti minimum untuk satu klaim; data lain tetap di Taaruf; konsentrum terpisah; audit; DPIA | DK-074; L-003, L-004 |

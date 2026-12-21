@@ -33,7 +33,7 @@ This page records what is **not yet** known or decided. Acknowledging a gap is b
 
 | # | Matter | Status |
 |---|---|---|
-| C1 | Fit of Kredledger with claims about individuals and the no-score boundary | Not yet confirmed; Universe requirements are in [Kredledger](../arsitektur/kredledger.md) |
+| C1 | Mandatory Kredledger verification for users and communities; one verified-profile claim | Decided: mandatory; technical, API contract, and legal still under test; Universe requirements are in [Kredledger](../arsitektur/kredledger.md) |
 | C2 | Specification of Taaruf Framework fields | Not yet written |
 | C3 | Legal entity structure of the foundation and commercial entity | Not yet carried out; requires a notary and tax consultant |
 | C4 | Market size and willingness to pay | No verified data; not yet published |

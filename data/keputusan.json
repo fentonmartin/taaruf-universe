@@ -615,35 +615,46 @@
  },
  {
   "id": "DK-071",
-  "judul": "Kredledger sebagai mesin kepercayaan",
-  "pernyataan": "Catatan klaim terverifikasi dijalankan oleh Kredledger. Antarmuka dan batasnya ditetapkan melalui catatan keputusan arsitektur.",
-  "kelas": "B",
-  "dasar": [],
-  "jenis_dasar": "kebijakan",
-  "status": "ditetapkan",
-  "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026. Kecocokan Kredledger dengan subjek perorangan dan dengan batas tanpa skor belum dikonfirmasi.",
-  "alasan": "Mesin kepercayaan yang dikembangkan terpisah oleh pemilik produk."
- },
- {
-  "id": "DK-072",
-  "judul": "Dokumen dalam dua bahasa",
-  "pernyataan": "Dokumen tersedia dalam Bahasa Indonesia sebagai versi utama dan Bahasa Inggris sebagai terjemahan. Bila terdapat perbedaan, versi Indonesia yang berlaku.",
-  "kelas": "B",
-  "dasar": [],
-  "jenis_dasar": "kebijakan",
-  "status": "usulan",
-  "catatan": "",
-  "alasan": "Pengguna sasaran utama berbahasa Indonesia, sedangkan pembaca teknis dan mitra dapat membutuhkan versi Inggris."
- },
- {
-  "id": "DK-073",
-  "judul": "Gerbang sumber",
-  "pernyataan": "Keputusan kelas A tanpa dasar terverifikasi tidak boleh berstatus ditetapkan. Pemeriksaan dilakukan secara otomatis pada CI.",
-  "kelas": "B",
-  "dasar": [],
-  "jenis_dasar": "kebijakan",
-  "status": "ditetapkan",
-  "catatan": "",
-  "alasan": "Menegakkan syarat setiap fitur dan keputusan wajib bersumber."
- }
+    "judul": "Kredledger sebagai mesin kepercayaan",
+    "pernyataan": "Catatan klaim terverifikasi dijalankan oleh Kredledger. Antarmuka dan batasnya ditetapkan melalui catatan keputusan arsitektur.",
+    "kelas": "B",
+    "dasar": [],
+    "jenis_dasar": "kebijakan",
+    "status": "ditetapkan",
+    "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026. Kini dipakai wajib untuk pengguna Taaruf; cakupan dan batasnya diatur DK-074.",
+    "alasan": "Mesin kepercayaan yang dikembangkan terpisah oleh pemilik produk."
+   },
+   {
+    "id": "DK-072",
+    "judul": "Dokumen dalam dua bahasa",
+    "pernyataan": "Dokumen tersedia dalam Bahasa Indonesia sebagai versi utama dan Bahasa Inggris sebagai terjemahan. Bila terdapat perbedaan, versi Indonesia yang berlaku.",
+    "kelas": "B",
+    "dasar": [],
+    "jenis_dasar": "kebijakan",
+    "status": "usulan",
+    "catatan": "",
+    "alasan": "Pengguna sasaran utama berbahasa Indonesia, sedangkan pembaca teknis dan mitra dapat membutuhkan versi Inggris."
+   },
+   {
+    "id": "DK-073",
+    "judul": "Gerbang sumber",
+    "pernyataan": "Keputusan kelas A tanpa dasar terverifikasi tidak boleh berstatus ditetapkan. Pemeriksaan dilakukan secara otomatis pada CI.",
+    "kelas": "B",
+    "dasar": [],
+    "jenis_dasar": "kebijakan",
+    "status": "ditetapkan",
+    "catatan": "",
+    "alasan": "Menegakkan syarat setiap fitur dan keputusan wajib bersumber."
+   },
+   {
+    "id": "DK-074",
+    "judul": "Wajib verifikasi Kredledger untuk pengguna Taaruf",
+    "pernyataan": "Pengguna Taaruf Universe wajib terverifikasi melalui Kredledger sebelum menggunakan layanan inti. Pembuatan dan pengelolaan komunitas wajib memakai pembuat komunitas dan moderator yang terverifikasi. Kredledger menerima hanya data identitas/usia dan bukti verifikasi yang benar-benar diperlukan untuk satu klaim profil; data lain tetap di Taaruf dan tidak dikirim lewat Kredledger. Halaman verifikasi tetap berada di Kredledger dengan disclaimer dan persetujuan terpisah untuk verifikasi in-system dan koneksi API antar sistem. Taaruf hanya menampilkan klaim 'profil terverifikasi Kredledger'; klaim lain tidak diklaim sebagai Kredledger.",
+    "kelas": "B",
+    "dasar": [],
+    "jenis_dasar": "kebijakan",
+    "status": "ditetapkan",
+    "catatan": "Ditetapkan pemilik produk pada 21 Desember 2026. Keterangan teknis, kontrak API, konsentrasi data, dan retensi masih perlu deskripsikan dalam ADR/kontrak.",
+    "alasan": "Mencegah registrasi AI/robot palsu dan memastikan komunitas berisi orang nyata; verifikasi identitas menjadi prasyarat kepercayaan komunitas."
+   }
 ]
