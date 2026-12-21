@@ -1,7 +1,7 @@
 ---
 title: "Glosarium"
 description: "Istilah syar'i, hukum, dan produk yang dipakai dalam dokumen ini."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draf"
 ---
 

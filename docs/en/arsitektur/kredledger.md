@@ -1,7 +1,7 @@
 ---
 title: "Kredledger: the trust engine"
 description: "The role of Kredledger as the mandatory record engine for verified profiles, data boundaries, and interface requirements."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draft, decision made; implementation and API contract pending"
 ---
 
@@ -78,5 +78,6 @@ The decision to use Kredledger is made; what remains open is technical and legal
 - Disclaimer and consent wording, including separate biometric consent.
 - Community rules: who may create/manage a community, whether membership requires verification, and how verified status is shown without a public profile.
 - Status-list availability and fail-closed behavior when Kredledger/API is down.
+- Reusable checklist: [Kredledger integration checklist](../references/kredledger-integration.md).
 
 Note: "fit of Kredledger with individuals" is no longer a product question. The question is now readiness, contract, and compliance.

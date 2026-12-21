@@ -1,7 +1,7 @@
 ---
 title: "Privasi dan cookie"
 description: "Data apa yang dikumpulkan oleh situs dokumentasi ini, apa yang tidak, dan apa yang disimpan di peramban Anda."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "berlaku untuk situs dokumentasi, bukan untuk produk"
 ---
 

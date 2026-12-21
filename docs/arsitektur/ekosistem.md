@@ -1,7 +1,7 @@
 ---
 title: "Ekosistem dan ranah layanan"
 description: "Peta lapisan Taaruf Universe, peran empat ranah layanan, dan pemisahan ranah sosial dan komersial."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draf"
 ---
 

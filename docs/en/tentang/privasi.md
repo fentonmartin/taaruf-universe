@@ -1,7 +1,7 @@
 ---
 title: "Privacy and cookies"
 description: "What data this documentation site collects, what it does not, and what is stored in your browser."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "applies to the documentation site, not to the product"
 ---
 

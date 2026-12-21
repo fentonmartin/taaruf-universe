@@ -1,7 +1,7 @@
 ---
 title: "Korpus Al-Qur'an"
 description: "Ayat yang dipakai sebagai dasar, dengan teks Arab dan terjemahan Kemenag."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "dihasilkan otomatis dari data/"
 ---
 

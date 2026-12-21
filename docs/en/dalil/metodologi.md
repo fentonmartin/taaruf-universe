@@ -1,7 +1,7 @@
 ---
 title: "Source methodology"
 description: "Accepted sources, hadith grading rules, how evidence is read and re-checked, and the limits of the methodology."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draft"
 ---
 

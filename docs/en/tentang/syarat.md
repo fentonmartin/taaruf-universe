@@ -1,7 +1,7 @@
 ---
 title: "Terms of use"
 description: "Terms for using the documentation site: the nature of the information, licence, sources of evidence texts, and limits of responsibility."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "applies to the documentation site, not to the product"
 ---
 

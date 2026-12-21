@@ -1,7 +1,7 @@
 ---
 title: "Principles and guardrails"
 description: "Non-negotiable principles, the limits of claims, and how decisions are classified and examined."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draft"
 ---
 

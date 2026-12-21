@@ -1,7 +1,7 @@
 ---
 title: "Taaruf AI"
 description: "Asisten AI untuk proses ta'aruf: peran, batas, korpus dalil, dan cara pengujiannya."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draf"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Kredledger: mesin kepercayaan"
 description: "Peran Kredledger sebagai mesin klaim terverifikasi yang wajib untuk pengguna, batas data, dan persyaratan antarmukanya."
-versi: "26.3.001"
+versi: "26.4.000"
 status: "draf, keputusan ditetapkan; implementasi dan kontrak API pending"
 ---
 
@@ -78,5 +78,6 @@ Keputusan penggunaan sudah ditetapkan; yang masih terbuka adalah pelaksanaan tek
 - Teks disclaimer dan konsentrum, termasuk pemisahan konsentrum biometrik.
 - Aturan komunitas: siapa yang boleh membuat/mengelola komunitas, apakah keanggotaan mensyaratkan verifikasi, dan bagaimana status terverifikasi ditampilkan tanpa membuka profil publik.
 - Ketersediaan status list dan mekanisme fail closed bila Kredledger/API mati.
+- [Checklist integrasi Kredledger](../references/kredledger-integration.md).
 
 Catatan: "kecocokan Kredledger dengan perorangan" tidak lagi pertanyaan produk. Pertanyaannya sekarang kesiapan implementasi, kontrak, dan kepatuhan.

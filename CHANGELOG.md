@@ -2,6 +2,14 @@
 
 Format versi `[XX].[Y].[ZZZ]`. Lihat [docs/tentang/versi.md](docs/tentang/versi.md).
 
+## 26.4.000 (2026-12-21)
+
+- Keputusan wajib verifikasi Kredledger (DK-074): semua pengguna Taaruf harus terverifikasi sebelum layanan inti; pembuat dan moderator komunitas wajib terverifikasi.
+- Satu klaim Kredledger saja, "Profil individu terverifikasi"; wali, pendamping, lembaga, dan edukasi tetap klaim platform Taaruf.
+- Batas data: hanya identitas/usia dan bukti minimum ke Kredledger; data lain tetap di Taaruf.
+- Checklist integrasi Kredledger baru, Indonesia dan Inggris.
+- Update arsitektur, data dan privasi, peta jalan, risiko, dan pertanyaan terbuka.
+
 ## 26.3.001 (2026-12-21)
 
 - Deskripsi situs dipendekkan di bawah 160 karakter.
