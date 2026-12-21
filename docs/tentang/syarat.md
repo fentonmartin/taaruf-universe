@@ -1,7 +1,7 @@
 ---
 title: "Syarat penggunaan"
 description: "Ketentuan penggunaan isi situs dokumentasi: sifat informasi, lisensi, sumber teks dalil, dan batas tanggung jawab."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "berlaku untuk situs dokumentasi, bukan untuk produk"
 ---
 

@@ -14,7 +14,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Taaruf Universe',
-      description: 'Ekosistem digital nirlaba yang memberdayakan taaruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi.',
+      description: 'Ekosistem digital nirlaba yang memberdayakan taaruf bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi.',
       defaultLocale: 'root',
       locales: { root: { label: 'Indonesia', lang: 'id' }, en: { label: 'English', lang: 'en' } },
       favicon: '/favicon.ico',

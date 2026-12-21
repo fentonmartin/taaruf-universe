@@ -1,7 +1,7 @@
 ---
 title: "Technical design of the product"
 description: "Design for building Taaruf Universe: intention and trust, components, rules enforced by the system, security, testing, and the build stages with exit gates."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "draft"
 ---
 

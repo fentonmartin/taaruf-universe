@@ -1,7 +1,7 @@
 ---
 title: "Foundation and partnerships"
 description: "The planned entity structure, the separation of social and commercial activity, and partnership principles."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "draft, legal structure not yet decided"
 ---
 

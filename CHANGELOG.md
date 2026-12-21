@@ -2,6 +2,11 @@
 
 Format versi `[XX].[Y].[ZZZ]`. Lihat [docs/tentang/versi.md](docs/tentang/versi.md).
 
+## 26.3.001 (2026-12-21)
+
+- Deskripsi situs dipendekkan di bawah 160 karakter.
+- Tautan kebijakan di footer diberi judul bahasa Inggris (Privacy Policy, Terms of Service, Security Policy) untuk pembaca dan alat bantu.
+
 ## 26.3.000 (2026-12-21)
 
 - Halaman baru: rancangan teknis produk (niat dan amanah, komponen, aturan yang ditegakkan sistem, keamanan, pengujian, tahapan pengerjaan).

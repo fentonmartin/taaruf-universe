@@ -1,7 +1,7 @@
 ---
 title: "Hadith corpus"
 description: "Hadith used as a basis, with the Arabic text, the English translation, and the grading."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "generated automatically from data/"
 ---
 

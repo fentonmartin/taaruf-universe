@@ -6,22 +6,23 @@ const en = route?.locale === 'en';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const prefix = en ? `${base}/en` : base;
 const repo = process.env.SITE_REPO || 'fentonmartin/taaruf-universe';
+// [label, address, English title]: the title names the page in English for every reader and tool.
 const links = en
   ? [
-      ['Privacy and cookies', `${prefix}/tentang/privasi/`],
-      ['Terms of use', `${prefix}/tentang/syarat/`],
-      ['Security policy', `https://github.com/${repo}/security/policy`],
-      ['License (MIT)', `https://github.com/${repo}/blob/master/LICENSE`],
-      ['Sitemap', `${base}/sitemap-index.xml`],
-      ['llms.txt', `${base}/llms.txt`],
+      ['Privacy and cookies', `${prefix}/tentang/privasi/`, 'Privacy Policy'],
+      ['Terms of use', `${prefix}/tentang/syarat/`, 'Terms of Service'],
+      ['Security policy', `https://github.com/${repo}/security/policy`, 'Security Policy'],
+      ['License (MIT)', `https://github.com/${repo}/blob/master/LICENSE`, 'License'],
+      ['Sitemap', `${base}/sitemap-index.xml`, 'Sitemap'],
+      ['llms.txt', `${base}/llms.txt`, 'llms.txt'],
     ]
   : [
-      ['Privasi dan cookie', `${prefix}/tentang/privasi/`],
-      ['Syarat penggunaan', `${prefix}/tentang/syarat/`],
-      ['Kebijakan keamanan', `https://github.com/${repo}/security/policy`],
-      ['Lisensi (MIT)', `https://github.com/${repo}/blob/master/LICENSE`],
-      ['Peta situs', `${base}/sitemap-index.xml`],
-      ['llms.txt', `${base}/llms.txt`],
+      ['Privasi dan cookie', `${prefix}/tentang/privasi/`, 'Privacy Policy and cookie notice'],
+      ['Syarat penggunaan', `${prefix}/tentang/syarat/`, 'Terms of Service'],
+      ['Kebijakan keamanan', `https://github.com/${repo}/security/policy`, 'Security Policy'],
+      ['Lisensi (MIT)', `https://github.com/${repo}/blob/master/LICENSE`, 'License'],
+      ['Peta situs', `${base}/sitemap-index.xml`, 'Sitemap'],
+      ['llms.txt', `${base}/llms.txt`, 'llms.txt'],
     ];
 const note = en
   ? 'Open standards and evidence, run for the community. Not a fatwa and not legal advice.'
@@ -32,7 +33,7 @@ const note = en
 <div class="site-footer">
   <nav aria-label={en ? 'Site information' : 'Informasi situs'}>
     <ul>
-      {links.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+      {links.map(([label, href, title]) => <li><a href={href} title={title}>{label}</a></li>)}
     </ul>
   </nav>
   <p>{note}</p>

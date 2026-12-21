@@ -1,7 +1,7 @@
 ---
 title: "Rancangan teknis produk"
 description: "Rancangan untuk membangun Taaruf Universe: niat dan amanah, komponen, aturan yang ditegakkan oleh sistem, keamanan, pengujian, dan tahapan pengerjaan dengan gerbang keluar."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "draf"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Pertanyaan terbuka"
 description: "Hal yang belum diverifikasi atau belum diputuskan, ditulis terang agar tidak menjadi celah."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "diperbarui setiap versi"
 ---
 

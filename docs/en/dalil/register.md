@@ -1,7 +1,7 @@
 ---
 title: "Evidence register"
 description: "The full list of evidence and legal sources used, with their standing and the decisions that depend on them."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "generated automatically from data/"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Kredledger: mesin kepercayaan"
 description: "Peran Kredledger sebagai mesin klaim terverifikasi yang wajib untuk pengguna, batas data, dan persyaratan antarmukanya."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "draf, keputusan ditetapkan; implementasi dan kontrak API pending"
 ---
 

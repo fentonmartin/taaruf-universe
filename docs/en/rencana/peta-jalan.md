@@ -1,7 +1,7 @@
 ---
 title: "Roadmap"
 description: "A 12-month phased plan: validation, foundation, closed pilot, partnerships, and ethical growth, with an exit gate for each phase."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "draft, the plan is subject to change"
 ---
 

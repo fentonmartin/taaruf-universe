@@ -1,7 +1,7 @@
 ---
 title: "Qur'an corpus"
 description: "Verses used as a basis, with the Arabic text and the Saheeh International translation."
-versi: "26.3.000"
+versi: "26.3.001"
 status: "generated automatically from data/"
 ---
 
