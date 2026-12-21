@@ -1,7 +1,7 @@
 ---
 title: "Open questions"
 description: "Matters not yet verified or not yet decided, stated plainly so that they do not become loopholes."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "updated with every version"
 ---
 

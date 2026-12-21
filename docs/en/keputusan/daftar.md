@@ -1,7 +1,7 @@
 ---
 title: "Decision register and its bases"
 description: "All decisions and features with their sharia or legal basis, kind of basis, and status."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "generated automatically from data/"
 ---
 

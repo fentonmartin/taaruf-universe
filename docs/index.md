@@ -1,7 +1,7 @@
 ---
 title: "Taaruf Universe"
 description: "Ekosistem digital nirlaba yang memberdayakan ta'aruf yang bermartabat melalui kerangka kerja terbuka, kemitraan tepercaya, dan teknologi yang mengutamakan privasi."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draf, tahap perancangan"
 ---
 

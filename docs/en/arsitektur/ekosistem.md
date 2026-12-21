@@ -1,7 +1,7 @@
 ---
 title: "Ecosystem and service areas"
 description: "Map of the Taaruf Universe layers, the roles of the four service areas, and the separation of the social and commercial realms."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draft"
 ---
 

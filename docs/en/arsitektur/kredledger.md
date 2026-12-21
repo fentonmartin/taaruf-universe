@@ -1,7 +1,7 @@
 ---
 title: "Kredledger: the trust engine"
 description: "The role of Kredledger as a record engine for verified claims, what it records, what it does not, and its interface requirements."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draft, integration not yet tested"
 ---
 

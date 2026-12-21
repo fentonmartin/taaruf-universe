@@ -232,12 +232,10 @@ header.header,
 }
 .site-title img { height: 1.9rem; width: auto; }
 
-/* collapsible side panels (desktop) */
+/* Side panels (desktop): hiding a panel only hides its content. The layout stays exactly as it is,
+   so the other panel and the page content never move. */
 @media (min-width: 50rem) {
-  /* Keep --sl-sidebar-width: Starlight also uses it for the width of the right-hand contents column. */
-  /* must out-rank Starlight's [data-astro-cid][data-has-sidebar] rule on <html> */
-  html[data-hide-left][data-has-sidebar] { --sl-content-inline-start: 0px; }
-  html[data-hide-left] .sidebar-pane { display: none; }
+  html[data-hide-left] .sidebar-pane { visibility: hidden; }
 }
 /* mobile menu footer: language first, light/dark last */
 .mobile-preferences .lang-switch { order: 2; }
@@ -252,6 +250,5 @@ header.header,
   header.header .right-group .theme-toggle:not(.panel-toggle) { order: 3; }
 }
 @media (min-width: 72rem) {
-  html[data-hide-right] .right-sidebar-container { display: none; }
-  html[data-hide-right][data-has-toc] .main-pane { --sl-content-margin-inline: auto; width: 100%; }
+  html[data-hide-right] .right-sidebar-container { visibility: hidden; }
 }

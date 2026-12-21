@@ -1,7 +1,7 @@
 ---
 title: "Adab-bound matchmaking"
 description: "How the system may help bring prospective spouses together without violating the guardrails: mandatory guardrails, the View permission flow, and the limits of candidate suggestion."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draft"
 ---
 

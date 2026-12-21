@@ -1,7 +1,7 @@
 ---
 title: "Prinsip dan rambu"
 description: "Prinsip yang tidak dapat ditawar, batas klaim, dan cara keputusan dikelompokkan serta diperiksa."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draf"
 ---
 

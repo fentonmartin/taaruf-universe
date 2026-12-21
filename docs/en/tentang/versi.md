@@ -1,7 +1,7 @@
 ---
 title: "Versions and numbering"
 description: "The year.version.fix version number format and the rules for changing artifacts."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draft"
 ---
 
@@ -29,7 +29,7 @@ This format deliberately does not use the simple sequence 1, 2, 3, so that reade
 
 | Artifact | Example | Note |
 |---|---|---|
-| Document set (this repository) | `26.2.002` | The number is in `package.json` and on every page |
+| Document set (this repository) | `26.2.003` | The number is in `package.json` and on every page |
 | Taaruf Framework | `26.1.000` | Each published version is not changed; a correction becomes a new version |
 | AI assistant evidence corpus | `26.1.000` | Every evidence-based answer can be traced to the corpus version |
 | Adab standard | `26.1.000` | Changes only through open corrections |

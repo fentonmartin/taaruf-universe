@@ -1,7 +1,7 @@
 ---
 title: "Peta jalan"
 description: "Rencana bertahap 12 bulan: validasi, fondasi, uji coba tertutup, kemitraan, dan pertumbuhan etis, dengan gerbang keluar tiap fase."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draf, rencana dapat berubah"
 ---
 

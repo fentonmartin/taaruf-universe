@@ -1,7 +1,7 @@
 ---
 title: "Risiko"
 description: "Risiko utama, dampaknya, mitigasi, dan keputusan yang terkait."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "draf"
 ---
 

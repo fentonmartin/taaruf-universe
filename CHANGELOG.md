@@ -2,6 +2,10 @@
 
 Format versi `[XX].[Y].[ZZZ]`. Lihat [docs/tentang/versi.md](docs/tentang/versi.md).
 
+## 26.2.003 (2026-12-21)
+
+- Menyembunyikan menu kiri atau daftar isi kanan hanya menyembunyikan isinya; tata letak, konten, dan panel lainnya tidak bergeser.
+
 ## 26.2.002 (2026-12-21)
 
 - Perbaikan situs: menyembunyikan menu kiri tidak lagi merusak kolom daftar isi di kanan, dan konten kini bergeser ke kiri dengan benar.

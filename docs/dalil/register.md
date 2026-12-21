@@ -1,7 +1,7 @@
 ---
 title: "Register dalil"
 description: "Daftar seluruh dalil dan sumber hukum yang dipakai, lengkap dengan kedudukan dan keputusan yang bergantung padanya."
-versi: "26.2.002"
+versi: "26.2.003"
 status: "dihasilkan otomatis dari data/"
 ---
 
